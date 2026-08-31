@@ -3,7 +3,8 @@ title: Graph engineering
 type: method
 tags: [ai, workflow, orchestration]
 aliases: [graphs, diamond pattern, fake edge, checker node]
-updated: 2026-07-29
+status: growing
+updated: 2026-08-31
 ---
 
 # Graph engineering
@@ -93,7 +94,9 @@ other, so no single metric drives the system.
 
 The shift in practice is that you stop writing the agent that does everything
 top to bottom and start designing the dependency structure. The agents fill in
-the nodes; you own the edges.
+the nodes; you own the edges. That same discipline applies to knowledge work:
+[[atomic-notes-state-one-reusable-engineering-idea|an atomic note behaves like a bounded node]],
+while [[contextual-links-state-why-engineering-concepts-connect|a contextual link records the reason for an edge]].
 
 ## Caution for engineering use
 
@@ -101,8 +104,8 @@ The parallel-then-combine shape is right for review and search. It is wrong for
 anything where one branch's finding should change what another branch looks for
 — which happens often in ground investigation, where a single unexpected result
 should redirect the whole enquiry rather than being averaged in with the rest.
-
-## Related
-
-- [[Reverse prompting]]
-- [[Socket compliance is indeterminate by default]] — a checker in a different guise
+Use [[reverse-prompting|Reverse prompting]] before fixing the graph when missing
+inputs could change its shape. During verification,
+[[socket-compliance-is-indeterminate-by-default|treating missing evidence as indeterminate]]
+provides the same protection as a checker node: an absent input becomes a stated
+gap instead of a confident result.

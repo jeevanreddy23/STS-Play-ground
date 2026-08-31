@@ -47,6 +47,104 @@ const ADDITIONS = [
       },
     ],
   },
+  {
+    path: 'second-brain/methods/atomic-notes-state-one-reusable-engineering-idea.md',
+    slug: 'methods/atomic-notes-state-one-reusable-engineering-idea',
+    resolved: [
+      { slug: 'methods/graph-engineering', label: 'a bounded node in Graph engineering' },
+      { slug: 'methods/contextual-links-state-why-engineering-concepts-connect', label: 'contextual links that state why concepts connect' },
+      { slug: 'methods/maps-of-content-explain-how-engineering-notes-relate', label: 'a Map of Content supplies the larger learning route' },
+      { slug: 'decisions/why-pile-data-carries-provenance', label: 'provenance must travel with the engineering observation' },
+    ],
+  },
+  {
+    path: 'second-brain/methods/maps-of-content-explain-how-engineering-notes-relate.md',
+    slug: 'methods/maps-of-content-explain-how-engineering-notes-relate',
+    resolved: [
+      { slug: 'methods/atomic-notes-state-one-reusable-engineering-idea', label: 'how to set a reusable note boundary' },
+      { slug: 'methods/contextual-links-state-why-engineering-concepts-connect', label: 'how to explain relationships inline' },
+      { slug: 'methods/bottom-up-links-reveal-clusters-before-taxonomy', label: 'how repeated connections reveal an emerging cluster' },
+      { slug: 'methods/graph-engineering', label: 'Graph engineering' },
+    ],
+  },
+  {
+    path: 'second-brain/methods/contextual-links-state-why-engineering-concepts-connect.md',
+    slug: 'methods/contextual-links-state-why-engineering-concepts-connect',
+    resolved: [
+      { slug: 'decisions/why-pile-data-carries-provenance', label: 'the interpreted value retains its provenance' },
+      { slug: 'methods/graph-engineering', label: 'the real-edge test from Graph engineering' },
+      { slug: 'methods/atomic-notes-state-one-reusable-engineering-idea', label: 'the atomic note that owns that reusable idea' },
+      { slug: 'methods/maps-of-content-explain-how-engineering-notes-relate', label: 'a Map of Content can narrate the route' },
+    ],
+  },
+  {
+    path: 'second-brain/methods/bottom-up-links-reveal-clusters-before-taxonomy.md',
+    slug: 'methods/bottom-up-links-reveal-clusters-before-taxonomy',
+    resolved: [
+      { slug: 'methods/contextual-links-state-why-engineering-concepts-connect', label: 'the contextual-link method' },
+      { slug: 'methods/atomic-notes-state-one-reusable-engineering-idea', label: 'one reusable engineering idea' },
+      { slug: 'methods/maps-of-content-explain-how-engineering-notes-relate', label: 'a Map of Content can explain the emerging route' },
+      { slug: 'methods/graph-engineering', label: 'Graph engineering distinguishes real dependencies from convenient ordering' },
+    ],
+  },
+  {
+    path: 'second-brain/methods/writing-an-engineering-knowledge-graph.md',
+    slug: 'methods/writing-an-engineering-knowledge-graph',
+    indexLabel: 'Writing an engineering knowledge graph',
+    resolved: [
+      { slug: 'methods/atomic-notes-state-one-reusable-engineering-idea', label: 'an atomic note that states one reusable engineering idea' },
+      { slug: 'methods/contextual-links-state-why-engineering-concepts-connect', label: 'contextual links that state why engineering concepts connect' },
+      { slug: 'methods/bottom-up-links-reveal-clusters-before-taxonomy', label: 'bottom-up links to reveal clusters before imposing taxonomy' },
+      { slug: 'methods/maps-of-content-explain-how-engineering-notes-relate', label: 'a Map of Content that explains how the notes relate' },
+      { slug: 'methods/graph-engineering', label: 'Graph engineering' },
+      { slug: 'methods/second-brain-supercortex-swarm', label: 'the Second Brain supercortex swarm' },
+      { slug: 'methods/reverse-prompting', label: 'Reverse prompting' },
+    ],
+  },
+  {
+    path: 'second-brain/learning/descriptive-titles-turn-links-into-readable-claims.md',
+    slug: 'learning/descriptive-titles-turn-links-into-readable-claims',
+    resolved: [
+      { slug: 'methods/atomic-notes-state-one-reusable-engineering-idea', label: 'the one-idea test' },
+      { slug: 'methods/contextual-links-state-why-engineering-concepts-connect', label: 'the sentence needs different display text' },
+      { slug: 'methods/bottom-up-links-reveal-clusters-before-taxonomy', label: 'bottom-up links reveal a stable cluster' },
+      { slug: 'methods/writing-an-engineering-knowledge-graph', label: 'the engineering knowledge-graph MOC' },
+    ],
+  },
+];
+
+const UPDATES = [
+  {
+    path: 'second-brain/learning/00-learning.md',
+    slug: 'learning/00-learning',
+    additionalResolved: [
+      { slug: 'learning/descriptive-titles-turn-links-into-readable-claims', label: 'a descriptive title makes the resulting link readable as a claim' },
+      { slug: 'methods/writing-an-engineering-knowledge-graph', label: 'the knowledge-graph writing MOC' },
+    ],
+  },
+  {
+    path: 'second-brain/methods/graph-engineering.md',
+    slug: 'methods/graph-engineering',
+    additionalResolved: [
+      { slug: 'methods/atomic-notes-state-one-reusable-engineering-idea', label: 'an atomic note behaves like a bounded node' },
+      { slug: 'methods/contextual-links-state-why-engineering-concepts-connect', label: 'a contextual link records the reason for an edge' },
+    ],
+  },
+  {
+    path: 'second-brain/methods/reverse-prompting.md',
+    slug: 'methods/reverse-prompting',
+    additionalResolved: [
+      { slug: 'methods/atomic-notes-state-one-reusable-engineering-idea', label: 'one reusable idea per note' },
+      { slug: 'methods/graph-engineering', label: 'the dependency graph' },
+    ],
+  },
+  {
+    path: 'second-brain/methods/second-brain-supercortex-swarm.md',
+    slug: 'methods/second-brain-supercortex-swarm',
+    additionalResolved: [
+      { slug: 'methods/writing-an-engineering-knowledge-graph', label: 'the authoring MOC' },
+    ],
+  },
 ];
 
 function splitMarkdown(raw) {
@@ -99,7 +197,7 @@ base.notes = base.notes.filter(
 
 for (const addition of ADDITIONS) {
   const source = splitMarkdown(await readFile(addition.path, 'utf8'));
-  if (!indexNote.resolved.some((link) => link.slug === addition.slug)) {
+  if (addition.indexLabel && !indexNote.resolved.some((link) => link.slug === addition.slug)) {
     indexNote.resolved.push({ slug: addition.slug, label: addition.indexLabel });
   }
 
@@ -108,26 +206,33 @@ for (const addition of ADDITIONS) {
     path: addition.path.replace('second-brain/', ''),
     title: source.data.title,
     type: source.data.type,
-    tags: source.data.tags,
-    aliases: source.data.aliases,
+    tags: source.data.tags ?? [],
+    aliases: source.data.aliases ?? [],
     status: source.data.status,
     updated: source.data.updated,
     body: source.body,
     text: plainText(source.body),
     resolved: addition.resolved,
-    backlinks: ['00-index'],
+    backlinks: [],
   });
 }
 
 base.notes.sort((a, b) => a.slug.localeCompare(b.slug));
 
-for (const addition of ADDITIONS) {
-  for (const link of addition.resolved) {
-    const target = base.notes.find((note) => note.slug === link.slug);
-    if (!target) throw new Error(`Missing target note: ${link.slug}`);
-    target.backlinks ??= [];
-    if (!target.backlinks.includes(addition.slug)) target.backlinks.push(addition.slug);
-    target.backlinks.sort();
+for (const update of UPDATES) {
+  const source = splitMarkdown(await readFile(update.path, 'utf8'));
+  const note = base.notes.find((candidate) => candidate.slug === update.slug);
+  if (!note) throw new Error(`Missing note to update: ${update.slug}`);
+  note.title = source.data.title;
+  note.type = source.data.type;
+  note.tags = source.data.tags ?? [];
+  note.aliases = source.data.aliases ?? [];
+  note.status = source.data.status;
+  note.updated = source.data.updated;
+  note.body = source.body;
+  note.text = plainText(source.body);
+  for (const link of update.additionalResolved) {
+    if (!note.resolved.some((candidate) => candidate.slug === link.slug)) note.resolved.push(link);
   }
 }
 
@@ -142,6 +247,15 @@ if (unresolved.length) {
   throw new Error(`Refusing to publish ${unresolved.length} unresolved internal links`);
 }
 
+for (const note of base.notes) note.backlinks = [];
+for (const note of base.notes) {
+  for (const link of note.resolved ?? []) {
+    const target = base.notes.find((candidate) => candidate.slug === link.slug);
+    if (!target.backlinks.includes(note.slug)) target.backlinks.push(note.slug);
+  }
+}
+for (const note of base.notes) note.backlinks.sort();
+
 const tagCounts = new Map();
 for (const note of base.notes) {
   for (const tag of note.tags ?? []) tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
@@ -152,7 +266,7 @@ base.tags = [...tagCounts.entries()]
 base.counts.notes = base.notes.length;
 // The production index counts generated learning edges that are not represented
 // in each note's `resolved` array. Preserve that validated total and add the
-// outbound note links plus their two index links introduced here.
+// all resolved source links introduced by the incremental additions and updates.
 base.counts.links =
   generatedLearningEdges + base.notes.reduce((sum, note) => sum + (note.resolved?.length ?? 0), 0);
 base.counts.tags = base.tags.length;

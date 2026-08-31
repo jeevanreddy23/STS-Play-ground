@@ -1090,7 +1090,7 @@ function renderCapture() {
           ${Object.entries(BANKS).map(([k, b]) => `<button class="btn" data-bank="${k}">${b.label} <span class="prog">· ${b.questions.length} questions</span></button>`).join('')}
         </div>
       </div>
-      <p class="hint">See <a class="wl" data-go="methods/reverse-prompting">Reverse prompting</a> for why this is shaped as an interview.</p>
+      <p class="hint">See <a class="wl" data-go="methods/reverse-prompting">Reverse prompting</a> for why this is shaped as an interview, then use <a class="wl" data-go="methods/writing-an-engineering-knowledge-graph">Writing an engineering knowledge graph</a> to turn the capture into an atomic, contextually linked note.</p>
     </div>`;
     return;
   }
@@ -1101,8 +1101,8 @@ function renderCapture() {
   const q = bank.questions[capture.i];
   m.innerHTML = `<div class="capture">
     <h2>${bank.label}</h2>
-    ${capture.i === 0 ? `<div class="qcard"><div class="qnum">Title</div><div class="q">Give this note a title</div>
-      <input id="cap-title" value="${esc(capture.title)}" placeholder="e.g. Carter St Lidcombe pier inspection"></div>` : ''}
+    ${capture.i === 0 ? `<div class="qcard"><div class="qnum">Title</div><div class="q">State one reusable idea as a complete statement or verb–noun phrase</div>
+      <input id="cap-title" value="${esc(capture.title)}" placeholder="e.g. Groundwater observations require a stated observation time" required></div>` : ''}
     <div class="qcard">
       <div class="qnum">Question ${capture.i + 1} of ${bank.questions.length}</div>
       <div class="q">${esc(q.q)}</div>
@@ -1121,38 +1121,50 @@ function renderCapture() {
   const input = $('cap-in');
   input.focus();
   const save = () => { capture.answers[q.k] = input.value.trim(); if ($('cap-title')) capture.title = $('cap-title').value.trim(); };
-  $('cap-next').onclick = () => { save(); capture.i++; renderCapture(); };
-  $('cap-skip').onclick = () => { capture.answers[q.k] = ''; capture.i++; renderCapture(); };
+  const requireTitle = () => {
+    const titleInput = $('cap-title');
+    if (!titleInput) return true;
+    capture.title = titleInput.value.trim();
+    if (capture.title) { titleInput.setCustomValidity(''); return true; }
+    titleInput.setCustomValidity('State one reusable idea before continuing.');
+    titleInput.reportValidity();
+    titleInput.focus();
+    return false;
+  };
+  if ($('cap-title')) $('cap-title').oninput = () => $('cap-title').setCustomValidity('');
+  $('cap-next').onclick = () => { save(); if (!requireTitle()) return; capture.i++; renderCapture(); };
+  $('cap-skip').onclick = () => { if (!requireTitle()) return; capture.answers[q.k] = ''; capture.i++; renderCapture(); };
   $('cap-back').onclick = () => { save(); capture.i--; renderCapture(); };
   input.onkeydown = (e) => {
-    if (e.key === 'Enter' && (e.metaKey || e.ctrlKey || q.short)) { e.preventDefault(); save(); capture.i++; renderCapture(); }
+    if (e.key === 'Enter' && (e.metaKey || e.ctrlKey || q.short)) { e.preventDefault(); save(); if (!requireTitle()) return; capture.i++; renderCapture(); }
   };
 }
 
 function slugify(s) {
-  return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'untitled';
+  return s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 110).replace(/-$/, '') || 'untitled';
 }
 
 function renderCaptureOutput() {
   const bank = BANKS[capture.bank];
-  const title = capture.title || bank.label;
+  const title = capture.title.trim();
+  if (!title) { capture.i = 0; renderCapture(); return; }
   const today = new Date().toISOString().slice(0, 10);
   const answered = bank.questions.filter((q) => (capture.answers[q.k] ?? '').length);
   const skipped = bank.questions.filter((q) => !(capture.answers[q.k] ?? '').length);
 
-  let md = `---\ntitle: ${title}\ntype: ${bank.type}\ntags: [${bank.tags.join(', ')}]\nupdated: ${today}\n---\n\n# ${title}\n\n`;
+  let md = `---\ntitle: ${JSON.stringify(title)}\ntype: ${bank.type}\ntags: [${bank.tags.join(', ')}]\nstatus: seed\nupdated: ${today}\n---\n\n# ${title}\n\n`;
   for (const q of answered) {
     md += `## ${q.q.replace(/\?$/, '')}\n\n${capture.answers[q.k]}\n\n`;
   }
   if (skipped.length) {
     md += `## Not yet captured\n\n${skipped.map((q) => `- ${q.q}`).join('\n')}\n\n`;
   }
-  md += `## Related\n\n- [[Index]]\n`;
+  md += `This seed capture returns to [[Index|the Second Brain index]] until its reusable idea is connected through inline links that explain which existing concepts it uses, qualifies or changes.\n`;
 
   const path = `second-brain/${bank.dir}/${slugify(title)}.md`;
   $('main').innerHTML = `<div class="capture">
     <h2>Note ready</h2>
-    <p class="hint">Save as <code>${path}</code>, then run <code>node scripts/build-vault-index.mjs</code> and redeploy. Add <code>[[wikilinks]]</code> to connect it — an unlinked note is one you will not find again.</p>
+    <p class="hint">Save as <code>${path}</code>. Before promotion, replace the seed index sentence with contextual <code>[[wikilinks|inline links]]</code> to existing concepts, then use the reviewed vault-index workflow and verify zero unresolved links.</p>
     <textarea id="capture-out" spellcheck="false">${esc(md)}</textarea>
     <div class="qnav" style="margin-top:10px">
       <button class="btn primary" id="cap-copy">Copy Markdown</button>
@@ -1263,7 +1275,7 @@ fetch('vault.json', { cache: 'no-cache' })
   })
   .catch((err) => {
     $('main').innerHTML = `<div class="results"><h2>Vault not loaded</h2><p class="hint">${esc(String(err.message))}</p>
-      <p class="hint">Run <code>node scripts/build-vault-index.mjs</code> to generate <code>vault.json</code> from the Markdown.</p></div>`;
+      <p class="hint">Use the reviewed incremental vault-index workflow, then verify note, link, tag and unresolved counts before publishing.</p></div>`;
   });
 </script>
 <script>

@@ -61,6 +61,7 @@ document.
 
 ## Working with AI
 
+- [[writing-an-engineering-knowledge-graph|Writing an engineering knowledge graph]] — narrative MOC for atomic notes, contextual links and bottom-up clusters
 - [[Reverse prompting]] — hand over context, let the agent ask what it is missing
 - [[Graph engineering]] — dependency maps, the fake-edge test, diamonds and checkers
 - [[second-brain-supercortex-swarm|Second Brain supercortex swarm]] — safe parallel-agent architecture, evidence, checkers and verified telemetry

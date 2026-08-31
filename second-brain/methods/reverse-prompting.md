@@ -3,7 +3,8 @@ title: Reverse prompting
 type: method
 tags: [ai, workflow, capture]
 aliases: [reverse prompt, interview capture]
-updated: 2026-07-29
+status: growing
+updated: 2026-08-31
 ---
 
 # Reverse prompting
@@ -39,8 +40,10 @@ pick a note type and it interviews you, then emits a vault-ready Markdown note
 with frontmatter, tags and wikilinks. The questions are a fixed bank rather than
 an LLM, so it works offline and produces the same structure every time. A live
 model asking follow-ups would need an API key and a backend, which the static
-worker does not have.
-
-## Related
-
-- [[Template - site inspection note]]
+worker does not have. The captured answer should become
+[[atomic-notes-state-one-reusable-engineering-idea|one reusable idea per note]]
+rather than a transcript dump. When the capture concerns field evidence,
+[[template-site-inspection-note|the site-inspection template]] preserves the
+observation context; when it exposes dependencies between tasks,
+[[graph-engineering|the dependency graph]] records which output must feed the
+next step.

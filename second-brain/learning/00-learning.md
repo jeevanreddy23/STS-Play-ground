@@ -27,6 +27,12 @@ The vault as a *recursive* learning system, not a filing cabinet. One cycle:
    (`gen-learning.py`), so a refined note automatically becomes refined cards.
    The next Drill runs on the improved vault. That closure is the recursion.
 
+When a capture becomes reusable knowledge,
+[[descriptive-titles-turn-links-into-readable-claims|a descriptive title makes
+the resulting link readable as a claim]] and
+[[writing-an-engineering-knowledge-graph|the knowledge-graph writing MOC]] shows
+how to connect it without forcing a premature folder taxonomy.
+
 ## Learning paths
 
 - [[Learning path - Field and laboratory testing]]
@@ -57,7 +63,6 @@ The vault as a *recursive* learning system, not a filing cabinet. One cycle:
 - [[Flashcards - Monitoring and vibration]]
 - [[Flashcards - General practice]]
 
-## Related
-
-- [[Skills]]
-- [[Index]]
+The loop draws its executable procedures from [[Skills|the skill registry]] and
+returns mature learning routes to [[Index|the Second Brain index]], so practice
+changes both the working aid and the route by which it is found.

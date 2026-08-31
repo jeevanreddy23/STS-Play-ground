@@ -10,7 +10,11 @@ updated: 2026-08-31
 # Second Brain supercortex swarm
 
 A safe architecture for a Second Brain that coordinates parallel agents without
-treating speed, scale, or a polished dashboard as proof of correctness.
+treating speed, scale, or a polished dashboard as proof of correctness. The
+broader [Building a Second Brain](https://deepread.com/building-a-second-brain/)
+idea becomes operational here through evidence, decision, and knowledge graphs;
+[[writing-an-engineering-knowledge-graph|the authoring MOC]] governs how those
+knowledge nodes are written and connected.
 
 ## Architecture
 
@@ -124,7 +128,3 @@ proposed.
 - Budgets, permissions, human gates, and stop conditions are enforced and tested.
 - Performance and quality claims link to the logs and definitions that support
   them.
-
-## Related reading
-
-- [Building a Second Brain](https://deepread.com/building-a-second-brain/)

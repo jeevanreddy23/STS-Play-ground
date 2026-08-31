@@ -1,10 +1,10 @@
 {
- "generated": "2026-08-31T08:12:52.256Z",
+ "generated": "2026-08-31T09:28:42.411Z",
  "vault": "second-brain",
  "counts": {
-  "notes": 392,
-  "links": 2191,
-  "tags": 80,
+  "notes": 398,
+  "links": 2226,
+  "tags": 90,
   "unresolved": 0
  },
  "tags": [
@@ -62,7 +62,7 @@
   },
   {
    "tag": "learning",
-   "count": 13
+   "count": 14
   },
   {
    "tag": "section-map",
@@ -85,6 +85,14 @@
    "count": 11
   },
   {
+   "tag": "knowledge-graph",
+   "count": 6
+  },
+  {
+   "tag": "moc",
+   "count": 6
+  },
+  {
    "tag": "piling",
    "count": 6
   },
@@ -93,16 +101,16 @@
    "count": 6
   },
   {
+   "tag": "authoring",
+   "count": 5
+  },
+  {
    "tag": "logging",
    "count": 5
   },
   {
    "tag": "rock",
    "count": 5
-  },
-  {
-   "tag": "moc",
-   "count": 4
   },
   {
    "tag": "ai",
@@ -122,6 +130,10 @@
   },
   {
    "tag": "decision",
+   "count": 2
+  },
+  {
+   "tag": "engineering",
    "count": 2
   },
   {
@@ -149,7 +161,19 @@
    "count": 2
   },
   {
+   "tag": "atomic-notes",
+   "count": 1
+  },
+  {
+   "tag": "bottom-up",
+   "count": 1
+  },
+  {
    "tag": "capture",
+   "count": 1
+  },
+  {
+   "tag": "context",
    "count": 1
   },
   {
@@ -158,6 +182,10 @@
   },
   {
    "tag": "earthquake",
+   "count": 1
+  },
+  {
+   "tag": "emergence",
    "count": 1
   },
   {
@@ -249,6 +277,10 @@
    "count": 1
   },
   {
+   "tag": "navigation",
+   "count": 1
+  },
+  {
    "tag": "observability",
    "count": 1
   },
@@ -327,6 +359,14 @@
   {
    "tag": "western-sydney",
    "count": 1
+  },
+  {
+   "tag": "wikilinks",
+   "count": 1
+  },
+  {
+   "tag": "writing",
+   "count": 1
   }
  ],
  "unresolved": [],
@@ -341,8 +381,8 @@
    ],
    "aliases": [],
    "updated": "2026-08-03",
-   "body": "\n\r\n# STS Second Brain\r\n\r\nStart here. This is a map of content, not a container — every note below lives\r\nin its own file and links onward.\r\n\r\n## Reference library\r\n\r\n- [[Reference library]] — catalogue of the standards, papers and texts held locally\r\n\r\n## Skills\r\n\r\n- [[Skills]] — 323 action-based working aids mined from the reference library's\r\n  practice documents, textbooks, software tutorials and calculation files, plus\r\n  the Rock Mechanics lecture playlist\r\n\r\n## Learning\r\n\r\n- [[Learning loop]] — the recursive cycle: drill flashcards, walk a staged\r\n  learning path, apply it in the field, capture what differed, refine the\r\n  notes, regenerate the decks\r\n\r\n## Section maps\r\n\r\nClause numbers and headings only, so a clause can be found without opening the\r\ndocument.\r\n\r\n- [[Section map - AS 1726:2017]]\r\n- [[Section map - AS 2159:2009]]\r\n- [[Section map - AS 2870:2011]]\r\n- [[Section map - AS 3798:2007]]\r\n- [[Section map - AS 4678:2002]]\r\n\r\n## Standards\r\n\r\n- [[AS 1726 soil and rock description]] — how we describe what comes out of the ground\r\n- [[AS 2159 piling]] — what governs bored pier construction and acceptance\r\n- [[AS 2870 residential site classification]] — reactive site classes\r\n\r\n## Materials\r\n\r\n- [[Soil description order]] — the sequence we write descriptions in\r\n- [[Rock weathering classes]] — XW through FR, and what each means for founding\r\n- [[Rock strength classes]] — EL through EH and the field tests behind them\r\n- [[Weathered siltstone]] — the founding material on most Sydney basin jobs\r\n\r\n## Methods\r\n\r\n- [[Bored pier inspection]] — what to check and record at the base of a pier\r\n- [[Rock socket length]] — how socket length is specified, measured and reported\r\n- [[DCP testing]] — blow counts to allowable bearing pressure\r\n- [[Reduced levels and datums]] — RL conventions and the mistakes that follow from getting them wrong\r\n- [[Groundwater observations]] — what a water level in a hole does and does not tell you\r\n- [[Borehole log conventions]] — how our logs are laid out and why\r\n\r\n## Working with AI\n\n- [[Reverse prompting]] — hand over context, let the agent ask what it is missing\n- [[Graph engineering]] — dependency maps, the fake-edge test, diamonds and checkers\n- [[second-brain-supercortex-swarm|Second Brain supercortex swarm]] — safe parallel-agent architecture, evidence, checkers and verified telemetry\n- [[particle-swarm-optimization-for-geotechnical-search|Particle swarm optimization for geotechnical search]] — evidence-safe optimizer selection, constraints, reproducibility and independent validation\n\n## Decisions\n\r\n- [[Why pile data carries provenance]] — the Field state model in the pile viewer\r\n- [[Socket compliance is indeterminate by default]] — why unknown never reads as pass\r\n\r\n## Templates\r\n\r\n- [[Template - site inspection note]]\r\n- [[Template - decision]]\n",
-   "text": "STS Second Brain Start here. This is a map of content, not a container — every note below lives in its own file and links onward. Reference library Reference library — catalogue of the standards, papers and texts held locally Skills Skills — 323 action based working aids mined from the reference library's practice documents, textbooks, software tutorials and calculation files, plus the Rock Mechanics lecture playlist Learning Learning loop — the recursive cycle: drill flashcards, walk a staged learning path, apply it in the field, capture what differed, refine the notes, regenerate the decks Section maps Clause numbers and headings only, so a clause can be found without opening the document. Section map AS 1726:2017 Section map AS 2159:2009 Section map AS 2870:2011 Section map AS 3798:2007 Section map AS 4678:2002 Standards AS 1726 soil and rock description — how we describe what comes out of the ground AS 2159 piling — what governs bored pier construction and acceptance AS 2870 residential site classification — reactive site classes Materials Soil description order — the sequence we write descriptions in Rock weathering classes — XW through FR, and what each means for founding Rock strength classes — EL through EH and the field tests behind them Weathered siltstone — the founding material on most Sydney basin jobs Methods Bored pier inspection — what to check and record at the base of a pier Rock socket length — how socket length is specified, measured and reported DCP testing — blow counts to allowable bearing pressure Reduced levels and datums — RL conventions and the mistakes that follow from getting them wrong Groundwater observations — what a water level in a hole does and does not tell you Borehole log conventions — how our logs are laid out and why Working with AI Reverse prompting — hand over context, let the agent ask what it is missing Graph engineering — dependency maps, the fake edge test, diamonds and checkers Second Brain supercortex swarm — safe parallel agent architecture, evidence, checkers and verified telemetry Particle swarm optimization for geotechnical search — evidence safe optimizer selection, constraints, reproducibility and independent validation Decisions Why pile data carries provenance — the Field state model in the pile viewer Socket compliance is indeterminate by default — why unknown never reads as pass Templates Template site inspection note Template decision",
+   "body": "\n\r\n# STS Second Brain\r\n\r\nStart here. This is a map of content, not a container — every note below lives\r\nin its own file and links onward.\r\n\r\n## Reference library\r\n\r\n- [[Reference library]] — catalogue of the standards, papers and texts held locally\r\n\r\n## Skills\r\n\r\n- [[Skills]] — 323 action-based working aids mined from the reference library's\r\n  practice documents, textbooks, software tutorials and calculation files, plus\r\n  the Rock Mechanics lecture playlist\r\n\r\n## Learning\r\n\r\n- [[Learning loop]] — the recursive cycle: drill flashcards, walk a staged\r\n  learning path, apply it in the field, capture what differed, refine the\r\n  notes, regenerate the decks\r\n\r\n## Section maps\r\n\r\nClause numbers and headings only, so a clause can be found without opening the\r\ndocument.\r\n\r\n- [[Section map - AS 1726:2017]]\r\n- [[Section map - AS 2159:2009]]\r\n- [[Section map - AS 2870:2011]]\r\n- [[Section map - AS 3798:2007]]\r\n- [[Section map - AS 4678:2002]]\r\n\r\n## Standards\r\n\r\n- [[AS 1726 soil and rock description]] — how we describe what comes out of the ground\r\n- [[AS 2159 piling]] — what governs bored pier construction and acceptance\r\n- [[AS 2870 residential site classification]] — reactive site classes\r\n\r\n## Materials\r\n\r\n- [[Soil description order]] — the sequence we write descriptions in\r\n- [[Rock weathering classes]] — XW through FR, and what each means for founding\r\n- [[Rock strength classes]] — EL through EH and the field tests behind them\r\n- [[Weathered siltstone]] — the founding material on most Sydney basin jobs\r\n\r\n## Methods\r\n\r\n- [[Bored pier inspection]] — what to check and record at the base of a pier\r\n- [[Rock socket length]] — how socket length is specified, measured and reported\r\n- [[DCP testing]] — blow counts to allowable bearing pressure\r\n- [[Reduced levels and datums]] — RL conventions and the mistakes that follow from getting them wrong\r\n- [[Groundwater observations]] — what a water level in a hole does and does not tell you\r\n- [[Borehole log conventions]] — how our logs are laid out and why\r\n\r\n## Working with AI\n\n- [[writing-an-engineering-knowledge-graph|Writing an engineering knowledge graph]] — narrative MOC for atomic notes, contextual links and bottom-up clusters\n- [[Reverse prompting]] — hand over context, let the agent ask what it is missing\n- [[Graph engineering]] — dependency maps, the fake-edge test, diamonds and checkers\n- [[second-brain-supercortex-swarm|Second Brain supercortex swarm]] — safe parallel-agent architecture, evidence, checkers and verified telemetry\n- [[particle-swarm-optimization-for-geotechnical-search|Particle swarm optimization for geotechnical search]] — evidence-safe optimizer selection, constraints, reproducibility and independent validation\n\n## Decisions\n\r\n- [[Why pile data carries provenance]] — the Field state model in the pile viewer\r\n- [[Socket compliance is indeterminate by default]] — why unknown never reads as pass\r\n\r\n## Templates\r\n\r\n- [[Template - site inspection note]]\r\n- [[Template - decision]]\n",
+   "text": "STS Second Brain Start here. This is a map of content, not a container — every note below lives in its own file and links onward. Reference library Reference library — catalogue of the standards, papers and texts held locally Skills Skills — 323 action based working aids mined from the reference library's practice documents, textbooks, software tutorials and calculation files, plus the Rock Mechanics lecture playlist Learning Learning loop — the recursive cycle: drill flashcards, walk a staged learning path, apply it in the field, capture what differed, refine the notes, regenerate the decks Section maps Clause numbers and headings only, so a clause can be found without opening the document. Section map AS 1726:2017 Section map AS 2159:2009 Section map AS 2870:2011 Section map AS 3798:2007 Section map AS 4678:2002 Standards AS 1726 soil and rock description — how we describe what comes out of the ground AS 2159 piling — what governs bored pier construction and acceptance AS 2870 residential site classification — reactive site classes Materials Soil description order — the sequence we write descriptions in Rock weathering classes — XW through FR, and what each means for founding Rock strength classes — EL through EH and the field tests behind them Weathered siltstone — the founding material on most Sydney basin jobs Methods Bored pier inspection — what to check and record at the base of a pier Rock socket length — how socket length is specified, measured and reported DCP testing — blow counts to allowable bearing pressure Reduced levels and datums — RL conventions and the mistakes that follow from getting them wrong Groundwater observations — what a water level in a hole does and does not tell you Borehole log conventions — how our logs are laid out and why Working with AI Writing an engineering knowledge graph — narrative MOC for atomic notes, contextual links and bottom up clusters Reverse prompting — hand over context, let the agent ask what it is missing Graph engineering — dependency maps, the fake edge test, diamonds and checkers Second Brain supercortex swarm — safe parallel agent architecture, evidence, checkers and verified telemetry Particle swarm optimization for geotechnical search — evidence safe optimizer selection, constraints, reproducibility and independent validation Decisions Why pile data carries provenance — the Field state model in the pile viewer Socket compliance is indeterminate by default — why unknown never reads as pass Templates Template site inspection note Template decision",
    "resolved": [
     {
      "slug": "library/00-library",
@@ -459,6 +499,10 @@
     {
      "slug": "methods/particle-swarm-optimization-for-geotechnical-search",
      "label": "Particle swarm optimization for geotechnical search"
+    },
+    {
+     "slug": "methods/writing-an-engineering-knowledge-graph",
+     "label": "Writing an engineering knowledge graph"
     }
    ],
    "backlinks": [
@@ -533,6 +577,8 @@
     "00-index",
     "decisions/socket-compliance-is-indeterminate-by-default",
     "library/reference-texts",
+    "methods/atomic-notes-state-one-reusable-engineering-idea",
+    "methods/contextual-links-state-why-engineering-concepts-connect",
     "methods/reduced-levels-and-datums",
     "methods/rock-socket-length",
     "methods/second-brain-supercortex-swarm"
@@ -549,8 +595,8 @@
    ],
    "aliases": [],
    "updated": "2026-08-02",
-   "body": "\n# Learning loop\n\nThe vault as a *recursive* learning system, not a filing cabinet. One cycle:\n\n1. **Drill.** Work a flashcard deck below (Obsidian's Spaced Repetition plugin\n   reads the `#flashcards/...` tags; on the web viewer, read the deck and\n   self-test). Failed cards name the skills to reread.\n2. **Study.** Walk the learning path for the weakest area — each path is\n   staged observe → measure → calculate → judge, and is meant to be re-entered\n   whenever a later stage exposes a gap in an earlier one.\n3. **Apply.** Do the field or office work. The skill notes are working aids;\n   the source documents stay the authority.\n4. **Capture.** When reality differs from a note — a form revision, a step the\n   record never showed, a mistake worth remembering — capture it at the moment\n   it happens (the viewer's Capture tab, bank *lesson*, or a quick note in\n   Obsidian) naming the skill it belongs to.\n5. **Refine.** Periodically fold captures back into the skill notes: amend the\n   procedure or caveats, bump `updated`, adjust `confidence`. Then regenerate —\n   the decks and paths are built *from* the skill notes\n   (`gen-learning.py`), so a refined note automatically becomes refined cards.\n   The next Drill runs on the improved vault. That closure is the recursion.\n\n## Learning paths\n\n- [[Learning path - Field and laboratory testing]]\n- [[Learning path - Piling and Sydney rock]]\n- [[Learning path - Rock mechanics]]\n- [[Learning path - Parameters and correlations]]\n- [[Learning path - Salinity and aggressivity]]\n- [[Learning path - Earthworks and specifications]]\n- [[Learning path - Pavements]]\n- [[Learning path - Drainage]]\n- [[Learning path - Working platforms]]\n- [[Learning path - Slope stability]]\n- [[Learning path - Monitoring and vibration]]\n- [[Learning path - General practice]]\n\n## Flashcard decks\n\n- [[Flashcards - Field and laboratory testing]]\n- [[Flashcards - Piling and Sydney rock]]\n- [[Flashcards - Rock mechanics]]\n- [[Flashcards - Parameters and correlations]]\n- [[Flashcards - Salinity and aggressivity]]\n- [[Flashcards - Earthworks and specifications]]\n- [[Flashcards - Pavements]]\n- [[Flashcards - Drainage]]\n- [[Flashcards - Working platforms]]\n- [[Flashcards - Slope stability]]\n- [[Flashcards - Monitoring and vibration]]\n- [[Flashcards - General practice]]\n\n## Related\n\n- [[Skills]]\n- [[Index]]\n",
-   "text": "Learning loop The vault as a recursive learning system, not a filing cabinet. One cycle: 1. Drill. Work a flashcard deck below (Obsidian's Spaced Repetition plugin reads the flashcards/... tags; on the web viewer, read the deck and self test). Failed cards name the skills to reread. 2. Study. Walk the learning path for the weakest area — each path is staged observe → measure → calculate → judge, and is meant to be re entered whenever a later stage exposes a gap in an earlier one. 3. Apply. Do the field or office work. The skill notes are working aids; the source documents stay the authority. 4. Capture. When reality differs from a note — a form revision, a step the record never showed, a mistake worth remembering — capture it at the moment it happens (the viewer's Capture tab, bank lesson , or a quick note in Obsidian) naming the skill it belongs to. 5. Refine. Periodically fold captures back into the skill notes: amend the procedure or caveats, bump updated , adjust confidence . Then regenerate — the decks and paths are built from the skill notes ( gen learning.py ), so a refined note automatically becomes refined cards. The next Drill runs on the improved vault. That closure is the recursion. Learning paths Learning path Field and laboratory testing Learning path Piling and Sydney rock Learning path Rock mechanics Learning path Parameters and correlations Learning path Salinity and aggressivity Learning path Earthworks and specifications Learning path Pavements Learning path Drainage Learning path Working platforms Learning path Slope stability Learning path Monitoring and vibration Learning path General practice Flashcard decks Flashcards Field and laboratory testing Flashcards Piling and Sydney rock Flashcards Rock mechanics Flashcards Parameters and correlations Flashcards Salinity and aggressivity Flashcards Earthworks and specifications Flashcards Pavements Flashcards Drainage Flashcards Working platforms Flashcards Slope stability Flashcards Monitoring and vibration Flashcards General practice Related Skills Index",
+   "body": "\n\r\n# Learning loop\r\n\r\nThe vault as a *recursive* learning system, not a filing cabinet. One cycle:\r\n\r\n1. **Drill.** Work a flashcard deck below (Obsidian's Spaced Repetition plugin\r\n   reads the `#flashcards/...` tags; on the web viewer, read the deck and\r\n   self-test). Failed cards name the skills to reread.\r\n2. **Study.** Walk the learning path for the weakest area — each path is\r\n   staged observe → measure → calculate → judge, and is meant to be re-entered\r\n   whenever a later stage exposes a gap in an earlier one.\r\n3. **Apply.** Do the field or office work. The skill notes are working aids;\r\n   the source documents stay the authority.\r\n4. **Capture.** When reality differs from a note — a form revision, a step the\r\n   record never showed, a mistake worth remembering — capture it at the moment\r\n   it happens (the viewer's Capture tab, bank *lesson*, or a quick note in\r\n   Obsidian) naming the skill it belongs to.\r\n5. **Refine.** Periodically fold captures back into the skill notes: amend the\n   procedure or caveats, bump `updated`, adjust `confidence`. Then regenerate —\r\n   the decks and paths are built *from* the skill notes\n   (`gen-learning.py`), so a refined note automatically becomes refined cards.\n   The next Drill runs on the improved vault. That closure is the recursion.\n\nWhen a capture becomes reusable knowledge,\n[[descriptive-titles-turn-links-into-readable-claims|a descriptive title makes\nthe resulting link readable as a claim]] and\n[[writing-an-engineering-knowledge-graph|the knowledge-graph writing MOC]] shows\nhow to connect it without forcing a premature folder taxonomy.\n\r\n## Learning paths\r\n\r\n- [[Learning path - Field and laboratory testing]]\r\n- [[Learning path - Piling and Sydney rock]]\r\n- [[Learning path - Rock mechanics]]\r\n- [[Learning path - Parameters and correlations]]\r\n- [[Learning path - Salinity and aggressivity]]\r\n- [[Learning path - Earthworks and specifications]]\r\n- [[Learning path - Pavements]]\r\n- [[Learning path - Drainage]]\r\n- [[Learning path - Working platforms]]\r\n- [[Learning path - Slope stability]]\r\n- [[Learning path - Monitoring and vibration]]\r\n- [[Learning path - General practice]]\r\n\r\n## Flashcard decks\r\n\r\n- [[Flashcards - Field and laboratory testing]]\r\n- [[Flashcards - Piling and Sydney rock]]\r\n- [[Flashcards - Rock mechanics]]\r\n- [[Flashcards - Parameters and correlations]]\r\n- [[Flashcards - Salinity and aggressivity]]\r\n- [[Flashcards - Earthworks and specifications]]\r\n- [[Flashcards - Pavements]]\r\n- [[Flashcards - Drainage]]\r\n- [[Flashcards - Working platforms]]\r\n- [[Flashcards - Slope stability]]\r\n- [[Flashcards - Monitoring and vibration]]\r\n- [[Flashcards - General practice]]\r\n\r\nThe loop draws its executable procedures from [[Skills|the skill registry]] and\nreturns mature learning routes to [[Index|the Second Brain index]], so practice\nchanges both the working aid and the route by which it is found.\n",
+   "text": "Learning loop The vault as a recursive learning system, not a filing cabinet. One cycle: 1. Drill. Work a flashcard deck below (Obsidian's Spaced Repetition plugin reads the flashcards/... tags; on the web viewer, read the deck and self test). Failed cards name the skills to reread. 2. Study. Walk the learning path for the weakest area — each path is staged observe → measure → calculate → judge, and is meant to be re entered whenever a later stage exposes a gap in an earlier one. 3. Apply. Do the field or office work. The skill notes are working aids; the source documents stay the authority. 4. Capture. When reality differs from a note — a form revision, a step the record never showed, a mistake worth remembering — capture it at the moment it happens (the viewer's Capture tab, bank lesson , or a quick note in Obsidian) naming the skill it belongs to. 5. Refine. Periodically fold captures back into the skill notes: amend the procedure or caveats, bump updated , adjust confidence . Then regenerate — the decks and paths are built from the skill notes ( gen learning.py ), so a refined note automatically becomes refined cards. The next Drill runs on the improved vault. That closure is the recursion. When a capture becomes reusable knowledge, a descriptive title makes the resulting link readable as a claim and the knowledge graph writing MOC shows how to connect it without forcing a premature folder taxonomy. Learning paths Learning path Field and laboratory testing Learning path Piling and Sydney rock Learning path Rock mechanics Learning path Parameters and correlations Learning path Salinity and aggressivity Learning path Earthworks and specifications Learning path Pavements Learning path Drainage Learning path Working platforms Learning path Slope stability Learning path Monitoring and vibration Learning path General practice Flashcard decks Flashcards Field and laboratory testing Flashcards Piling and Sydney rock Flashcards Rock mechanics Flashcards Parameters and correlations Flashcards Salinity and aggressivity Flashcards Earthworks and specifications Flashcards Pavements Flashcards Drainage Flashcards Working platforms Flashcards Slope stability Flashcards Monitoring and vibration Flashcards General practice The loop draws its executable procedures from the skill registry and returns mature learning routes to the Second Brain index, so practice changes both the working aid and the route by which it is found.",
    "resolved": [
     {
      "slug": "learning/path-testing",
@@ -655,6 +701,14 @@
     {
      "slug": "00-index",
      "label": "Index"
+    },
+    {
+     "slug": "learning/descriptive-titles-turn-links-into-readable-claims",
+     "label": "a descriptive title makes the resulting link readable as a claim"
+    },
+    {
+     "slug": "methods/writing-an-engineering-knowledge-graph",
+     "label": "the knowledge-graph writing MOC"
     }
    ],
    "backlinks": [
@@ -1032,6 +1086,43 @@
    "backlinks": [
     "learning/00-learning",
     "learning/path-working-platforms"
+   ]
+  },
+  {
+   "slug": "learning/descriptive-titles-turn-links-into-readable-claims",
+   "path": "learning/descriptive-titles-turn-links-into-readable-claims.md",
+   "title": "Descriptive titles turn links into readable claims",
+   "type": "learning",
+   "tags": [
+    "learning",
+    "knowledge-graph",
+    "writing"
+   ],
+   "aliases": [],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Descriptive titles turn links into readable claims\n\nA note title should carry enough meaning to complete a sentence. `Memory` names\na topic, but `Active recall strengthens retrieval pathways` states the idea a\nfuture note may need. The descriptive version makes the graph legible without\nopening every node and lets an inline link explain its own destination.\n\nThis changes the capture workflow: first apply\n[[atomic-notes-state-one-reusable-engineering-idea|the one-idea test]], then name\nthe note with a complete statement or a clear verb-noun phrase. Use an alias\nonly when [[contextual-links-state-why-engineering-concepts-connect|the sentence\nneeds different display text]], not to hide a vague canonical title.\n\nThe lesson also limits premature cleanup. Existing short titles should not be\nrenamed in bulk because aliases, external URLs, generated indexes, and remembered\npaths may depend on them. New notes follow the descriptive convention; weak\nlegacy titles are improved only when active work touches them. As\n[[bottom-up-links-reveal-clusters-before-taxonomy|bottom-up links reveal a stable\ncluster]], the cluster can be curated through\n[[writing-an-engineering-knowledge-graph|the engineering knowledge-graph MOC]].\n\nSource: vault-authoring rules supplied by the vault owner on 2026-08-31.\n",
+   "text": "Descriptive titles turn links into readable claims A note title should carry enough meaning to complete a sentence. Memory names a topic, but Active recall strengthens retrieval pathways states the idea a future note may need. The descriptive version makes the graph legible without opening every node and lets an inline link explain its own destination. This changes the capture workflow: first apply the one idea test, then name the note with a complete statement or a clear verb noun phrase. Use an alias only when the sentence needs different display text, not to hide a vague canonical title. The lesson also limits premature cleanup. Existing short titles should not be renamed in bulk because aliases, external URLs, generated indexes, and remembered paths may depend on them. New notes follow the descriptive convention; weak legacy titles are improved only when active work touches them. As bottom up links reveal a stable cluster, the cluster can be curated through the engineering knowledge graph MOC. Source: vault authoring rules supplied by the vault owner on 2026 08 31.",
+   "resolved": [
+    {
+     "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+     "label": "the one-idea test"
+    },
+    {
+     "slug": "methods/contextual-links-state-why-engineering-concepts-connect",
+     "label": "the sentence needs different display text"
+    },
+    {
+     "slug": "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+     "label": "bottom-up links reveal a stable cluster"
+    },
+    {
+     "slug": "methods/writing-an-engineering-knowledge-graph",
+     "label": "the engineering knowledge-graph MOC"
+    }
+   ],
+   "backlinks": [
+    "learning/00-learning"
    ]
   },
   {
@@ -4293,6 +4384,50 @@
    ]
   },
   {
+   "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+   "path": "methods/atomic-notes-state-one-reusable-engineering-idea.md",
+   "title": "Atomic notes state one reusable engineering idea",
+   "type": "method",
+   "tags": [
+    "knowledge-graph",
+    "authoring",
+    "atomic-notes",
+    "engineering"
+   ],
+   "aliases": [],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Atomic notes state one reusable engineering idea\n\nAn atomic engineering note answers one primary question or explains one mechanism that can be reused in more than one project. Its boundary is set by the idea, not by the source document, discipline folder, or meeting in which the idea appeared.\n\nName the file as a complete statement or a verb–noun phrase that exposes the idea before the note is opened. A title such as **Atomic notes state one reusable engineering idea** is more useful than **Notes**, just as **Groundwater reduces effective stress** is more useful than **Groundwater**. A descriptive title turns an inline link into part of the explanation and makes graph search reveal propositions rather than vague topics.\n\nTo draft an atomic note:\n\n1. Write the one-sentence claim or mechanism the note must preserve.\n2. Keep only the definitions, evidence pointers, limits, and examples needed to understand or apply that idea.\n3. Move a second independently reusable idea into its own note and connect the two by explaining their relationship.\n4. Record where the claim came from and distinguish extracted evidence from engineering interpretation.\n\nThe boundary resembles [[graph-engineering|a bounded node in Graph engineering]]: one clear input, one useful output, and explicit edges to concepts it consumes or informs. Those edges should be expressed through [[contextual-links-state-why-engineering-concepts-connect|contextual links that state why concepts connect]], while [[maps-of-content-explain-how-engineering-notes-relate|a Map of Content supplies the larger learning route]] without merging the atomic notes back into a monolith.\n\nAtomicity does not mean removing context. If a note relies on project or field evidence, [[why-pile-data-carries-provenance|provenance must travel with the engineering observation]] so a future reader can distinguish a reusable principle from an unsupported generalisation. Split the note again when two sections could be understood, linked, and maintained independently.\n",
+   "text": "Atomic notes state one reusable engineering idea An atomic engineering note answers one primary question or explains one mechanism that can be reused in more than one project. Its boundary is set by the idea, not by the source document, discipline folder, or meeting in which the idea appeared. Name the file as a complete statement or a verb–noun phrase that exposes the idea before the note is opened. A title such as Atomic notes state one reusable engineering idea is more useful than Notes , just as Groundwater reduces effective stress is more useful than Groundwater . A descriptive title turns an inline link into part of the explanation and makes graph search reveal propositions rather than vague topics. To draft an atomic note: 1. Write the one sentence claim or mechanism the note must preserve. 2. Keep only the definitions, evidence pointers, limits, and examples needed to understand or apply that idea. 3. Move a second independently reusable idea into its own note and connect the two by explaining their relationship. 4. Record where the claim came from and distinguish extracted evidence from engineering interpretation. The boundary resembles a bounded node in Graph engineering: one clear input, one useful output, and explicit edges to concepts it consumes or informs. Those edges should be expressed through contextual links that state why concepts connect, while a Map of Content supplies the larger learning route without merging the atomic notes back into a monolith. Atomicity does not mean removing context. If a note relies on project or field evidence, provenance must travel with the engineering observation so a future reader can distinguish a reusable principle from an unsupported generalisation. Split the note again when two sections could be understood, linked, and maintained independently.",
+   "resolved": [
+    {
+     "slug": "methods/graph-engineering",
+     "label": "a bounded node in Graph engineering"
+    },
+    {
+     "slug": "methods/contextual-links-state-why-engineering-concepts-connect",
+     "label": "contextual links that state why concepts connect"
+    },
+    {
+     "slug": "methods/maps-of-content-explain-how-engineering-notes-relate",
+     "label": "a Map of Content supplies the larger learning route"
+    },
+    {
+     "slug": "decisions/why-pile-data-carries-provenance",
+     "label": "provenance must travel with the engineering observation"
+    }
+   ],
+   "backlinks": [
+    "learning/descriptive-titles-turn-links-into-readable-claims",
+    "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+    "methods/contextual-links-state-why-engineering-concepts-connect",
+    "methods/graph-engineering",
+    "methods/maps-of-content-explain-how-engineering-notes-relate",
+    "methods/reverse-prompting",
+    "methods/writing-an-engineering-knowledge-graph"
+   ]
+  },
+  {
    "slug": "methods/bored-pier-inspection",
    "path": "methods/bored-pier-inspection.md",
    "title": "Bored pier inspection",
@@ -4478,6 +4613,89 @@
    ]
   },
   {
+   "slug": "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+   "path": "methods/bottom-up-links-reveal-clusters-before-taxonomy.md",
+   "title": "Bottom-up links reveal clusters before taxonomy",
+   "type": "method",
+   "tags": [
+    "knowledge-graph",
+    "authoring",
+    "bottom-up",
+    "emergence"
+   ],
+   "aliases": [],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Bottom-up links reveal clusters before taxonomy\n\nBottom-up linking connects a new engineering note to the existing ideas it actually uses before assigning it to a permanent hierarchy. Repeated local relationships then reveal which concepts form a durable cluster. The graph earns its structure from use instead of receiving a speculative taxonomy in advance.\n\nWhen creating a note, search for shared mechanisms, evidence requirements, checks, and decisions. Link only where a sentence can explain the relationship, following [[contextual-links-state-why-engineering-concepts-connect|the contextual-link method]]. A soil-strength note might connect to sampling disturbance because the disturbance affects interpretation; it should not link to every note carrying a soil tag.\n\nKeep the new note bounded by [[atomic-notes-state-one-reusable-engineering-idea|one reusable engineering idea]], then observe which neighbours recur across later work. A cluster becomes a candidate for curation when several notes answer a repeated question, support the same workflow, or depend on the same principle. At that point, [[maps-of-content-explain-how-engineering-notes-relate|a Map of Content can explain the emerging route]] and give it a stable entry point.\n\nFolders and tags may still support storage, access control, or broad filtering, but they should not be treated as proof that concepts are related. [[graph-engineering|Graph engineering distinguishes real dependencies from convenient ordering]], and the same discipline applies here: shared location is not a meaningful edge.\n\nReview clusters periodically rather than freezing the first pattern that appears. Merge duplicate entry points, split overloaded maps, and retain cross-domain links when one mechanism genuinely informs another. Delay formal taxonomy when the evidence is sparse; create an MOC when the relationships are repeated and useful, not simply because a new note needs somewhere to go.\n",
+   "text": "Bottom up links reveal clusters before taxonomy Bottom up linking connects a new engineering note to the existing ideas it actually uses before assigning it to a permanent hierarchy. Repeated local relationships then reveal which concepts form a durable cluster. The graph earns its structure from use instead of receiving a speculative taxonomy in advance. When creating a note, search for shared mechanisms, evidence requirements, checks, and decisions. Link only where a sentence can explain the relationship, following the contextual link method. A soil strength note might connect to sampling disturbance because the disturbance affects interpretation; it should not link to every note carrying a soil tag. Keep the new note bounded by one reusable engineering idea, then observe which neighbours recur across later work. A cluster becomes a candidate for curation when several notes answer a repeated question, support the same workflow, or depend on the same principle. At that point, a Map of Content can explain the emerging route and give it a stable entry point. Folders and tags may still support storage, access control, or broad filtering, but they should not be treated as proof that concepts are related. Graph engineering distinguishes real dependencies from convenient ordering, and the same discipline applies here: shared location is not a meaningful edge. Review clusters periodically rather than freezing the first pattern that appears. Merge duplicate entry points, split overloaded maps, and retain cross domain links when one mechanism genuinely informs another. Delay formal taxonomy when the evidence is sparse; create an MOC when the relationships are repeated and useful, not simply because a new note needs somewhere to go.",
+   "resolved": [
+    {
+     "slug": "methods/contextual-links-state-why-engineering-concepts-connect",
+     "label": "the contextual-link method"
+    },
+    {
+     "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+     "label": "one reusable engineering idea"
+    },
+    {
+     "slug": "methods/maps-of-content-explain-how-engineering-notes-relate",
+     "label": "a Map of Content can explain the emerging route"
+    },
+    {
+     "slug": "methods/graph-engineering",
+     "label": "Graph engineering distinguishes real dependencies from convenient ordering"
+    }
+   ],
+   "backlinks": [
+    "learning/descriptive-titles-turn-links-into-readable-claims",
+    "methods/maps-of-content-explain-how-engineering-notes-relate",
+    "methods/writing-an-engineering-knowledge-graph"
+   ]
+  },
+  {
+   "slug": "methods/contextual-links-state-why-engineering-concepts-connect",
+   "path": "methods/contextual-links-state-why-engineering-concepts-connect.md",
+   "title": "Contextual links state why engineering concepts connect",
+   "type": "method",
+   "tags": [
+    "knowledge-graph",
+    "authoring",
+    "wikilinks",
+    "context"
+   ],
+   "aliases": [],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Contextual links state why engineering concepts connect\n\nA contextual link embeds a relationship inside a complete sentence. The surrounding words identify whether one engineering concept causes, constrains, supports, contradicts, verifies, or depends on another. This preserves the reason for the connection when the note is reviewed months later.\n\nWrite the sentence first, then link the phrase that names the connected idea. Use an alias when the note title would interrupt the grammar. For example, “The note remains auditable because [[why-pile-data-carries-provenance|the interpreted value retains its provenance]]” records more knowledge than a bare link to the provenance note. The target remains descriptively named while the displayed phrase fits the current explanation.\n\nBefore adding a link, complete this prompt: **This note connects to that note because…** Put the answer into the prose. If no useful relationship can be stated, do not add the edge merely to increase graph density. This applies [[graph-engineering|the real-edge test from Graph engineering]] to authoring: a visible connection should represent an actual transfer of meaning.\n\nContextual links also protect atomic boundaries. Rather than repeating a second concept in full, link to [[atomic-notes-state-one-reusable-engineering-idea|the atomic note that owns that reusable idea]] and explain how it affects the present concept. When several such connections form a coherent route, [[maps-of-content-explain-how-engineering-notes-relate|a Map of Content can narrate the route]] without replacing the local explanations.\n\nDo not finish a note with an unexplained dump of links. A backlink can reveal that two notes mention each other, but only the sentence records why the relationship matters. During review, read each linked sentence without opening its target; it should still communicate the direction and nature of the connection.\n",
+   "text": "Contextual links state why engineering concepts connect A contextual link embeds a relationship inside a complete sentence. The surrounding words identify whether one engineering concept causes, constrains, supports, contradicts, verifies, or depends on another. This preserves the reason for the connection when the note is reviewed months later. Write the sentence first, then link the phrase that names the connected idea. Use an alias when the note title would interrupt the grammar. For example, “The note remains auditable because the interpreted value retains its provenance” records more knowledge than a bare link to the provenance note. The target remains descriptively named while the displayed phrase fits the current explanation. Before adding a link, complete this prompt: This note connects to that note because… Put the answer into the prose. If no useful relationship can be stated, do not add the edge merely to increase graph density. This applies the real edge test from Graph engineering to authoring: a visible connection should represent an actual transfer of meaning. Contextual links also protect atomic boundaries. Rather than repeating a second concept in full, link to the atomic note that owns that reusable idea and explain how it affects the present concept. When several such connections form a coherent route, a Map of Content can narrate the route without replacing the local explanations. Do not finish a note with an unexplained dump of links. A backlink can reveal that two notes mention each other, but only the sentence records why the relationship matters. During review, read each linked sentence without opening its target; it should still communicate the direction and nature of the connection.",
+   "resolved": [
+    {
+     "slug": "decisions/why-pile-data-carries-provenance",
+     "label": "the interpreted value retains its provenance"
+    },
+    {
+     "slug": "methods/graph-engineering",
+     "label": "the real-edge test from Graph engineering"
+    },
+    {
+     "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+     "label": "the atomic note that owns that reusable idea"
+    },
+    {
+     "slug": "methods/maps-of-content-explain-how-engineering-notes-relate",
+     "label": "a Map of Content can narrate the route"
+    }
+   ],
+   "backlinks": [
+    "learning/descriptive-titles-turn-links-into-readable-claims",
+    "methods/atomic-notes-state-one-reusable-engineering-idea",
+    "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+    "methods/graph-engineering",
+    "methods/maps-of-content-explain-how-engineering-notes-relate",
+    "methods/writing-an-engineering-knowledge-graph"
+   ]
+  },
+  {
    "slug": "methods/dcp-testing",
    "path": "methods/dcp-testing.md",
    "title": "DCP testing",
@@ -4534,9 +4752,9 @@
     "fake edge",
     "checker node"
    ],
-   "updated": "2026-07-29",
-   "body": "\n# Graph engineering\n\nA way of laying out agent work as a dependency map rather than a list of steps.\n\n- **Node** — one unit of work. One input, one output. The smaller and more\n  defined, the more useful.\n- **Edge** — a real dependency. It exists only when the second node consumes\n  what the first produced.\n\n## The fake-edge test\n\nWrite the steps as boxes, draw an arrow between each consecutive pair, then ask\nof every arrow: *does data from A actually go into B?* If not, the arrow is an\nartefact of the order you typed things in, and the wait it imposes is free time\nyou are giving away. Anything with no incoming arrow can start immediately.\n\nMost workflows hold two or three fake edges. \"Review file A, then review file B\"\nis the classic — B never reads A's output.\n\n## The diamond\n\nOne node fans out to several independent nodes, which all converge on one node\nthat combines them. The convergence waits for the slowest branch rather than the\nsum of all branches.\n\nTwo conditions. The parallel nodes must be genuinely independent, and the\nconvergence must actually need all of them. If it only needs one, the rest are\nwasted work.\n\n## Checker nodes\n\nParallelism removes the natural checkpoints where you would have spotted a bad\nresult. A branch that returns nothing, or hallucinates, feeds into synthesis\nalongside good branches and the final answer is confidently wrong — with the\nerror diluted enough to be hard to trace.\n\nA checker sits between the parallel layer and the convergence and does no work\nof its own. It looks for empty outputs, outputs that contradict each other,\noff-topic results, low confidence, and format errors that would break parsing.\nFlagged branches are retried or dropped, never merged.\n\n## Static vs dynamic\n\nStatic graphs are fixed before the run: fast, predictable, auditable. Dynamic\ngraphs grow as they run, with nodes deciding what comes next — flexible, but\nwhat actually ran is not what you drew, which makes debugging and auditing\nharder. Reach for static first. Never use dynamic where you need to audit\nexactly what ran and why, which for engineering work is most of the time.\n\n## Where this already exists in our work\n\nThe `geoflow-verify-graph` skill in this repo is a diamond: independent\nread-only verifier agents fan out, a barrier collects their reports, findings\nare reduced, fixed, and re-verified. The reduce step is the checker.\n\n## Where graphs break\n\nThree failure modes, all worth designing against before you hit them.\n\n**Context collapse.** Fan out to hundreds of nodes and try to feed every raw\noutput into one synthesis step, and you exhaust the context window before\nsynthesis begins. Fix: layer the fan-in — group into batches, summarise each\nbatch, then consolidate the summaries rather than the raw outputs.\n\n**False independence.** Two nodes look independent because neither prompt\nmentions the other, but they write to the same file or share a rate-limited\nAPI. That is a hidden edge. Audit for shared *resources*, not just shared data —\na write conflict needs an edge even with no data dependency.\n\n**Silent node failure.** In a chain a failure stops everything, which is\nannoying but obvious. In a graph one dead node among two hundred disappears into\na report that looks complete. Fix: the fan-in checks the count it received\nagainst the count it expected and says so when they differ, rather than quietly\nsynthesising partial data. This is the same principle as\n[[Socket compliance is indeterminate by default]] — missing input produces a\nstated gap, never a confident answer.\n\n## Loops versus graphs\n\nA loop is one unit of self-improvement: try, measure, adjust, repeat. Its known\nfailure is Goodhart — it optimises the metric you named and nothing else, so a\nbot tuned to close tickets fast closes them fast while satisfaction falls. A\ngraph mitigates this structurally: several nodes with different jobs check each\nother, so no single metric drives the system.\n\nThe shift in practice is that you stop writing the agent that does everything\ntop to bottom and start designing the dependency structure. The agents fill in\nthe nodes; you own the edges.\n\n## Caution for engineering use\n\nThe parallel-then-combine shape is right for review and search. It is wrong for\nanything where one branch's finding should change what another branch looks for\n— which happens often in ground investigation, where a single unexpected result\nshould redirect the whole enquiry rather than being averaged in with the rest.\n\n## Related\n\n- [[Reverse prompting]]\n- [[Socket compliance is indeterminate by default]] — a checker in a different guise\n",
-   "text": "Graph engineering A way of laying out agent work as a dependency map rather than a list of steps. Node — one unit of work. One input, one output. The smaller and more defined, the more useful. Edge — a real dependency. It exists only when the second node consumes what the first produced. The fake edge test Write the steps as boxes, draw an arrow between each consecutive pair, then ask of every arrow: does data from A actually go into B? If not, the arrow is an artefact of the order you typed things in, and the wait it imposes is free time you are giving away. Anything with no incoming arrow can start immediately. Most workflows hold two or three fake edges. \"Review file A, then review file B\" is the classic — B never reads A's output. The diamond One node fans out to several independent nodes, which all converge on one node that combines them. The convergence waits for the slowest branch rather than the sum of all branches. Two conditions. The parallel nodes must be genuinely independent, and the convergence must actually need all of them. If it only needs one, the rest are wasted work. Checker nodes Parallelism removes the natural checkpoints where you would have spotted a bad result. A branch that returns nothing, or hallucinates, feeds into synthesis alongside good branches and the final answer is confidently wrong — with the error diluted enough to be hard to trace. A checker sits between the parallel layer and the convergence and does no work of its own. It looks for empty outputs, outputs that contradict each other, off topic results, low confidence, and format errors that would break parsing. Flagged branches are retried or dropped, never merged. Static vs dynamic Static graphs are fixed before the run: fast, predictable, auditable. Dynamic graphs grow as they run, with nodes deciding what comes next — flexible, but what actually ran is not what you drew, which makes debugging and auditing harder. Reach for static first. Never use dynamic where you need to audit exactly what ran and why, which for engineering work is most of the time. Where this already exists in our work The geoflow verify graph skill in this repo is a diamond: independent read only verifier agents fan out, a barrier collects their reports, findings are reduced, fixed, and re verified. The reduce step is the checker. Where graphs break Three failure modes, all worth designing against before you hit them. Context collapse. Fan out to hundreds of nodes and try to feed every raw output into one synthesis step, and you exhaust the context window before synthesis begins. Fix: layer the fan in — group into batches, summarise each batch, then consolidate the summaries rather than the raw outputs. False independence. Two nodes look independent because neither prompt mentions the other, but they write to the same file or share a rate limited API. That is a hidden edge. Audit for shared resources , not just shared data — a write conflict needs an edge even with no data dependency. Silent node failure. In a chain a failure stops everything, which is annoying but obvious. In a graph one dead node among two hundred disappears into a report that looks complete. Fix: the fan in checks the count it received against the count it expected and says so when they differ, rather than quietly synthesising partial data. This is the same principle as Socket compliance is indeterminate by default — missing input produces a stated gap, never a confident answer. Loops versus graphs A loop is one unit of self improvement: try, measure, adjust, repeat. Its known failure is Goodhart — it optimises the metric you named and nothing else, so a bot tuned to close tickets fast closes them fast while satisfaction falls. A graph mitigates this structurally: several nodes with different jobs check each other, so no single metric drives the system. The shift in practice is that you stop writing the agent that does everything top to bottom and start designing the dependency structure. The agents fill in the nodes; you own the edges. Caution for engineering use The parallel then combine shape is right for review and search. It is wrong for anything where one branch's finding should change what another branch looks for — which happens often in ground investigation, where a single unexpected result should redirect the whole enquiry rather than being averaged in with the rest. Related Reverse prompting Socket compliance is indeterminate by default — a checker in a different guise",
+   "updated": "2026-08-31",
+   "body": "\n\r\n# Graph engineering\r\n\r\nA way of laying out agent work as a dependency map rather than a list of steps.\r\n\r\n- **Node** — one unit of work. One input, one output. The smaller and more\r\n  defined, the more useful.\r\n- **Edge** — a real dependency. It exists only when the second node consumes\r\n  what the first produced.\r\n\r\n## The fake-edge test\r\n\r\nWrite the steps as boxes, draw an arrow between each consecutive pair, then ask\r\nof every arrow: *does data from A actually go into B?* If not, the arrow is an\r\nartefact of the order you typed things in, and the wait it imposes is free time\r\nyou are giving away. Anything with no incoming arrow can start immediately.\r\n\r\nMost workflows hold two or three fake edges. \"Review file A, then review file B\"\r\nis the classic — B never reads A's output.\r\n\r\n## The diamond\r\n\r\nOne node fans out to several independent nodes, which all converge on one node\r\nthat combines them. The convergence waits for the slowest branch rather than the\r\nsum of all branches.\r\n\r\nTwo conditions. The parallel nodes must be genuinely independent, and the\r\nconvergence must actually need all of them. If it only needs one, the rest are\r\nwasted work.\r\n\r\n## Checker nodes\r\n\r\nParallelism removes the natural checkpoints where you would have spotted a bad\r\nresult. A branch that returns nothing, or hallucinates, feeds into synthesis\r\nalongside good branches and the final answer is confidently wrong — with the\r\nerror diluted enough to be hard to trace.\r\n\r\nA checker sits between the parallel layer and the convergence and does no work\r\nof its own. It looks for empty outputs, outputs that contradict each other,\r\noff-topic results, low confidence, and format errors that would break parsing.\r\nFlagged branches are retried or dropped, never merged.\r\n\r\n## Static vs dynamic\r\n\r\nStatic graphs are fixed before the run: fast, predictable, auditable. Dynamic\r\ngraphs grow as they run, with nodes deciding what comes next — flexible, but\r\nwhat actually ran is not what you drew, which makes debugging and auditing\r\nharder. Reach for static first. Never use dynamic where you need to audit\r\nexactly what ran and why, which for engineering work is most of the time.\r\n\r\n## Where this already exists in our work\r\n\r\nThe `geoflow-verify-graph` skill in this repo is a diamond: independent\r\nread-only verifier agents fan out, a barrier collects their reports, findings\r\nare reduced, fixed, and re-verified. The reduce step is the checker.\r\n\r\n## Where graphs break\r\n\r\nThree failure modes, all worth designing against before you hit them.\r\n\r\n**Context collapse.** Fan out to hundreds of nodes and try to feed every raw\r\noutput into one synthesis step, and you exhaust the context window before\r\nsynthesis begins. Fix: layer the fan-in — group into batches, summarise each\r\nbatch, then consolidate the summaries rather than the raw outputs.\r\n\r\n**False independence.** Two nodes look independent because neither prompt\r\nmentions the other, but they write to the same file or share a rate-limited\r\nAPI. That is a hidden edge. Audit for shared *resources*, not just shared data —\r\na write conflict needs an edge even with no data dependency.\r\n\r\n**Silent node failure.** In a chain a failure stops everything, which is\r\nannoying but obvious. In a graph one dead node among two hundred disappears into\r\na report that looks complete. Fix: the fan-in checks the count it received\r\nagainst the count it expected and says so when they differ, rather than quietly\r\nsynthesising partial data. This is the same principle as\r\n[[Socket compliance is indeterminate by default]] — missing input produces a\r\nstated gap, never a confident answer.\r\n\r\n## Loops versus graphs\r\n\r\nA loop is one unit of self-improvement: try, measure, adjust, repeat. Its known\r\nfailure is Goodhart — it optimises the metric you named and nothing else, so a\r\nbot tuned to close tickets fast closes them fast while satisfaction falls. A\r\ngraph mitigates this structurally: several nodes with different jobs check each\r\nother, so no single metric drives the system.\r\n\r\nThe shift in practice is that you stop writing the agent that does everything\ntop to bottom and start designing the dependency structure. The agents fill in\nthe nodes; you own the edges. That same discipline applies to knowledge work:\n[[atomic-notes-state-one-reusable-engineering-idea|an atomic note behaves like a bounded node]],\nwhile [[contextual-links-state-why-engineering-concepts-connect|a contextual link records the reason for an edge]].\n\r\n## Caution for engineering use\r\n\r\nThe parallel-then-combine shape is right for review and search. It is wrong for\nanything where one branch's finding should change what another branch looks for\n— which happens often in ground investigation, where a single unexpected result\nshould redirect the whole enquiry rather than being averaged in with the rest.\nUse [[reverse-prompting|Reverse prompting]] before fixing the graph when missing\ninputs could change its shape. During verification,\n[[socket-compliance-is-indeterminate-by-default|treating missing evidence as indeterminate]]\nprovides the same protection as a checker node: an absent input becomes a stated\ngap instead of a confident result.\n",
+   "text": "Graph engineering A way of laying out agent work as a dependency map rather than a list of steps. Node — one unit of work. One input, one output. The smaller and more defined, the more useful. Edge — a real dependency. It exists only when the second node consumes what the first produced. The fake edge test Write the steps as boxes, draw an arrow between each consecutive pair, then ask of every arrow: does data from A actually go into B? If not, the arrow is an artefact of the order you typed things in, and the wait it imposes is free time you are giving away. Anything with no incoming arrow can start immediately. Most workflows hold two or three fake edges. \"Review file A, then review file B\" is the classic — B never reads A's output. The diamond One node fans out to several independent nodes, which all converge on one node that combines them. The convergence waits for the slowest branch rather than the sum of all branches. Two conditions. The parallel nodes must be genuinely independent, and the convergence must actually need all of them. If it only needs one, the rest are wasted work. Checker nodes Parallelism removes the natural checkpoints where you would have spotted a bad result. A branch that returns nothing, or hallucinates, feeds into synthesis alongside good branches and the final answer is confidently wrong — with the error diluted enough to be hard to trace. A checker sits between the parallel layer and the convergence and does no work of its own. It looks for empty outputs, outputs that contradict each other, off topic results, low confidence, and format errors that would break parsing. Flagged branches are retried or dropped, never merged. Static vs dynamic Static graphs are fixed before the run: fast, predictable, auditable. Dynamic graphs grow as they run, with nodes deciding what comes next — flexible, but what actually ran is not what you drew, which makes debugging and auditing harder. Reach for static first. Never use dynamic where you need to audit exactly what ran and why, which for engineering work is most of the time. Where this already exists in our work The geoflow verify graph skill in this repo is a diamond: independent read only verifier agents fan out, a barrier collects their reports, findings are reduced, fixed, and re verified. The reduce step is the checker. Where graphs break Three failure modes, all worth designing against before you hit them. Context collapse. Fan out to hundreds of nodes and try to feed every raw output into one synthesis step, and you exhaust the context window before synthesis begins. Fix: layer the fan in — group into batches, summarise each batch, then consolidate the summaries rather than the raw outputs. False independence. Two nodes look independent because neither prompt mentions the other, but they write to the same file or share a rate limited API. That is a hidden edge. Audit for shared resources , not just shared data — a write conflict needs an edge even with no data dependency. Silent node failure. In a chain a failure stops everything, which is annoying but obvious. In a graph one dead node among two hundred disappears into a report that looks complete. Fix: the fan in checks the count it received against the count it expected and says so when they differ, rather than quietly synthesising partial data. This is the same principle as Socket compliance is indeterminate by default — missing input produces a stated gap, never a confident answer. Loops versus graphs A loop is one unit of self improvement: try, measure, adjust, repeat. Its known failure is Goodhart — it optimises the metric you named and nothing else, so a bot tuned to close tickets fast closes them fast while satisfaction falls. A graph mitigates this structurally: several nodes with different jobs check each other, so no single metric drives the system. The shift in practice is that you stop writing the agent that does everything top to bottom and start designing the dependency structure. The agents fill in the nodes; you own the edges. That same discipline applies to knowledge work: an atomic note behaves like a bounded node, while a contextual link records the reason for an edge. Caution for engineering use The parallel then combine shape is right for review and search. It is wrong for anything where one branch's finding should change what another branch looks for — which happens often in ground investigation, where a single unexpected result should redirect the whole enquiry rather than being averaged in with the rest. Use Reverse prompting before fixing the graph when missing inputs could change its shape. During verification, treating missing evidence as indeterminate provides the same protection as a checker node: an absent input becomes a stated gap instead of a confident result.",
    "resolved": [
     {
      "slug": "decisions/socket-compliance-is-indeterminate-by-default",
@@ -4545,13 +4763,28 @@
     {
      "slug": "methods/reverse-prompting",
      "label": "Reverse prompting"
+    },
+    {
+     "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+     "label": "an atomic note behaves like a bounded node"
+    },
+    {
+     "slug": "methods/contextual-links-state-why-engineering-concepts-connect",
+     "label": "a contextual link records the reason for an edge"
     }
    ],
    "backlinks": [
     "00-index",
+    "methods/atomic-notes-state-one-reusable-engineering-idea",
+    "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+    "methods/contextual-links-state-why-engineering-concepts-connect",
+    "methods/maps-of-content-explain-how-engineering-notes-relate",
     "methods/particle-swarm-optimization-for-geotechnical-search",
-    "methods/second-brain-supercortex-swarm"
-   ]
+    "methods/reverse-prompting",
+    "methods/second-brain-supercortex-swarm",
+    "methods/writing-an-engineering-knowledge-graph"
+   ],
+   "status": "growing"
   },
   {
    "slug": "methods/groundwater-observations",
@@ -4656,6 +4889,47 @@
    ]
   },
   {
+   "slug": "methods/maps-of-content-explain-how-engineering-notes-relate",
+   "path": "methods/maps-of-content-explain-how-engineering-notes-relate.md",
+   "title": "Maps of Content explain how engineering notes relate",
+   "type": "method",
+   "tags": [
+    "knowledge-graph",
+    "authoring",
+    "moc",
+    "navigation"
+   ],
+   "aliases": [],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Maps of Content explain how engineering notes relate\n\nA Map of Content (MOC) is a curated explanation of a domain, question, or workflow. It links small notes in a deliberate reading order and tells the reader why each transition matters. Its purpose is orientation and synthesis, not storage of every fact associated with a folder.\n\nStart an MOC after several notes have formed a useful cluster or when a recurring task needs a dependable route through the graph. Begin with the question the map answers, then arrange links as a narrative: foundations before consequences, evidence before interpretation, and analysis before checking. For example, an authoring map can begin with [[atomic-notes-state-one-reusable-engineering-idea|how to set a reusable note boundary]], continue through [[contextual-links-state-why-engineering-concepts-connect|how to explain relationships inline]], and finish with [[bottom-up-links-reveal-clusters-before-taxonomy|how repeated connections reveal an emerging cluster]].\n\nEach link should introduce a reason to follow it. If two notes belong together only because they share a folder or tag, the MOC should not pretend there is a conceptual dependency. [[graph-engineering|Graph engineering]] provides a useful test: an arrow is meaningful when the next idea consumes, checks, qualifies, or extends the previous one. The same test keeps an MOC from becoming a flat index.\n\nMaintain the map as the cluster changes. Add a route when it answers a recurring engineering question; split the map when it tries to serve unrelated questions; remove a link when its explanatory role disappears. New notes can link locally first, because [[bottom-up-links-reveal-clusters-before-taxonomy|bottom-up linking should reveal structure before the MOC formalises it]].\n\nAn MOC may include a compact checklist or sequence, but it should not duplicate the full content of its linked notes. The map remains a nexus: it gives the reader a coherent path while each atomic note remains independently understandable and reusable.\n",
+   "text": "Maps of Content explain how engineering notes relate A Map of Content (MOC) is a curated explanation of a domain, question, or workflow. It links small notes in a deliberate reading order and tells the reader why each transition matters. Its purpose is orientation and synthesis, not storage of every fact associated with a folder. Start an MOC after several notes have formed a useful cluster or when a recurring task needs a dependable route through the graph. Begin with the question the map answers, then arrange links as a narrative: foundations before consequences, evidence before interpretation, and analysis before checking. For example, an authoring map can begin with how to set a reusable note boundary, continue through how to explain relationships inline, and finish with how repeated connections reveal an emerging cluster. Each link should introduce a reason to follow it. If two notes belong together only because they share a folder or tag, the MOC should not pretend there is a conceptual dependency. Graph engineering provides a useful test: an arrow is meaningful when the next idea consumes, checks, qualifies, or extends the previous one. The same test keeps an MOC from becoming a flat index. Maintain the map as the cluster changes. Add a route when it answers a recurring engineering question; split the map when it tries to serve unrelated questions; remove a link when its explanatory role disappears. New notes can link locally first, because bottom up linking should reveal structure before the MOC formalises it. An MOC may include a compact checklist or sequence, but it should not duplicate the full content of its linked notes. The map remains a nexus: it gives the reader a coherent path while each atomic note remains independently understandable and reusable.",
+   "resolved": [
+    {
+     "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+     "label": "how to set a reusable note boundary"
+    },
+    {
+     "slug": "methods/contextual-links-state-why-engineering-concepts-connect",
+     "label": "how to explain relationships inline"
+    },
+    {
+     "slug": "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+     "label": "how repeated connections reveal an emerging cluster"
+    },
+    {
+     "slug": "methods/graph-engineering",
+     "label": "Graph engineering"
+    }
+   ],
+   "backlinks": [
+    "methods/atomic-notes-state-one-reusable-engineering-idea",
+    "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+    "methods/contextual-links-state-why-engineering-concepts-connect",
+    "methods/writing-an-engineering-knowledge-graph"
+   ]
+  },
+  {
    "slug": "methods/particle-swarm-optimization-for-geotechnical-search",
    "path": "methods/particle-swarm-optimization-for-geotechnical-search.md",
    "title": "Particle swarm optimization for geotechnical search",
@@ -4755,9 +5029,9 @@
     "reverse prompt",
     "interview capture"
    ],
-   "updated": "2026-07-29",
-   "body": "\n# Reverse prompting\n\nInstead of writing a prompt, hand over context and let the agent ask what else it\nneeds. The useful form is a single question:\n\n> Based on what you know about me and my goals, what more could I give you so you\n> can help faster and take more off my plate?\n\nThen: *what can you do right now that moves us toward that?*\n\n## Why it works\n\nNot because the model knows things you don't. It works because the model can see\nthe shape of the gap in what you've given it, and asking forces you to articulate\nthings you'd otherwise leave tacit. Most bad AI output traces to missing context\nrather than weak reasoning, and this closes that gap faster than you guessing what\nto include.\n\n## Where it does not\n\nThe model cannot ask about a domain it has no purchase on, so in narrow technical\nwork you still have to seed it. And questions cost your attention — a long\ninterview that produces a note you could have written in two minutes is a net\nloss. Keep interviews short and aimed at knowledge that is genuinely in your head\nand nowhere else.\n\n## How it is used here\n\nThe Capture mode in the [[Index|second brain]] viewer is this idea made concrete:\npick a note type and it interviews you, then emits a vault-ready Markdown note\nwith frontmatter, tags and wikilinks. The questions are a fixed bank rather than\nan LLM, so it works offline and produces the same structure every time. A live\nmodel asking follow-ups would need an API key and a backend, which the static\nworker does not have.\n\n## Related\n\n- [[Template - site inspection note]]\n",
-   "text": "Reverse prompting Instead of writing a prompt, hand over context and let the agent ask what else it needs. The useful form is a single question: Based on what you know about me and my goals, what more could I give you so you can help faster and take more off my plate? Then: what can you do right now that moves us toward that? Why it works Not because the model knows things you don't. It works because the model can see the shape of the gap in what you've given it, and asking forces you to articulate things you'd otherwise leave tacit. Most bad AI output traces to missing context rather than weak reasoning, and this closes that gap faster than you guessing what to include. Where it does not The model cannot ask about a domain it has no purchase on, so in narrow technical work you still have to seed it. And questions cost your attention — a long interview that produces a note you could have written in two minutes is a net loss. Keep interviews short and aimed at knowledge that is genuinely in your head and nowhere else. How it is used here The Capture mode in the second brainIndex viewer is this idea made concrete: pick a note type and it interviews you, then emits a vault ready Markdown note with frontmatter, tags and wikilinks. The questions are a fixed bank rather than an LLM, so it works offline and produces the same structure every time. A live model asking follow ups would need an API key and a backend, which the static worker does not have. Related Template site inspection note",
+   "updated": "2026-08-31",
+   "body": "\n\r\n# Reverse prompting\r\n\r\nInstead of writing a prompt, hand over context and let the agent ask what else it\r\nneeds. The useful form is a single question:\r\n\r\n> Based on what you know about me and my goals, what more could I give you so you\r\n> can help faster and take more off my plate?\r\n\r\nThen: *what can you do right now that moves us toward that?*\r\n\r\n## Why it works\r\n\r\nNot because the model knows things you don't. It works because the model can see\r\nthe shape of the gap in what you've given it, and asking forces you to articulate\r\nthings you'd otherwise leave tacit. Most bad AI output traces to missing context\r\nrather than weak reasoning, and this closes that gap faster than you guessing what\r\nto include.\r\n\r\n## Where it does not\r\n\r\nThe model cannot ask about a domain it has no purchase on, so in narrow technical\r\nwork you still have to seed it. And questions cost your attention — a long\r\ninterview that produces a note you could have written in two minutes is a net\r\nloss. Keep interviews short and aimed at knowledge that is genuinely in your head\r\nand nowhere else.\r\n\r\n## How it is used here\r\n\r\nThe Capture mode in the [[Index|second brain]] viewer is this idea made concrete:\r\npick a note type and it interviews you, then emits a vault-ready Markdown note\r\nwith frontmatter, tags and wikilinks. The questions are a fixed bank rather than\r\nan LLM, so it works offline and produces the same structure every time. A live\r\nmodel asking follow-ups would need an API key and a backend, which the static\nworker does not have. The captured answer should become\n[[atomic-notes-state-one-reusable-engineering-idea|one reusable idea per note]]\nrather than a transcript dump. When the capture concerns field evidence,\n[[template-site-inspection-note|the site-inspection template]] preserves the\nobservation context; when it exposes dependencies between tasks,\n[[graph-engineering|the dependency graph]] records which output must feed the\nnext step.\n",
+   "text": "Reverse prompting Instead of writing a prompt, hand over context and let the agent ask what else it needs. The useful form is a single question: Based on what you know about me and my goals, what more could I give you so you can help faster and take more off my plate? Then: what can you do right now that moves us toward that? Why it works Not because the model knows things you don't. It works because the model can see the shape of the gap in what you've given it, and asking forces you to articulate things you'd otherwise leave tacit. Most bad AI output traces to missing context rather than weak reasoning, and this closes that gap faster than you guessing what to include. Where it does not The model cannot ask about a domain it has no purchase on, so in narrow technical work you still have to seed it. And questions cost your attention — a long interview that produces a note you could have written in two minutes is a net loss. Keep interviews short and aimed at knowledge that is genuinely in your head and nowhere else. How it is used here The Capture mode in the second brain viewer is this idea made concrete: pick a note type and it interviews you, then emits a vault ready Markdown note with frontmatter, tags and wikilinks. The questions are a fixed bank rather than an LLM, so it works offline and produces the same structure every time. A live model asking follow ups would need an API key and a backend, which the static worker does not have. The captured answer should become one reusable idea per note rather than a transcript dump. When the capture concerns field evidence, the site inspection template preserves the observation context; when it exposes dependencies between tasks, the dependency graph records which output must feed the next step.",
    "resolved": [
     {
      "slug": "00-index",
@@ -4766,13 +5040,23 @@
     {
      "slug": "templates/template-site-inspection-note",
      "label": "Template - site inspection note"
+    },
+    {
+     "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+     "label": "one reusable idea per note"
+    },
+    {
+     "slug": "methods/graph-engineering",
+     "label": "the dependency graph"
     }
    ],
    "backlinks": [
     "00-index",
     "methods/graph-engineering",
-    "methods/second-brain-supercortex-swarm"
-   ]
+    "methods/second-brain-supercortex-swarm",
+    "methods/writing-an-engineering-knowledge-graph"
+   ],
+   "status": "growing"
   },
   {
    "slug": "methods/rock-socket-length",
@@ -4852,8 +5136,8 @@
    ],
    "status": "seed",
    "updated": "2026-08-31",
-   "body": "\n\n# Second Brain supercortex swarm\n\nA safe architecture for a Second Brain that coordinates parallel agents without\ntreating speed, scale, or a polished dashboard as proof of correctness.\n\n## Architecture\n\n```text\nrequest + limits\n       |\n       v\nreverse prompt -> dependency graph -> bounded task queue\n                                      |   |   |\n                                      v   v   v\n                                   worker agents\n                                      |   |   |\n                                      v   v   v\n                                  checker nodes\n                                       \\ | /\n                                        v\n                                reviewed integration\n                                        |\n                   +--------------------+--------------------+\n                   v                    v                    v\n             knowledge graph       evidence graph       decision graph\n                   \\                    |                    /\n                    +----------- pattern registry ----------+\n                                        |\n                               telemetry and audit log\n```\n\nThe coordinator begins with [[reverse-prompting|Reverse prompting]] to identify\nmissing inputs, permissions, acceptance criteria, and stop conditions. It then\nuses [[graph-engineering|Graph engineering]] to split the request into nodes with\nreal data dependencies. Independent nodes may run in parallel; nodes that write\nthe same artifact remain serial or receive disjoint write sets.\n\n## Three graphs, three responsibilities\n\n- **Knowledge graph:** concepts and relationships that help agents find relevant\n  context. A connection is a navigation aid, not evidence that a claim is true.\n- **Evidence graph:** source pointers, extracts, timestamps, provenance,\n  confidentiality, and confidence. Derived values retain their lineage, following\n  [[why-pile-data-carries-provenance|Why pile data carries provenance]].\n- **Decision graph:** rules, options, assumptions, approvals, and outcomes. A\n  decision node names the evidence it consumed and records who or what approved\n  it. Engineering-critical decisions require competent human review.\n\n## Parallel execution and checker nodes\n\n1. Give every task one owner, explicit inputs, a bounded output, a write set,\n   acceptance checks, and a time or cost budget.\n2. Start only tasks whose dependencies are satisfied. Cap concurrency according\n   to available compute, rate limits, and review capacity.\n3. Route each output through an independent checker node. Checkers test scope,\n   evidence traceability, links, security, calculations, and task-specific tests.\n4. Reject, retry, or escalate failed outputs. Only passing outputs enter the\n   reviewed integration node; conflicts return to the coordinator.\n5. Require a human gate for design parameters, compliance conclusions, issued\n   wording, destructive actions, credentials, and confidential information.\n\n## Safe pattern sharing\n\nWorkers do not copy one another's unreviewed conclusions. A checker may promote a\nreusable pattern packet containing the problem signature, validated approach,\ntests, limits, source links, version, and expiry or review date. The coordinator\npublishes that packet to a shared registry, and later agents retrieve it by task\nsignature. Failed and superseded patterns remain visible in the audit history so\nthe swarm does not silently repeat them.\n\n## Observability\n\nThe event stream records run, agent, task, parent, and dependency identifiers;\nqueued, running, blocked, checked, failed, and completed timestamps; model and\ntool versions; input and output artifact hashes; checker outcomes; retries;\nerrors; token, cost, and duration totals; and human approvals. Dashboards are\nviews over this append-only telemetry. Counts should reconcile with source logs,\nand sampled artifacts should reproduce from the recorded inputs.\n\nUse [the swarm view](/brain/swarm/) to inspect the visual model. A display of 400\nagents, active code, colourful charts, or flowing particles is **simulated** when\nits events are generated for demonstration. It is **verified telemetry** only\nwhen each displayed state maps to a timestamped run event, task identity,\nartifact, and checker result from the execution system. Label the mode visibly;\nanimation, activity counters, and green status lights are not evidence of work.\n\n## Limits and stop conditions\n\n- Least-privilege tools, sandboxed execution, explicit write sets, secret\n  isolation, and no autonomous publishing or destructive action.\n- Concurrency, time, token, cost, retry, and recursion ceilings enforced by the\n  coordinator rather than left to worker discretion.\n- Stop on missing evidence, conflicting outputs, checker failure, budget breach,\n  excessive error rate, telemetry loss, or a required human decision.\n- More agents can increase duplicated work, coordination overhead, correlated\n  mistakes, review load, and cost. Agent count is not a quality metric.\n\n## Proposed scenario targets requiring logs\n\nThe following are demonstration or performance targets, not facts: launching\n400 agents; sorting gigabytes of legacy files in minutes; completing the project\nin four minutes; flawless architecture; full test coverage; and zero errors.\nEach claim requires retained run logs, dataset size and composition, hardware and\nmodel versions, task and agent counts, wall-clock boundaries, test reports,\ncoverage configuration, error definitions, checker outcomes, and independently\nreproducible artifacts. Until then, describe the scenario as simulated or\nproposed.\n\n## Acceptance checks\n\n- Every task and artifact has traceable ownership, dependencies, and provenance.\n- Every integrated output has an independent checker result.\n- Dashboard counts reconcile with immutable run events and declare simulated or\n  verified mode.\n- Budgets, permissions, human gates, and stop conditions are enforced and tested.\n- Performance and quality claims link to the logs and definitions that support\n  them.\n\n## Related reading\n\n- [Building a Second Brain](https://deepread.com/building-a-second-brain/)\n",
-   "text": "Second Brain supercortex swarm A safe architecture for a Second Brain that coordinates parallel agents without treating speed, scale, or a polished dashboard as proof of correctness. Architecture The coordinator begins with Reverse prompting to identify missing inputs, permissions, acceptance criteria, and stop conditions. It then uses Graph engineering to split the request into nodes with real data dependencies. Independent nodes may run in parallel; nodes that write the same artifact remain serial or receive disjoint write sets. Three graphs, three responsibilities Knowledge graph: concepts and relationships that help agents find relevant context. A connection is a navigation aid, not evidence that a claim is true. Evidence graph: source pointers, extracts, timestamps, provenance, confidentiality, and confidence. Derived values retain their lineage, following Why pile data carries provenance. Decision graph: rules, options, assumptions, approvals, and outcomes. A decision node names the evidence it consumed and records who or what approved it. Engineering critical decisions require competent human review. Parallel execution and checker nodes 1. Give every task one owner, explicit inputs, a bounded output, a write set, acceptance checks, and a time or cost budget. 2. Start only tasks whose dependencies are satisfied. Cap concurrency according to available compute, rate limits, and review capacity. 3. Route each output through an independent checker node. Checkers test scope, evidence traceability, links, security, calculations, and task specific tests. 4. Reject, retry, or escalate failed outputs. Only passing outputs enter the reviewed integration node; conflicts return to the coordinator. 5. Require a human gate for design parameters, compliance conclusions, issued wording, destructive actions, credentials, and confidential information. Safe pattern sharing Workers do not copy one another's unreviewed conclusions. A checker may promote a reusable pattern packet containing the problem signature, validated approach, tests, limits, source links, version, and expiry or review date. The coordinator publishes that packet to a shared registry, and later agents retrieve it by task signature. Failed and superseded patterns remain visible in the audit history so the swarm does not silently repeat them. Observability The event stream records run, agent, task, parent, and dependency identifiers; queued, running, blocked, checked, failed, and completed timestamps; model and tool versions; input and output artifact hashes; checker outcomes; retries; errors; token, cost, and duration totals; and human approvals. Dashboards are views over this append only telemetry. Counts should reconcile with source logs, and sampled artifacts should reproduce from the recorded inputs. Use the swarm view to inspect the visual model. A display of 400 agents, active code, colourful charts, or flowing particles is simulated when its events are generated for demonstration. It is verified telemetry only when each displayed state maps to a timestamped run event, task identity, artifact, and checker result from the execution system. Label the mode visibly; animation, activity counters, and green status lights are not evidence of work. Limits and stop conditions Least privilege tools, sandboxed execution, explicit write sets, secret isolation, and no autonomous publishing or destructive action. Concurrency, time, token, cost, retry, and recursion ceilings enforced by the coordinator rather than left to worker discretion. Stop on missing evidence, conflicting outputs, checker failure, budget breach, excessive error rate, telemetry loss, or a required human decision. More agents can increase duplicated work, coordination overhead, correlated mistakes, review load, and cost. Agent count is not a quality metric. Proposed scenario targets requiring logs The following are demonstration or performance targets, not facts: launching 400 agents; sorting gigabytes of legacy files in minutes; completing the project in four minutes; flawless architecture; full test coverage; and zero errors. Each claim requires retained run logs, dataset size and composition, hardware and model versions, task and agent counts, wall clock boundaries, test reports, coverage configuration, error definitions, checker outcomes, and independently reproducible artifacts. Until then, describe the scenario as simulated or proposed. Acceptance checks Every task and artifact has traceable ownership, dependencies, and provenance. Every integrated output has an independent checker result. Dashboard counts reconcile with immutable run events and declare simulated or verified mode. Budgets, permissions, human gates, and stop conditions are enforced and tested. Performance and quality claims link to the logs and definitions that support them. Related reading Building a Second Brain",
+   "body": "\n\n# Second Brain supercortex swarm\n\nA safe architecture for a Second Brain that coordinates parallel agents without\ntreating speed, scale, or a polished dashboard as proof of correctness. The\nbroader [Building a Second Brain](https://deepread.com/building-a-second-brain/)\nidea becomes operational here through evidence, decision, and knowledge graphs;\n[[writing-an-engineering-knowledge-graph|the authoring MOC]] governs how those\nknowledge nodes are written and connected.\n\n## Architecture\n\n```text\nrequest + limits\n       |\n       v\nreverse prompt -> dependency graph -> bounded task queue\n                                      |   |   |\n                                      v   v   v\n                                   worker agents\n                                      |   |   |\n                                      v   v   v\n                                  checker nodes\n                                       \\ | /\n                                        v\n                                reviewed integration\n                                        |\n                   +--------------------+--------------------+\n                   v                    v                    v\n             knowledge graph       evidence graph       decision graph\n                   \\                    |                    /\n                    +----------- pattern registry ----------+\n                                        |\n                               telemetry and audit log\n```\n\nThe coordinator begins with [[reverse-prompting|Reverse prompting]] to identify\nmissing inputs, permissions, acceptance criteria, and stop conditions. It then\nuses [[graph-engineering|Graph engineering]] to split the request into nodes with\nreal data dependencies. Independent nodes may run in parallel; nodes that write\nthe same artifact remain serial or receive disjoint write sets.\n\n## Three graphs, three responsibilities\n\n- **Knowledge graph:** concepts and relationships that help agents find relevant\n  context. A connection is a navigation aid, not evidence that a claim is true.\n- **Evidence graph:** source pointers, extracts, timestamps, provenance,\n  confidentiality, and confidence. Derived values retain their lineage, following\n  [[why-pile-data-carries-provenance|Why pile data carries provenance]].\n- **Decision graph:** rules, options, assumptions, approvals, and outcomes. A\n  decision node names the evidence it consumed and records who or what approved\n  it. Engineering-critical decisions require competent human review.\n\n## Parallel execution and checker nodes\n\n1. Give every task one owner, explicit inputs, a bounded output, a write set,\n   acceptance checks, and a time or cost budget.\n2. Start only tasks whose dependencies are satisfied. Cap concurrency according\n   to available compute, rate limits, and review capacity.\n3. Route each output through an independent checker node. Checkers test scope,\n   evidence traceability, links, security, calculations, and task-specific tests.\n4. Reject, retry, or escalate failed outputs. Only passing outputs enter the\n   reviewed integration node; conflicts return to the coordinator.\n5. Require a human gate for design parameters, compliance conclusions, issued\n   wording, destructive actions, credentials, and confidential information.\n\n## Safe pattern sharing\n\nWorkers do not copy one another's unreviewed conclusions. A checker may promote a\nreusable pattern packet containing the problem signature, validated approach,\ntests, limits, source links, version, and expiry or review date. The coordinator\npublishes that packet to a shared registry, and later agents retrieve it by task\nsignature. Failed and superseded patterns remain visible in the audit history so\nthe swarm does not silently repeat them.\n\n## Observability\n\nThe event stream records run, agent, task, parent, and dependency identifiers;\nqueued, running, blocked, checked, failed, and completed timestamps; model and\ntool versions; input and output artifact hashes; checker outcomes; retries;\nerrors; token, cost, and duration totals; and human approvals. Dashboards are\nviews over this append-only telemetry. Counts should reconcile with source logs,\nand sampled artifacts should reproduce from the recorded inputs.\n\nUse [the swarm view](/brain/swarm/) to inspect the visual model. A display of 400\nagents, active code, colourful charts, or flowing particles is **simulated** when\nits events are generated for demonstration. It is **verified telemetry** only\nwhen each displayed state maps to a timestamped run event, task identity,\nartifact, and checker result from the execution system. Label the mode visibly;\nanimation, activity counters, and green status lights are not evidence of work.\n\n## Limits and stop conditions\n\n- Least-privilege tools, sandboxed execution, explicit write sets, secret\n  isolation, and no autonomous publishing or destructive action.\n- Concurrency, time, token, cost, retry, and recursion ceilings enforced by the\n  coordinator rather than left to worker discretion.\n- Stop on missing evidence, conflicting outputs, checker failure, budget breach,\n  excessive error rate, telemetry loss, or a required human decision.\n- More agents can increase duplicated work, coordination overhead, correlated\n  mistakes, review load, and cost. Agent count is not a quality metric.\n\n## Proposed scenario targets requiring logs\n\nThe following are demonstration or performance targets, not facts: launching\n400 agents; sorting gigabytes of legacy files in minutes; completing the project\nin four minutes; flawless architecture; full test coverage; and zero errors.\nEach claim requires retained run logs, dataset size and composition, hardware and\nmodel versions, task and agent counts, wall-clock boundaries, test reports,\ncoverage configuration, error definitions, checker outcomes, and independently\nreproducible artifacts. Until then, describe the scenario as simulated or\nproposed.\n\n## Acceptance checks\n\n- Every task and artifact has traceable ownership, dependencies, and provenance.\n- Every integrated output has an independent checker result.\n- Dashboard counts reconcile with immutable run events and declare simulated or\n  verified mode.\n- Budgets, permissions, human gates, and stop conditions are enforced and tested.\n- Performance and quality claims link to the logs and definitions that support\n  them.\n",
+   "text": "Second Brain supercortex swarm A safe architecture for a Second Brain that coordinates parallel agents without treating speed, scale, or a polished dashboard as proof of correctness. The broader Building a Second Brain idea becomes operational here through evidence, decision, and knowledge graphs; the authoring MOC governs how those knowledge nodes are written and connected. Architecture The coordinator begins with Reverse prompting to identify missing inputs, permissions, acceptance criteria, and stop conditions. It then uses Graph engineering to split the request into nodes with real data dependencies. Independent nodes may run in parallel; nodes that write the same artifact remain serial or receive disjoint write sets. Three graphs, three responsibilities Knowledge graph: concepts and relationships that help agents find relevant context. A connection is a navigation aid, not evidence that a claim is true. Evidence graph: source pointers, extracts, timestamps, provenance, confidentiality, and confidence. Derived values retain their lineage, following Why pile data carries provenance. Decision graph: rules, options, assumptions, approvals, and outcomes. A decision node names the evidence it consumed and records who or what approved it. Engineering critical decisions require competent human review. Parallel execution and checker nodes 1. Give every task one owner, explicit inputs, a bounded output, a write set, acceptance checks, and a time or cost budget. 2. Start only tasks whose dependencies are satisfied. Cap concurrency according to available compute, rate limits, and review capacity. 3. Route each output through an independent checker node. Checkers test scope, evidence traceability, links, security, calculations, and task specific tests. 4. Reject, retry, or escalate failed outputs. Only passing outputs enter the reviewed integration node; conflicts return to the coordinator. 5. Require a human gate for design parameters, compliance conclusions, issued wording, destructive actions, credentials, and confidential information. Safe pattern sharing Workers do not copy one another's unreviewed conclusions. A checker may promote a reusable pattern packet containing the problem signature, validated approach, tests, limits, source links, version, and expiry or review date. The coordinator publishes that packet to a shared registry, and later agents retrieve it by task signature. Failed and superseded patterns remain visible in the audit history so the swarm does not silently repeat them. Observability The event stream records run, agent, task, parent, and dependency identifiers; queued, running, blocked, checked, failed, and completed timestamps; model and tool versions; input and output artifact hashes; checker outcomes; retries; errors; token, cost, and duration totals; and human approvals. Dashboards are views over this append only telemetry. Counts should reconcile with source logs, and sampled artifacts should reproduce from the recorded inputs. Use the swarm view to inspect the visual model. A display of 400 agents, active code, colourful charts, or flowing particles is simulated when its events are generated for demonstration. It is verified telemetry only when each displayed state maps to a timestamped run event, task identity, artifact, and checker result from the execution system. Label the mode visibly; animation, activity counters, and green status lights are not evidence of work. Limits and stop conditions Least privilege tools, sandboxed execution, explicit write sets, secret isolation, and no autonomous publishing or destructive action. Concurrency, time, token, cost, retry, and recursion ceilings enforced by the coordinator rather than left to worker discretion. Stop on missing evidence, conflicting outputs, checker failure, budget breach, excessive error rate, telemetry loss, or a required human decision. More agents can increase duplicated work, coordination overhead, correlated mistakes, review load, and cost. Agent count is not a quality metric. Proposed scenario targets requiring logs The following are demonstration or performance targets, not facts: launching 400 agents; sorting gigabytes of legacy files in minutes; completing the project in four minutes; flawless architecture; full test coverage; and zero errors. Each claim requires retained run logs, dataset size and composition, hardware and model versions, task and agent counts, wall clock boundaries, test reports, coverage configuration, error definitions, checker outcomes, and independently reproducible artifacts. Until then, describe the scenario as simulated or proposed. Acceptance checks Every task and artifact has traceable ownership, dependencies, and provenance. Every integrated output has an independent checker result. Dashboard counts reconcile with immutable run events and declare simulated or verified mode. Budgets, permissions, human gates, and stop conditions are enforced and tested. Performance and quality claims link to the logs and definitions that support them.",
    "resolved": [
     {
      "slug": "methods/reverse-prompting",
@@ -4866,11 +5150,69 @@
     {
      "slug": "decisions/why-pile-data-carries-provenance",
      "label": "Why pile data carries provenance"
+    },
+    {
+     "slug": "methods/writing-an-engineering-knowledge-graph",
+     "label": "the authoring MOC"
     }
    ],
    "backlinks": [
     "00-index",
-    "methods/particle-swarm-optimization-for-geotechnical-search"
+    "methods/particle-swarm-optimization-for-geotechnical-search",
+    "methods/writing-an-engineering-knowledge-graph"
+   ]
+  },
+  {
+   "slug": "methods/writing-an-engineering-knowledge-graph",
+   "path": "methods/writing-an-engineering-knowledge-graph.md",
+   "title": "Writing an engineering knowledge graph",
+   "type": "moc",
+   "tags": [
+    "knowledge-graph",
+    "authoring",
+    "moc",
+    "engineering"
+   ],
+   "aliases": [],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Writing an engineering knowledge graph\n\nThis Map of Content provides an authoring route for turning engineering material into a navigable knowledge graph. It begins with note boundaries, makes every edge explanatory, lets useful clusters emerge from practice, and only then curates stable routes through those clusters.\n\n## 1. State one reusable idea\n\nBegin with [[atomic-notes-state-one-reusable-engineering-idea|an atomic note that states one reusable engineering idea]]. A descriptive statement or verb–noun title exposes the note’s meaning in search, backlinks, and inline prose. Keep evidence, limits, and application context with that idea, but split independently maintainable concepts into their own notes.\n\n## 2. Explain each connection in prose\n\nConnect the note through [[contextual-links-state-why-engineering-concepts-connect|contextual links that state why engineering concepts connect]]. Link aliases preserve natural sentences, while the surrounding words record whether the target supports, constrains, checks, or extends the current idea. This gives the knowledge graph semantic edges rather than a collection of unexplained backlinks.\n\n## 3. Let repeated work expose structure\n\nUse [[bottom-up-links-reveal-clusters-before-taxonomy|bottom-up links to reveal clusters before imposing taxonomy]]. Search for actual shared mechanisms and dependencies as each note is written. When the same group of concepts repeatedly answers a real question, the cluster has earned a curated entry point.\n\n## 4. Curate a learning route\n\nBuild [[maps-of-content-explain-how-engineering-notes-relate|a Map of Content that explains how the notes relate]]. Arrange the atomic notes in a narrative order and explain every transition. Update or split the map as the domain evolves; do not use it as a substitute for the notes it connects.\n\nThese practices apply [[graph-engineering|Graph engineering]] to knowledge authoring: atomic notes behave like bounded nodes, contextual links behave like meaningful edges, and an MOC provides reviewed fan-in without hiding the contributing ideas. In a larger workflow, [[second-brain-supercortex-swarm|the Second Brain supercortex swarm]] can use the same graph to assign bounded tasks and retrieve context, but checker nodes and evidence provenance remain necessary before any engineering output is accepted. [[reverse-prompting|Reverse prompting]] should identify missing inputs before the graph is treated as complete.\n\n## Acceptance checklist\n\n- [ ] The title is a complete statement or verb–noun phrase, not a vague topic label.\n- [ ] The note explains one primary concept and separates independently reusable ideas.\n- [ ] At least three inline links state meaningful relationships in their surrounding prose.\n- [ ] Link aliases keep sentences natural, and no raw related-notes dump is appended.\n- [ ] New links follow existing mechanisms first; an MOC is created only for a useful cluster.\n- [ ] Evidence and engineering interpretation remain distinguishable and reviewable.\n",
+   "text": "Writing an engineering knowledge graph This Map of Content provides an authoring route for turning engineering material into a navigable knowledge graph. It begins with note boundaries, makes every edge explanatory, lets useful clusters emerge from practice, and only then curates stable routes through those clusters. 1. State one reusable idea Begin with an atomic note that states one reusable engineering idea. A descriptive statement or verb–noun title exposes the note’s meaning in search, backlinks, and inline prose. Keep evidence, limits, and application context with that idea, but split independently maintainable concepts into their own notes. 2. Explain each connection in prose Connect the note through contextual links that state why engineering concepts connect. Link aliases preserve natural sentences, while the surrounding words record whether the target supports, constrains, checks, or extends the current idea. This gives the knowledge graph semantic edges rather than a collection of unexplained backlinks. 3. Let repeated work expose structure Use bottom up links to reveal clusters before imposing taxonomy. Search for actual shared mechanisms and dependencies as each note is written. When the same group of concepts repeatedly answers a real question, the cluster has earned a curated entry point. 4. Curate a learning route Build a Map of Content that explains how the notes relate. Arrange the atomic notes in a narrative order and explain every transition. Update or split the map as the domain evolves; do not use it as a substitute for the notes it connects. These practices apply Graph engineering to knowledge authoring: atomic notes behave like bounded nodes, contextual links behave like meaningful edges, and an MOC provides reviewed fan in without hiding the contributing ideas. In a larger workflow, the Second Brain supercortex swarm can use the same graph to assign bounded tasks and retrieve context, but checker nodes and evidence provenance remain necessary before any engineering output is accepted. Reverse prompting should identify missing inputs before the graph is treated as complete. Acceptance checklist [ ] The title is a complete statement or verb–noun phrase, not a vague topic label. [ ] The note explains one primary concept and separates independently reusable ideas. [ ] At least three inline links state meaningful relationships in their surrounding prose. [ ] Link aliases keep sentences natural, and no raw related notes dump is appended. [ ] New links follow existing mechanisms first; an MOC is created only for a useful cluster. [ ] Evidence and engineering interpretation remain distinguishable and reviewable.",
+   "resolved": [
+    {
+     "slug": "methods/atomic-notes-state-one-reusable-engineering-idea",
+     "label": "an atomic note that states one reusable engineering idea"
+    },
+    {
+     "slug": "methods/contextual-links-state-why-engineering-concepts-connect",
+     "label": "contextual links that state why engineering concepts connect"
+    },
+    {
+     "slug": "methods/bottom-up-links-reveal-clusters-before-taxonomy",
+     "label": "bottom-up links to reveal clusters before imposing taxonomy"
+    },
+    {
+     "slug": "methods/maps-of-content-explain-how-engineering-notes-relate",
+     "label": "a Map of Content that explains how the notes relate"
+    },
+    {
+     "slug": "methods/graph-engineering",
+     "label": "Graph engineering"
+    },
+    {
+     "slug": "methods/second-brain-supercortex-swarm",
+     "label": "the Second Brain supercortex swarm"
+    },
+    {
+     "slug": "methods/reverse-prompting",
+     "label": "Reverse prompting"
+    }
+   ],
+   "backlinks": [
+    "00-index",
+    "learning/00-learning",
+    "learning/descriptive-titles-turn-links-into-readable-claims",
+    "methods/second-brain-supercortex-swarm"
    ]
   },
   {
