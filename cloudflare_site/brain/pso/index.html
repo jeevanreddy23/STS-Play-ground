@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%2342d6b3'/%3E%3C/svg%3E">
+  <title>Geotechnical PSO Lab</title>
+  <style>
+    :root {
+      --bg: #07100f;
+      --surface: #0e1b19;
+      --surface-2: #132522;
+      --line: #28423d;
+      --text: #eef7f4;
+      --muted: #a9bbb6;
+      --teal: #42d6b3;
+      --teal-soft: rgba(66, 214, 179, .14);
+      --amber: #f6bd60;
+      --red: #ff7b72;
+      --blue: #70a5ff;
+      --purple: #c297ff;
+      --soil: #614c2f;
+      --soil-2: #8d7046;
+      --focus: #9fffe7;
+      --shadow: 0 20px 60px rgba(0, 0, 0, .22);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(circle at 18% -8%, rgba(66, 214, 179, .14), transparent 31rem),
+        radial-gradient(circle at 92% 2%, rgba(112, 165, 255, .1), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    a { color: var(--teal); }
+    a:hover { color: #8cebd5; }
+    button, input, select { font: inherit; }
+    button, select, input { min-height: 42px; }
+    button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .shell { width: min(1500px, calc(100% - 40px)); margin: 0 auto; padding: 24px 0 56px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+    .eyebrow { margin: 0 0 4px; color: var(--teal); text-transform: uppercase; letter-spacing: .13em; font-size: .75rem; }
+    h1 { margin: 0; font-size: clamp(1.9rem, 4vw, 3.4rem); line-height: 1.05; letter-spacing: -.04em; }
+    h2 { margin: 0 0 14px; font-size: 1.15rem; }
+    h3 { margin: 0 0 6px; font-size: 1rem; }
+    p { margin: 0; }
+    .subhead { color: var(--muted); max-width: 70ch; margin-top: 10px; }
+    .nav { display: flex; flex-wrap: wrap; gap: 10px; }
+    .nav a { text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 9px 14px; background: rgba(14, 27, 25, .7); }
+
+    .warning {
+      border: 1px solid rgba(246, 189, 96, .48);
+      background: rgba(246, 189, 96, .09);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      color: #ffe3af;
+    }
+    .warning strong { color: var(--amber); }
+
+    .panel {
+      background: linear-gradient(180deg, rgba(19, 37, 34, .94), rgba(14, 27, 25, .94));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .controls { padding: 16px; margin-bottom: 16px; }
+    .control-grid { display: grid; grid-template-columns: minmax(190px, 1.4fr) repeat(3, minmax(130px, .8fr)) auto; gap: 12px; align-items: end; }
+    .field { display: grid; gap: 6px; }
+    label { color: var(--muted); font-size: .84rem; }
+    select, input {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 8px 10px;
+      background: #091512;
+      color: var(--text);
+    }
+    input[type="number"] { font-variant-numeric: tabular-nums; }
+    .actions { display: flex; gap: 8px; align-items: center; }
+    button {
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 8px 14px;
+      background: #152a26;
+      color: var(--text);
+      cursor: pointer;
+    }
+    button:hover:not(:disabled) { border-color: var(--teal); background: #1a342f; }
+    button.primary { background: var(--teal); color: #03251d; border-color: var(--teal); font-weight: 700; }
+    button:disabled { opacity: .45; cursor: not-allowed; }
+    .control-note { margin-top: 10px; color: var(--muted); font-size: .82rem; }
+
+    .metrics { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .metric { padding: 14px; min-height: 100px; }
+    .metric-label { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; }
+    .metric-value { display: block; margin-top: 6px; font-size: clamp(1.25rem, 2vw, 1.8rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .metric-detail { display: block; margin-top: 7px; color: var(--muted); font-size: .78rem; }
+
+    .workspace { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(360px, .85fr); gap: 16px; align-items: start; }
+    .visual-panel, .chart-panel, .detail-panel, .comparison { padding: 16px; }
+    .visual-panel { min-width: 0; }
+    .panel-head { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; margin-bottom: 8px; }
+    .panel-head p { color: var(--muted); font-size: .82rem; }
+    .legend { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: .78rem; margin-bottom: 8px; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .dot.feasible { background: var(--teal); }
+    .dot.infeasible { background: var(--red); }
+    .dot.best { background: var(--amber); box-shadow: 0 0 0 3px rgba(246, 189, 96, .18); }
+    svg { width: 100%; display: block; overflow: visible; }
+    #slopeChart { min-height: 330px; background: #091412; border-radius: 10px; }
+    .chart-stack { display: grid; gap: 16px; }
+    .chart-panel svg { min-height: 190px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    .best-readout { margin-top: 10px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .best-readout div { padding-top: 8px; border-top: 1px solid var(--line); }
+    .best-readout dt { color: var(--muted); font-size: .75rem; }
+    .best-readout dd { margin: 3px 0 0; font-variant-numeric: tabular-nums; }
+
+    .detail-panel { margin-top: 16px; }
+    .detail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .detail-grid p, .method-copy { color: var(--muted); font-size: .9rem; }
+    .formula { color: var(--text); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .82rem; }
+
+    .comparison { margin-top: 16px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 760px; }
+    th, td { text-align: left; vertical-align: top; padding: 11px 10px; border-bottom: 1px solid var(--line); }
+    th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }
+    td { font-size: .88rem; }
+    .tag { display: inline-block; color: var(--teal); background: var(--teal-soft); border-radius: 999px; padding: 2px 8px; font-size: .75rem; }
+
+    footer { margin-top: 18px; color: var(--muted); font-size: .82rem; display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+
+    @media (max-width: 1050px) {
+      .control-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .actions { grid-column: 1 / -1; }
+      .workspace { grid-template-columns: 1fr; }
+      .chart-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 760px) {
+      .shell { width: min(100% - 24px, 1500px); padding-top: 14px; }
+      .topbar { align-items: flex-start; flex-direction: column; }
+      .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .chart-stack { grid-template-columns: 1fr; }
+      .detail-grid { grid-template-columns: 1fr; }
+      .best-readout { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 430px) {
+      .shell { width: min(100% - 16px, 1500px); }
+      .control-grid { grid-template-columns: 1fr; }
+      .actions { grid-column: auto; flex-wrap: wrap; }
+      .actions button { flex: 1 1 calc(50% - 8px); }
+      .metrics { grid-template-columns: 1fr; }
+      .panel-head { align-items: flex-start; flex-direction: column; gap: 3px; }
+      .visual-panel, .chart-panel, .detail-panel, .comparison, .controls { padding: 12px; }
+      #slopeChart { min-height: 280px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">STS GeoFlow · computation sandbox</p>
+        <h1>Geotechnical PSO Lab</h1>
+        <p class="subhead">Explore how four seeded particle-swarm variants navigate a constrained, multimodal proxy for a circular critical-slip search.</p>
+      </div>
+      <nav class="nav" aria-label="Related pages">
+        <a href="../">← Second Brain</a>
+        <a href="../swarm/">400-agent simulation</a>
+      </nav>
+    </header>
+
+    <aside class="warning" aria-label="Engineering safety warning">
+      <strong>Synthetic teaching proxy only.</strong> This is not a limit-equilibrium or finite-element calculation, and its results must never be used for design. Real work requires a validated LEM/FEM model, complete geometry and loading, groundwater and material constraints, applicable code requirements, sensitivity checks, and review by a qualified geotechnical engineer.
+    </aside>
+
+    <section class="panel controls" aria-labelledby="controls-title">
+      <h2 id="controls-title">Experiment controls</h2>
+      <div class="control-grid">
+        <div class="field">
+          <label for="variant">PSO variant</label>
+          <select id="variant">
+            <option value="adaptive" selected>Adaptive-inertia PSO</option>
+            <option value="basic">Basic PSO</option>
+            <option value="clerc">Clerc constriction PSO</option>
+            <option value="multiswarm">Multi-swarm PSO</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="particleCount">Particles (12–120)</label>
+          <input id="particleCount" type="number" min="12" max="120" step="1" value="48" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="maxIterations">Iterations (10–500)</label>
+          <input id="maxIterations" type="number" min="10" max="500" step="10" value="180" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="seed">Deterministic seed</label>
+          <input id="seed" type="number" min="1" max="2147483646" step="1" value="1726" inputmode="numeric">
+        </div>
+        <div class="actions" aria-label="Simulation actions">
+          <button id="runButton" class="primary" type="button">Run</button>
+          <button id="stepButton" type="button">Step</button>
+          <button id="resetButton" type="button">Reset</button>
+        </div>
+      </div>
+      <p class="control-note">Changing a parameter resets the swarm. Keyboard: <strong>Space</strong> runs or pauses; <strong>Right Arrow</strong> advances one iteration when focus is not in a form control.</p>
+    </section>
+
+    <section class="metrics" aria-label="Live optimization metrics" aria-live="polite" aria-atomic="true">
+      <div class="panel metric"><span class="metric-label">Iteration</span><strong class="metric-value" id="iterationMetric">0 / 180</strong><span class="metric-detail" id="runState">Ready</span></div>
+      <div class="panel metric"><span class="metric-label">Best proxy FoS</span><strong class="metric-value" id="fosMetric">—</strong><span class="metric-detail" id="feasibilityState">Searching</span></div>
+      <div class="panel metric"><span class="metric-label">Penalized objective</span><strong class="metric-value" id="fitnessMetric">—</strong><span class="metric-detail">Proxy + constraint penalty</span></div>
+      <div class="panel metric"><span class="metric-label">Swarm diversity</span><strong class="metric-value" id="diversityMetric">—</strong><span class="metric-detail">Normalized RMS spread</span></div>
+      <div class="panel metric"><span class="metric-label">Feasible particles</span><strong class="metric-value" id="feasibleMetric">—</strong><span class="metric-detail">Current swarm percentage</span></div>
+    </section>
+
+    <section class="workspace" aria-label="Optimization visualizations">
+      <figure class="panel visual-panel">
+        <div class="panel-head">
+          <div><h2>Synthetic slip-circle search</h2><p>Normalized geometry; particle marks show candidate circle centres.</p></div>
+          <p id="variantSummary">Adaptive exploration → exploitation</p>
+        </div>
+        <div class="legend" aria-label="Slope chart legend">
+          <span><i class="dot feasible" aria-hidden="true"></i>Feasible particle</span>
+          <span><i class="dot infeasible" aria-hidden="true"></i>Penalized particle</span>
+          <span><i class="dot best" aria-hidden="true"></i>Current best</span>
+        </div>
+        <svg id="slopeChart" role="img" aria-labelledby="slopeTitle slopeDesc"></svg>
+        <figcaption id="slopeCaption" class="sr-only">The chart shows a normalized slope cross-section, the current particle centres, and the best synthetic slip-circle candidate.</figcaption>
+        <dl class="best-readout" aria-label="Current best normalized variables">
+          <div><dt>Centre x/H</dt><dd id="bestX">—</dd></div>
+          <div><dt>Centre y/H</dt><dd id="bestY">—</dd></div>
+          <div><dt>Radius R/H</dt><dd id="bestR">—</dd></div>
+          <div><dt>Penalty</dt><dd id="bestPenalty">—</dd></div>
+        </dl>
+      </figure>
+
+      <div class="chart-stack">
+        <figure class="panel chart-panel">
+          <div class="panel-head"><h2>Convergence history</h2><p>Lower is better</p></div>
+          <div class="legend"><span><i class="dot best" aria-hidden="true"></i>Best penalized objective</span><span><i class="dot feasible" aria-hidden="true"></i>Best feasible proxy</span></div>
+          <svg id="convergenceChart" role="img" aria-labelledby="convergenceTitle convergenceDesc"></svg>
+          <figcaption class="sr-only">Line chart of the best penalized objective and best feasible synthetic proxy factor of safety by iteration.</figcaption>
+        </figure>
+        <figure class="panel chart-panel">
+          <div class="panel-head"><h2>Population health</h2><p>0–100%</p></div>
+          <div class="legend"><span><i class="dot" style="background:var(--blue)" aria-hidden="true"></i>Diversity</span><span><i class="dot feasible" aria-hidden="true"></i>Feasible rate</span></div>
+          <svg id="healthChart" role="img" aria-labelledby="healthTitle healthDesc"></svg>
+          <figcaption class="sr-only">Line chart of normalized swarm diversity and feasible-particle rate by iteration.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel detail-panel" aria-labelledby="method-title">
+      <h2 id="method-title">What this demonstrator optimizes</h2>
+      <div class="detail-grid">
+        <div>
+          <h3>Three continuous variables</h3>
+          <p><span class="formula">x/H, y/H, R/H</span> define a normalized circle centre and radius. Bounds and velocity limits keep particles inside the demonstration domain.</p>
+        </div>
+        <div>
+          <h3>Synthetic proxy objective</h3>
+          <p>A smooth basin plus sinusoidal terms creates a nonlinear multimodal surface. The displayed “FoS” is only a dimensionless teaching proxy and has no physical calibration.</p>
+        </div>
+        <div>
+          <h3>Constraint handling</h3>
+          <p>Quadratic penalties discourage circles that miss the synthetic crest-entry or toe-exit windows, have an unsuitable low point, or place the centre below the permitted region.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel comparison" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Choosing a search method by problem structure</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Method</th><th>Potential geotechnical use</th><th>Useful when</th><th>Watch for</th></tr></thead>
+          <tbody>
+            <tr><td><span class="tag">PSO</span></td><td>Continuous geometry, parameter back-analysis, design sizing</td><td>Variables are mainly continuous and objective evaluations can be parallelized</td><td>Premature convergence, constraints, and expensive model calls</td></tr>
+            <tr><td><span class="tag">ACO</span></td><td>Discretized non-circular paths or staged/combinatorial choices</td><td>A solution is naturally represented as a path through discrete states</td><td>Discretization sensitivity and larger search graphs</td></tr>
+            <tr><td><span class="tag">ABC</span></td><td>Continuous design alternatives and comparative studies</td><td>Broad exploration is valuable and multiple candidates can be evaluated independently</td><td>Constraint treatment and slow late-stage refinement</td></tr>
+            <tr><td><span class="tag">GWO / WOA</span></td><td>Model calibration or ML hyperparameter exploration</td><td>Used as additional baselines in a transparent comparative workflow</td><td>Problem-dependent behavior; do not infer universal superiority</td></tr>
+            <tr><td><span class="tag">Hybrid + local</span></td><td>High-cost LEM/FEM optimization and final refinement</td><td>A global search can identify basins before a validated local method refines candidates</td><td>Interface errors, local assumptions, and duplicated model cost</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>Reproducibility: variant, population, iteration limit, and seed fully determine this browser-side simulation.</p>
+      <p>No external libraries, network data, or analytical solver are used.</p>
+    </footer>
+  </main>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const $ = (id) => document.getElementById(id);
+      const ui = {
+        variant: $('variant'), particleCount: $('particleCount'), maxIterations: $('maxIterations'), seed: $('seed'),
+        run: $('runButton'), step: $('stepButton'), reset: $('resetButton'), iteration: $('iterationMetric'),
+        runState: $('runState'), fos: $('fosMetric'), fitness: $('fitnessMetric'), diversity: $('diversityMetric'),
+        feasible: $('feasibleMetric'), feasibilityState: $('feasibilityState'), variantSummary: $('variantSummary'),
+        slope: $('slopeChart'), convergence: $('convergenceChart'), health: $('healthChart'), slopeCaption: $('slopeCaption'),
+        bestX: $('bestX'), bestY: $('bestY'), bestR: $('bestR'), bestPenalty: $('bestPenalty')
+      };
+
+      const BOUNDS = [
+        { min: 0.45, max: 1.20, vmax: 0.13 },
+        { min: 0.72, max: 1.28, vmax: 0.11 },
+        { min: 0.72, max: 1.16, vmax: 0.09 }
+      ];
+      const VARIANT_TEXT = {
+        adaptive: 'Adaptive exploration → exploitation',
+        basic: 'Fixed inertia and acceleration',
+        clerc: 'Constriction-controlled velocity',
+        multiswarm: 'Four neighbourhoods + periodic exchange'
+      };
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      let state = null;
+      let timer = null;
+      let resizeFrame = null;
+
+      function clamp(value, min, max) { return Math.max(min, Math.min(max, value)); }
+      function rangeViolation(value, min, max) { return value < min ? min - value : value > max ? value - max : 0; }
+      function fmt(value, digits = 4) { return Number.isFinite(value) ? value.toFixed(digits) : '—'; }
+
+      function makeRng(seed) {
+        let value = (seed >>> 0) || 1;
+        return function random() {
+          value += 0x6D2B79F5;
+          let t = value;
+          t = Math.imul(t ^ (t >>> 15), t | 1);
+          t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      function proxyFos(position) {
+        const [x, y, r] = position;
+        return 1.015
+          + 0.24 * (x - 0.91) ** 2
+          + 0.17 * (y - 1.04) ** 2
+          + 0.20 * (r - 0.95) ** 2
+          + 0.024 * Math.sin(18 * x + 3 * r)
+          + 0.017 * Math.cos(15 * y - 4 * x)
+          + 0.012 * Math.sin(12 * r + 5 * y);
+      }
+
+      function constraints(position) {
+        const [x, y, r] = position;
+        const entryDy = Math.abs(y - 0.95);
+        const exitDy = Math.abs(y - 0.15);
+        let entryViolation = 0;
+        let exitViolation = 0;
+        let entryX = null;
+        let exitX = null;
+
+        if (entryDy >= r) {
+          entryViolation = entryDy - r + 0.08;
+        } else {
+          entryX = x - Math.sqrt(Math.max(0, r * r - entryDy * entryDy));
+          entryViolation = rangeViolation(entryX, -0.08, 0.36);
+        }
+        if (exitDy >= r) {
+          exitViolation = exitDy - r + 0.08;
+        } else {
+          exitX = x + Math.sqrt(Math.max(0, r * r - exitDy * exitDy));
+          exitViolation = rangeViolation(exitX, 1.04, 1.50);
+        }
+
+        const lowPointViolation = rangeViolation(y - r, -0.12, 0.20);
+        const centreViolation = Math.max(0, 0.78 - y);
+        const values = [entryViolation, exitViolation, lowPointViolation, centreViolation];
+        const magnitude = values.reduce((sum, value) => sum + value * value, 0);
+        const linear = values.reduce((sum, value) => sum + value, 0);
+        const penalty = 42 * magnitude + 0.35 * linear;
+        return { feasible: values.every((value) => value <= 1e-10), penalty, values, entryX, exitX };
+      }
+
+      function evaluate(position) {
+        const proxy = proxyFos(position);
+        const check = constraints(position);
+        return { proxy, penalty: check.penalty, fitness: proxy + check.penalty, feasible: check.feasible, check };
+      }
+
+      function randomPosition(rng) {
+        return BOUNDS.map((bound) => bound.min + rng() * (bound.max - bound.min));
+      }
+
+      function randomVelocity(rng) {
+        return BOUNDS.map((bound) => (rng() * 2 - 1) * bound.vmax * 0.5);
+      }
+
+      function createParticle(index, rng) {
+        const position = randomPosition(rng);
+        const result = evaluate(position);
+        return {
+          id: index,
+          group: index % 4,
+          position,
+          velocity: randomVelocity(rng),
+          result,
+          bestPosition: position.slice(),
+          bestResult: result
+        };
+      }
+
+      function better(a, b) {
+        if (!b) return true;
+        if (a.feasible !== b.feasible) return a.feasible;
+        return a.fitness < b.fitness;
+      }
+
+      function copyCandidate(position, result) {
+        return { position: position.slice(), result: { ...result, check: { ...result.check, values: result.check.values.slice() } } };
+      }
+
+      function findGlobalBest(particles) {
+        let best = null;
+        for (const particle of particles) {
+          if (!best || better(particle.bestResult, best.result)) best = copyCandidate(particle.bestPosition, particle.bestResult);
+        }
+        return best;
+      }
+
+      function findFeasibleBest(particles, existing = null) {
+        let best = existing ? copyCandidate(existing.position, existing.result) : null;
+        for (const particle of particles) {
+          if (particle.result.feasible && (!best || particle.result.proxy < best.result.proxy)) {
+            best = copyCandidate(particle.position, particle.result);
+          }
+        }
+        return best;
+      }
+
+      function groupBests(particles) {
+        const groups = [null, null, null, null];
+        for (const particle of particles) {
+          const current = groups[particle.group];
+          if (!current || better(particle.bestResult, current.result)) {
+            groups[particle.group] = copyCandidate(particle.bestPosition, particle.bestResult);
+          }
+        }
+        return groups;
+      }
+
+      function getSettings() {
+        return {
+          variant: ui.variant.value,
+          count: clamp(Math.round(Number(ui.particleCount.value) || 48), 12, 120),
+          maxIterations: clamp(Math.round(Number(ui.maxIterations.value) || 180), 10, 500),
+          seed: clamp(Math.round(Number(ui.seed.value) || 1726), 1, 2147483646)
+        };
+      }
+
+      function normalizeInputs(settings) {
+        ui.particleCount.value = String(settings.count);
+        ui.maxIterations.value = String(settings.maxIterations);
+        ui.seed.value = String(settings.seed);
+      }
+
+      function computeMetrics() {
+        const n = state.particles.length;
+        const centre = [0, 0, 0];
+        state.particles.forEach((particle) => particle.position.forEach((value, d) => {
+          centre[d] += (value - BOUNDS[d].min) / (BOUNDS[d].max - BOUNDS[d].min);
+        }));
+        centre.forEach((_, d) => { centre[d] /= n; });
+        let spread = 0;
+        let feasibleCount = 0;
+        state.particles.forEach((particle) => {
+          if (particle.result.feasible) feasibleCount += 1;
+          particle.position.forEach((value, d) => {
+            const normalized = (value - BOUNDS[d].min) / (BOUNDS[d].max - BOUNDS[d].min);
+            spread += (normalized - centre[d]) ** 2;
+          });
+        });
+        return {
+          diversity: Math.sqrt(spread / (n * 3)) * 100,
+          feasibleRate: feasibleCount / n * 100
+        };
+      }
+
+      function captureHistory() {
+        const metrics = computeMetrics();
+        state.history.push({
+          iteration: state.iteration,
+          penalized: state.globalBest.result.fitness,
+          feasibleProxy: state.feasibleBest ? state.feasibleBest.result.proxy : null,
+          diversity: metrics.diversity,
+          feasibleRate: metrics.feasibleRate
+        });
+      }
+
+      function resetSimulation() {
+        stopTimer('Ready');
+        const settings = getSettings();
+        normalizeInputs(settings);
+        const rng = makeRng(settings.seed);
+        const particles = Array.from({ length: settings.count }, (_, index) => createParticle(index, rng));
+        state = {
+          ...settings,
+          rng,
+          particles,
+          iteration: 0,
+          running: false,
+          globalBest: findGlobalBest(particles),
+          feasibleBest: findFeasibleBest(particles),
+          history: []
+        };
+        captureHistory();
+        ui.variantSummary.textContent = VARIANT_TEXT[state.variant];
+        renderAll();
+      }
+
+      function coefficients() {
+        const progress = state.iteration / Math.max(1, state.maxIterations);
+        if (state.variant === 'basic') return { inertia: 0.72, cognitive: 1.49, social: 1.49, constriction: 1 };
+        if (state.variant === 'clerc') {
+          const phi = 4.1;
+          const chi = 2 / Math.abs(2 - phi - Math.sqrt(phi * phi - 4 * phi));
+          return { inertia: 1, cognitive: 2.05, social: 2.05, constriction: chi };
+        }
+        if (state.variant === 'multiswarm') return { inertia: 0.68, cognitive: 1.65, social: 1.75, constriction: 1 };
+        return {
+          inertia: 0.90 - 0.50 * progress,
+          cognitive: 2.40 - 1.20 * progress,
+          social: 0.80 + 1.60 * progress,
+          constriction: 1
+        };
+      }
+
+      function advanceOne() {
+        if (!state || state.iteration >= state.maxIterations) {
+          stopTimer('Complete');
+          return;
+        }
+        const coeff = coefficients();
+        const groups = state.variant === 'multiswarm' ? groupBests(state.particles) : null;
+        const exchange = state.variant === 'multiswarm' && state.iteration > 0 && state.iteration % 12 === 0;
+
+        for (const particle of state.particles) {
+          const socialBest = groups ? groups[particle.group] : state.globalBest;
+          for (let d = 0; d < 3; d += 1) {
+            const r1 = state.rng();
+            const r2 = state.rng();
+            let velocity = coeff.inertia * particle.velocity[d]
+              + coeff.cognitive * r1 * (particle.bestPosition[d] - particle.position[d])
+              + coeff.social * r2 * (socialBest.position[d] - particle.position[d]);
+            if (exchange) velocity += 0.32 * state.rng() * (state.globalBest.position[d] - particle.position[d]);
+            velocity *= coeff.constriction;
+            particle.velocity[d] = clamp(velocity, -BOUNDS[d].vmax, BOUNDS[d].vmax);
+            particle.position[d] += particle.velocity[d];
+            if (particle.position[d] < BOUNDS[d].min || particle.position[d] > BOUNDS[d].max) {
+              particle.position[d] = clamp(particle.position[d], BOUNDS[d].min, BOUNDS[d].max);
+              particle.velocity[d] *= -0.45;
+            }
+          }
+          particle.result = evaluate(particle.position);
+          if (better(particle.result, particle.bestResult)) {
+            particle.bestPosition = particle.position.slice();
+            particle.bestResult = particle.result;
+          }
+        }
+
+        state.iteration += 1;
+        state.globalBest = findGlobalBest(state.particles);
+        state.feasibleBest = findFeasibleBest(state.particles, state.feasibleBest);
+        captureHistory();
+        renderAll();
+        if (state.iteration >= state.maxIterations) stopTimer('Complete');
+      }
+
+      function startTimer() {
+        if (state.iteration >= state.maxIterations) resetSimulation();
+        if (timer) return;
+        state.running = true;
+        ui.run.textContent = 'Pause';
+        ui.runState.textContent = 'Running';
+        ui.step.disabled = true;
+        const interval = prefersReducedMotion ? 110 : 42;
+        timer = window.setInterval(advanceOne, interval);
+      }
+
+      function stopTimer(label = 'Paused') {
+        if (timer) window.clearInterval(timer);
+        timer = null;
+        if (state) state.running = false;
+        if (ui.run) ui.run.textContent = state && state.iteration >= state.maxIterations ? 'Run again' : 'Run';
+        if (ui.runState) ui.runState.textContent = label;
+        if (ui.step) ui.step.disabled = Boolean(state && state.iteration >= state.maxIterations);
+      }
+
+      function toggleRun() { timer ? stopTimer('Paused') : startTimer(); }
+
+      function svgElement(name, attributes = {}, text = '') {
+        const element = document.createElementNS('http://www.w3.org/2000/svg', name);
+        Object.entries(attributes).forEach(([key, value]) => element.setAttribute(key, value));
+        if (text) element.textContent = text;
+        return element;
+      }
+
+      function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+      function renderSlope() {
+        const svg = ui.slope;
+        const width = Math.max(300, Math.round(svg.clientWidth || 720));
+        const height = width < 430 ? 300 : Math.min(430, Math.max(340, Math.round(width * 0.54)));
+        svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+        svg.replaceChildren();
+        svg.append(svgElement('title', { id: 'slopeTitle' }, 'Synthetic constrained slip-circle particle search'));
+        svg.append(svgElement('desc', { id: 'slopeDesc' }, `Iteration ${state.iteration}. ${state.particles.length} particle centres are shown over a normalized slope, with the current best candidate circle.`));
+
+        const margin = { left: 34, right: 22, top: 20, bottom: 30 };
+        const scale = Math.min((width - margin.left - margin.right) / 1.62, (height - margin.top - margin.bottom) / 1.35);
+        const usedWidth = 1.62 * scale;
+        const originX = margin.left + (width - margin.left - margin.right - usedWidth) / 2;
+        const originY = height - margin.bottom;
+        const sx = (x) => originX + x * scale;
+        const sy = (y) => originY - y * scale;
+
+        const defs = svgElement('defs');
+        const clip = svgElement('clipPath', { id: 'soilClip' });
+        clip.append(svgElement('polygon', { points: `${sx(0)},${sy(0.95)} ${sx(0.28)},${sy(0.95)} ${sx(1.15)},${sy(0.15)} ${sx(1.62)},${sy(0.15)} ${sx(1.62)},${sy(-0.15)} ${sx(0)},${sy(-0.15)}` }));
+        defs.append(clip);
+        svg.append(defs);
+
+        for (let x = 0; x <= 1.6; x += 0.2) svg.append(svgElement('line', { x1: sx(x), x2: sx(x), y1: margin.top, y2: originY, stroke: css('--line'), 'stroke-opacity': '.34', 'stroke-width': '1' }));
+        for (let y = 0; y <= 1.3; y += 0.2) svg.append(svgElement('line', { x1: originX, x2: sx(1.62), y1: sy(y), y2: sy(y), stroke: css('--line'), 'stroke-opacity': '.34', 'stroke-width': '1' }));
+
+        svg.append(svgElement('polygon', {
+          points: `${sx(0)},${sy(0.95)} ${sx(0.28)},${sy(0.95)} ${sx(1.15)},${sy(0.15)} ${sx(1.62)},${sy(0.15)} ${sx(1.62)},${sy(-0.15)} ${sx(0)},${sy(-0.15)}`,
+          fill: css('--soil'), stroke: css('--soil-2'), 'stroke-width': '2'
+        }));
+        svg.append(svgElement('path', { d: `M ${sx(0)} ${sy(0.95)} L ${sx(0.28)} ${sy(0.95)} L ${sx(1.15)} ${sy(0.15)} L ${sx(1.62)} ${sy(0.15)}`, fill: 'none', stroke: css('--amber'), 'stroke-width': '3' }));
+
+        const best = state.globalBest;
+        const [bx, by, br] = best.position;
+        svg.append(svgElement('circle', { cx: sx(bx), cy: sy(by), r: br * scale, fill: 'none', stroke: css('--amber'), 'stroke-width': '3', 'stroke-dasharray': '8 6', 'clip-path': 'url(#soilClip)' }));
+
+        for (const particle of state.particles) {
+          const feasible = particle.result.feasible;
+          const mark = svgElement('circle', {
+            cx: sx(particle.position[0]), cy: sy(particle.position[1]), r: feasible ? 4 : 3.5,
+            fill: feasible ? css('--teal') : css('--red'), opacity: feasible ? '.78' : '.62',
+            stroke: css('--bg'), 'stroke-width': '1'
+          });
+          mark.append(svgElement('title', {}, `Particle ${particle.id + 1}: x/H ${fmt(particle.position[0], 3)}, y/H ${fmt(particle.position[1], 3)}, R/H ${fmt(particle.position[2], 3)}, ${feasible ? 'feasible' : 'penalized'}`));
+          svg.append(mark);
+        }
+        svg.append(svgElement('circle', { cx: sx(bx), cy: sy(by), r: '7', fill: css('--amber'), stroke: css('--bg'), 'stroke-width': '3' }));
+        svg.append(svgElement('text', { x: sx(bx) + 10, y: sy(by) - 9, fill: css('--text'), 'font-size': '12' }, 'best centre'));
+        svg.append(svgElement('text', { x: sx(0.07), y: sy(1.0), fill: css('--muted'), 'font-size': '12' }, 'crest'));
+        svg.append(svgElement('text', { x: sx(1.16), y: sy(0.22), fill: css('--muted'), 'font-size': '12' }, 'toe'));
+        svg.append(svgElement('text', { x: width / 2, y: height - 7, fill: css('--muted'), 'font-size': '12', 'text-anchor': 'middle' }, 'Normalized horizontal coordinate x/H'));
+        svg.append(svgElement('text', { x: 12, y: height / 2, fill: css('--muted'), 'font-size': '12', transform: `rotate(-90 12 ${height / 2})`, 'text-anchor': 'middle' }, 'y/H'));
+      }
+
+      function niceDomain(values) {
+        const finite = values.filter(Number.isFinite);
+        if (!finite.length) return [0, 1];
+        let min = Math.min(...finite);
+        let max = Math.max(...finite);
+        if (Math.abs(max - min) < 1e-7) { min -= 0.02; max += 0.02; }
+        const pad = (max - min) * 0.12;
+        return [min - pad, max + pad];
+      }
+
+      function pathFor(data, xScale, yScale, accessor) {
+        let d = '';
+        let active = false;
+        data.forEach((item) => {
+          const value = accessor(item);
+          if (!Number.isFinite(value)) { active = false; return; }
+          d += `${active ? ' L' : ' M'} ${xScale(item.iteration).toFixed(2)} ${yScale(value).toFixed(2)}`;
+          active = true;
+        });
+        return d;
+      }
+
+      function renderLineChart(svg, config) {
+        const width = Math.max(280, Math.round(svg.clientWidth || 560));
+        const height = width < 420 ? 210 : 230;
+        const margin = { top: 12, right: 18, bottom: 38, left: 55 };
+        const innerW = width - margin.left - margin.right;
+        const innerH = height - margin.top - margin.bottom;
+        svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+        svg.replaceChildren();
+        svg.append(svgElement('title', { id: config.titleId }, config.title));
+        svg.append(svgElement('desc', { id: config.descId }, config.description));
+        const xMax = Math.max(1, state.maxIterations);
+        const xScale = (value) => margin.left + value / xMax * innerW;
+        const yScale = (value) => margin.top + (config.domain[1] - value) / (config.domain[1] - config.domain[0]) * innerH;
+
+        const tickCount = width < 430 ? 4 : 5;
+        for (let i = 0; i <= 4; i += 1) {
+          const value = config.domain[0] + (config.domain[1] - config.domain[0]) * i / 4;
+          const y = yScale(value);
+          svg.append(svgElement('line', { x1: margin.left, x2: width - margin.right, y1: y, y2: y, stroke: css('--line'), 'stroke-width': '1' }));
+          svg.append(svgElement('text', { x: margin.left - 8, y: y + 4, fill: css('--muted'), 'font-size': '11', 'text-anchor': 'end' }, config.format(value)));
+        }
+        for (let i = 0; i < tickCount; i += 1) {
+          const value = xMax * i / (tickCount - 1);
+          const x = xScale(value);
+          svg.append(svgElement('line', { x1: x, x2: x, y1: margin.top, y2: height - margin.bottom, stroke: css('--line'), 'stroke-width': '1', 'stroke-opacity': '.45' }));
+          svg.append(svgElement('text', { x, y: height - 18, fill: css('--muted'), 'font-size': '11', 'text-anchor': 'middle' }, String(Math.round(value))));
+        }
+        config.series.forEach((series) => {
+          const d = pathFor(state.history, xScale, yScale, series.accessor);
+          if (d) svg.append(svgElement('path', { d, fill: 'none', stroke: css(series.color), 'stroke-width': '2.5', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }));
+        });
+        svg.append(svgElement('rect', { x: margin.left, y: margin.top, width: innerW, height: innerH, fill: 'none', stroke: css('--line'), 'stroke-width': '1' }));
+        svg.append(svgElement('text', { x: margin.left + innerW / 2, y: height - 2, fill: css('--muted'), 'font-size': '11', 'text-anchor': 'middle' }, 'Iteration'));
+      }
+
+      function renderCharts() {
+        const convergenceValues = state.history.flatMap((item) => [item.penalized, item.feasibleProxy]).filter(Number.isFinite);
+        renderLineChart(ui.convergence, {
+          titleId: 'convergenceTitle', descId: 'convergenceDesc', title: 'PSO convergence history',
+          description: `Best objective history through iteration ${state.iteration}.`,
+          domain: niceDomain(convergenceValues), format: (value) => value.toFixed(3),
+          series: [
+            { accessor: (item) => item.penalized, color: '--amber' },
+            { accessor: (item) => item.feasibleProxy, color: '--teal' }
+          ]
+        });
+        renderLineChart(ui.health, {
+          titleId: 'healthTitle', descId: 'healthDesc', title: 'Swarm diversity and feasible-particle rate',
+          description: `Population health history through iteration ${state.iteration}.`,
+          domain: [0, 100], format: (value) => `${Math.round(value)}%`,
+          series: [
+            { accessor: (item) => item.diversity, color: '--blue' },
+            { accessor: (item) => item.feasibleRate, color: '--teal' }
+          ]
+        });
+      }
+
+      function renderMetrics() {
+        const current = state.history[state.history.length - 1];
+        const best = state.globalBest;
+        ui.iteration.textContent = `${state.iteration} / ${state.maxIterations}`;
+        ui.fos.textContent = fmt(best.result.proxy, 4);
+        ui.fitness.textContent = fmt(best.result.fitness, 4);
+        ui.diversity.textContent = `${current.diversity.toFixed(1)}%`;
+        ui.feasible.textContent = `${current.feasibleRate.toFixed(0)}%`;
+        ui.feasibilityState.textContent = best.result.feasible ? 'Best candidate is feasible' : 'Best candidate remains penalized';
+        ui.feasibilityState.style.color = best.result.feasible ? 'var(--teal)' : 'var(--red)';
+        ui.bestX.textContent = fmt(best.position[0], 4);
+        ui.bestY.textContent = fmt(best.position[1], 4);
+        ui.bestR.textContent = fmt(best.position[2], 4);
+        ui.bestPenalty.textContent = fmt(best.result.penalty, 5);
+        ui.slopeCaption.textContent = `At iteration ${state.iteration}, the best candidate has x over H ${fmt(best.position[0], 3)}, y over H ${fmt(best.position[1], 3)}, radius over H ${fmt(best.position[2], 3)}, and is ${best.result.feasible ? 'feasible' : 'penalized'}.`;
+      }
+
+      function renderAll() {
+        renderMetrics();
+        renderSlope();
+        renderCharts();
+      }
+
+      ui.run.addEventListener('click', toggleRun);
+      ui.step.addEventListener('click', () => { stopTimer('Stepped'); advanceOne(); });
+      ui.reset.addEventListener('click', resetSimulation);
+      [ui.variant, ui.particleCount, ui.maxIterations, ui.seed].forEach((control) => control.addEventListener('change', resetSimulation));
+      document.addEventListener('keydown', (event) => {
+        const tag = event.target.tagName;
+        const editing = tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA' || tag === 'BUTTON' || tag === 'A';
+        if (editing) return;
+        if (event.code === 'Space') { event.preventDefault(); toggleRun(); }
+        if (event.code === 'ArrowRight') { event.preventDefault(); stopTimer('Stepped'); advanceOne(); }
+      });
+      window.addEventListener('resize', () => {
+        if (resizeFrame) cancelAnimationFrame(resizeFrame);
+        resizeFrame = requestAnimationFrame(renderAll);
+      });
+
+      resetSimulation();
+
+      if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+        navigator.serviceWorker.register('../sw.js').catch(() => { /* Offline support is optional. */ });
+      }
+    })();
+  </script>
+</body>
+</html>

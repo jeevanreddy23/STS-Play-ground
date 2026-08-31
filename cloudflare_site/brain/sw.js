@@ -3,11 +3,15 @@
    offline (in a basement, on a site with no signal) the whole vault still
    opens from the last cached copy. Bump CACHE when the caching logic itself
    changes - content updates need no bump, they overwrite on each fetch. */
-const CACHE = 'geotech-obsidian-v1';
+const CACHE = 'geotech-obsidian-v4';
 const CORE = [
   './',
   './index.html',
   './vault.json',
+  './swarm/',
+  './swarm/index.html',
+  './pso/',
+  './pso/index.html',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -23,7 +27,11 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(
+        keys
+          .filter((k) => k.startsWith('geotech-obsidian-') && k !== CACHE)
+          .map((k) => caches.delete(k))
+      ))
       .then(() => self.clients.claim())
   );
 });
@@ -46,7 +54,16 @@ self.addEventListener('fetch', (e) => {
       .catch(async () => {
         const hit = await caches.match(req, { ignoreSearch: true });
         if (hit) return hit;
-        // Offline navigation to any /brain/ route falls back to the app shell.
+        // Keep the standalone swarm demonstration available offline.
+        if (req.mode === 'navigate' && url.pathname.startsWith('/brain/swarm')) {
+          const swarm = await caches.match('./swarm/index.html');
+          if (swarm) return swarm;
+        }
+        if (req.mode === 'navigate' && url.pathname.startsWith('/brain/pso')) {
+          const pso = await caches.match('./pso/index.html');
+          if (pso) return pso;
+        }
+        // Offline navigation to any other /brain/ route falls back to the app shell.
         if (req.mode === 'navigate') {
           const shell = await caches.match('./index.html');
           if (shell) return shell;

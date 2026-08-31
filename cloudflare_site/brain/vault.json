@@ -1,10 +1,10 @@
 {
- "generated": null,
+ "generated": "2026-08-31T08:12:52.256Z",
  "vault": "second-brain",
  "counts": {
-  "notes": 390,
-  "links": 2180,
-  "tags": 73,
+  "notes": 392,
+  "links": 2191,
+  "tags": 80,
   "unresolved": 0
  },
  "tags": [
@@ -105,12 +105,16 @@
    "count": 4
   },
   {
+   "tag": "ai",
+   "count": 3
+  },
+  {
    "tag": "field",
    "count": 3
   },
   {
-   "tag": "ai",
-   "count": 2
+   "tag": "workflow",
+   "count": 3
   },
   {
    "tag": "bearing",
@@ -118,6 +122,10 @@
   },
   {
    "tag": "decision",
+   "count": 2
+  },
+  {
+   "tag": "orchestration",
    "count": 2
   },
   {
@@ -141,10 +149,6 @@
    "count": 2
   },
   {
-   "tag": "workflow",
-   "count": 2
-  },
-  {
    "tag": "capture",
    "count": 1
   },
@@ -154,6 +158,10 @@
   },
   {
    "tag": "earthquake",
+   "count": 1
+  },
+  {
+   "tag": "evidence",
    "count": 1
   },
   {
@@ -217,6 +225,10 @@
    "count": 1
   },
   {
+   "tag": "geotechnical",
+   "count": 1
+  },
+  {
    "tag": "groundwater",
    "count": 1
   },
@@ -237,7 +249,11 @@
    "count": 1
   },
   {
-   "tag": "orchestration",
+   "tag": "observability",
+   "count": 1
+  },
+  {
+   "tag": "optimization",
    "count": 1
   },
   {
@@ -249,11 +265,19 @@
    "count": 1
   },
   {
+   "tag": "pso",
+   "count": 1
+  },
+  {
    "tag": "reactive-soil",
    "count": 1
   },
   {
    "tag": "reference",
+   "count": 1
+  },
+  {
+   "tag": "reliability",
    "count": 1
   },
   {
@@ -285,6 +309,10 @@
    "count": 1
   },
   {
+   "tag": "swarm-intelligence",
+   "count": 1
+  },
+  {
    "tag": "textbook",
    "count": 1
   },
@@ -313,8 +341,8 @@
    ],
    "aliases": [],
    "updated": "2026-08-03",
-   "body": "\n# STS Second Brain\n\nStart here. This is a map of content, not a container — every note below lives\nin its own file and links onward.\n\n## Reference library\n\n- [[Reference library]] — catalogue of the standards, papers and texts held locally\n\n## Skills\n\n- [[Skills]] — 323 action-based working aids mined from the reference library's\n  practice documents, textbooks, software tutorials and calculation files, plus\n  the Rock Mechanics lecture playlist\n\n## Learning\n\n- [[Learning loop]] — the recursive cycle: drill flashcards, walk a staged\n  learning path, apply it in the field, capture what differed, refine the\n  notes, regenerate the decks\n\n## Section maps\n\nClause numbers and headings only, so a clause can be found without opening the\ndocument.\n\n- [[Section map - AS 1726:2017]]\n- [[Section map - AS 2159:2009]]\n- [[Section map - AS 2870:2011]]\n- [[Section map - AS 3798:2007]]\n- [[Section map - AS 4678:2002]]\n\n## Standards\n\n- [[AS 1726 soil and rock description]] — how we describe what comes out of the ground\n- [[AS 2159 piling]] — what governs bored pier construction and acceptance\n- [[AS 2870 residential site classification]] — reactive site classes\n\n## Materials\n\n- [[Soil description order]] — the sequence we write descriptions in\n- [[Rock weathering classes]] — XW through FR, and what each means for founding\n- [[Rock strength classes]] — EL through EH and the field tests behind them\n- [[Weathered siltstone]] — the founding material on most Sydney basin jobs\n\n## Methods\n\n- [[Bored pier inspection]] — what to check and record at the base of a pier\n- [[Rock socket length]] — how socket length is specified, measured and reported\n- [[DCP testing]] — blow counts to allowable bearing pressure\n- [[Reduced levels and datums]] — RL conventions and the mistakes that follow from getting them wrong\n- [[Groundwater observations]] — what a water level in a hole does and does not tell you\n- [[Borehole log conventions]] — how our logs are laid out and why\n\n## Working with AI\n\n- [[Reverse prompting]] — hand over context, let the agent ask what it is missing\n- [[Graph engineering]] — dependency maps, the fake-edge test, diamonds and checkers\n\n## Decisions\n\n- [[Why pile data carries provenance]] — the Field state model in the pile viewer\n- [[Socket compliance is indeterminate by default]] — why unknown never reads as pass\n\n## Templates\n\n- [[Template - site inspection note]]\n- [[Template - decision]]\n",
-   "text": "STS Second Brain Start here. This is a map of content, not a container — every note below lives in its own file and links onward. Reference library Reference library — catalogue of the standards, papers and texts held locally Skills Skills — 323 action based working aids mined from the reference library's practice documents, textbooks, software tutorials and calculation files, plus the Rock Mechanics lecture playlist Learning Learning loop — the recursive cycle: drill flashcards, walk a staged learning path, apply it in the field, capture what differed, refine the notes, regenerate the decks Section maps Clause numbers and headings only, so a clause can be found without opening the document. Section map AS 1726:2017 Section map AS 2159:2009 Section map AS 2870:2011 Section map AS 3798:2007 Section map AS 4678:2002 Standards AS 1726 soil and rock description — how we describe what comes out of the ground AS 2159 piling — what governs bored pier construction and acceptance AS 2870 residential site classification — reactive site classes Materials Soil description order — the sequence we write descriptions in Rock weathering classes — XW through FR, and what each means for founding Rock strength classes — EL through EH and the field tests behind them Weathered siltstone — the founding material on most Sydney basin jobs Methods Bored pier inspection — what to check and record at the base of a pier Rock socket length — how socket length is specified, measured and reported DCP testing — blow counts to allowable bearing pressure Reduced levels and datums — RL conventions and the mistakes that follow from getting them wrong Groundwater observations — what a water level in a hole does and does not tell you Borehole log conventions — how our logs are laid out and why Working with AI Reverse prompting — hand over context, let the agent ask what it is missing Graph engineering — dependency maps, the fake edge test, diamonds and checkers Decisions Why pile data carries provenance — the Field state model in the pile viewer Socket compliance is indeterminate by default — why unknown never reads as pass Templates Template site inspection note Template decision",
+   "body": "\n\r\n# STS Second Brain\r\n\r\nStart here. This is a map of content, not a container — every note below lives\r\nin its own file and links onward.\r\n\r\n## Reference library\r\n\r\n- [[Reference library]] — catalogue of the standards, papers and texts held locally\r\n\r\n## Skills\r\n\r\n- [[Skills]] — 323 action-based working aids mined from the reference library's\r\n  practice documents, textbooks, software tutorials and calculation files, plus\r\n  the Rock Mechanics lecture playlist\r\n\r\n## Learning\r\n\r\n- [[Learning loop]] — the recursive cycle: drill flashcards, walk a staged\r\n  learning path, apply it in the field, capture what differed, refine the\r\n  notes, regenerate the decks\r\n\r\n## Section maps\r\n\r\nClause numbers and headings only, so a clause can be found without opening the\r\ndocument.\r\n\r\n- [[Section map - AS 1726:2017]]\r\n- [[Section map - AS 2159:2009]]\r\n- [[Section map - AS 2870:2011]]\r\n- [[Section map - AS 3798:2007]]\r\n- [[Section map - AS 4678:2002]]\r\n\r\n## Standards\r\n\r\n- [[AS 1726 soil and rock description]] — how we describe what comes out of the ground\r\n- [[AS 2159 piling]] — what governs bored pier construction and acceptance\r\n- [[AS 2870 residential site classification]] — reactive site classes\r\n\r\n## Materials\r\n\r\n- [[Soil description order]] — the sequence we write descriptions in\r\n- [[Rock weathering classes]] — XW through FR, and what each means for founding\r\n- [[Rock strength classes]] — EL through EH and the field tests behind them\r\n- [[Weathered siltstone]] — the founding material on most Sydney basin jobs\r\n\r\n## Methods\r\n\r\n- [[Bored pier inspection]] — what to check and record at the base of a pier\r\n- [[Rock socket length]] — how socket length is specified, measured and reported\r\n- [[DCP testing]] — blow counts to allowable bearing pressure\r\n- [[Reduced levels and datums]] — RL conventions and the mistakes that follow from getting them wrong\r\n- [[Groundwater observations]] — what a water level in a hole does and does not tell you\r\n- [[Borehole log conventions]] — how our logs are laid out and why\r\n\r\n## Working with AI\n\n- [[Reverse prompting]] — hand over context, let the agent ask what it is missing\n- [[Graph engineering]] — dependency maps, the fake-edge test, diamonds and checkers\n- [[second-brain-supercortex-swarm|Second Brain supercortex swarm]] — safe parallel-agent architecture, evidence, checkers and verified telemetry\n- [[particle-swarm-optimization-for-geotechnical-search|Particle swarm optimization for geotechnical search]] — evidence-safe optimizer selection, constraints, reproducibility and independent validation\n\n## Decisions\n\r\n- [[Why pile data carries provenance]] — the Field state model in the pile viewer\r\n- [[Socket compliance is indeterminate by default]] — why unknown never reads as pass\r\n\r\n## Templates\r\n\r\n- [[Template - site inspection note]]\r\n- [[Template - decision]]\n",
+   "text": "STS Second Brain Start here. This is a map of content, not a container — every note below lives in its own file and links onward. Reference library Reference library — catalogue of the standards, papers and texts held locally Skills Skills — 323 action based working aids mined from the reference library's practice documents, textbooks, software tutorials and calculation files, plus the Rock Mechanics lecture playlist Learning Learning loop — the recursive cycle: drill flashcards, walk a staged learning path, apply it in the field, capture what differed, refine the notes, regenerate the decks Section maps Clause numbers and headings only, so a clause can be found without opening the document. Section map AS 1726:2017 Section map AS 2159:2009 Section map AS 2870:2011 Section map AS 3798:2007 Section map AS 4678:2002 Standards AS 1726 soil and rock description — how we describe what comes out of the ground AS 2159 piling — what governs bored pier construction and acceptance AS 2870 residential site classification — reactive site classes Materials Soil description order — the sequence we write descriptions in Rock weathering classes — XW through FR, and what each means for founding Rock strength classes — EL through EH and the field tests behind them Weathered siltstone — the founding material on most Sydney basin jobs Methods Bored pier inspection — what to check and record at the base of a pier Rock socket length — how socket length is specified, measured and reported DCP testing — blow counts to allowable bearing pressure Reduced levels and datums — RL conventions and the mistakes that follow from getting them wrong Groundwater observations — what a water level in a hole does and does not tell you Borehole log conventions — how our logs are laid out and why Working with AI Reverse prompting — hand over context, let the agent ask what it is missing Graph engineering — dependency maps, the fake edge test, diamonds and checkers Second Brain supercortex swarm — safe parallel agent architecture, evidence, checkers and verified telemetry Particle swarm optimization for geotechnical search — evidence safe optimizer selection, constraints, reproducibility and independent validation Decisions Why pile data carries provenance — the Field state model in the pile viewer Socket compliance is indeterminate by default — why unknown never reads as pass Templates Template site inspection note Template decision",
    "resolved": [
     {
      "slug": "library/00-library",
@@ -423,6 +451,14 @@
     {
      "slug": "templates/template-decision",
      "label": "Template - decision"
+    },
+    {
+     "slug": "methods/second-brain-supercortex-swarm",
+     "label": "Second Brain supercortex swarm"
+    },
+    {
+     "slug": "methods/particle-swarm-optimization-for-geotechnical-search",
+     "label": "Particle swarm optimization for geotechnical search"
     }
    ],
    "backlinks": [
@@ -431,26 +467,6 @@
     "methods/reverse-prompting",
     "skills/00-skills"
    ]
-  },
-  {
-   "slug": "OPEN-IN-OBSIDIAN",
-   "path": "OPEN-IN-OBSIDIAN.md",
-   "title": "Open in Obsidian",
-   "type": "note",
-   "tags": [
-    "howto"
-   ],
-   "aliases": [],
-   "updated": "2026-07-29",
-   "body": "\n# Open in Obsidian\n\n1. Open Obsidian → **Open folder as vault**\n2. Choose the folder this file is in (`STS-Second-Brain`)\n3. Trust the vault when prompted — the only thing in `.obsidian/` is graph and\n   appearance settings, no plugins or scripts\n\nGraph view is on the left ribbon, or `Ctrl+G`. It comes pre-coloured by folder:\n\n| Colour | Folder |\n|---|---|\n| Violet | the index |\n| Blue | standards |\n| Green | materials |\n| Orange | methods |\n| Red | decisions |\n| Amber | reference library |\n| Grey | templates |\n\nLocal graph (`Ctrl+Shift+G` or the note's ⋮ menu) shows what one note connects\nto, which is usually more useful than the whole graph once the vault grows.\n\n## Keeping it in step with the web viewer\n\nThe Markdown here is the source of truth. After editing, regenerate the web\nviewer's index from the repo:\n\n```bash\nnode scripts/build-vault-index.mjs\n```\n\nThe repo copy lives at `sts-playground/second-brain/`. If you edit here and\nthere, they will drift — pick one as the working copy.\n\n## Related\n\n- [[Index]]\n",
-   "text": "Open in Obsidian 1. Open Obsidian → Open folder as vault 2. Choose the folder this file is in ( STS Second Brain ) 3. Trust the vault when prompted — the only thing in .obsidian/ is graph and appearance settings, no plugins or scripts Graph view is on the left ribbon, or Ctrl+G . It comes pre coloured by folder: Colour Folder Violet the index Blue standards Green materials Orange methods Red decisions Amber reference library Grey templates Local graph ( Ctrl+Shift+G or the note's ⋮ menu) shows what one note connects to, which is usually more useful than the whole graph once the vault grows. Keeping it in step with the web viewer The Markdown here is the source of truth. After editing, regenerate the web viewer's index from the repo: The repo copy lives at sts playground/second brain/ . If you edit here and there, they will drift — pick one as the working copy. Related Index",
-   "resolved": [
-    {
-     "slug": "00-index",
-     "label": "Index"
-    }
-   ],
-   "backlinks": []
   },
   {
    "slug": "decisions/socket-compliance-is-indeterminate-by-default",
@@ -518,7 +534,8 @@
     "decisions/socket-compliance-is-indeterminate-by-default",
     "library/reference-texts",
     "methods/reduced-levels-and-datums",
-    "methods/rock-socket-length"
+    "methods/rock-socket-length",
+    "methods/second-brain-supercortex-swarm"
    ]
   },
   {
@@ -4531,7 +4548,9 @@
     }
    ],
    "backlinks": [
-    "00-index"
+    "00-index",
+    "methods/particle-swarm-optimization-for-geotechnical-search",
+    "methods/second-brain-supercortex-swarm"
    ]
   },
   {
@@ -4637,6 +4656,56 @@
    ]
   },
   {
+   "slug": "methods/particle-swarm-optimization-for-geotechnical-search",
+   "path": "methods/particle-swarm-optimization-for-geotechnical-search.md",
+   "title": "Particle swarm optimization for geotechnical search",
+   "type": "method",
+   "tags": [
+    "optimization",
+    "pso",
+    "swarm-intelligence",
+    "geotechnical",
+    "reliability"
+   ],
+   "aliases": [
+    "Geotechnical PSO",
+    "PSO for geotechnical optimization"
+   ],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Particle swarm optimization for geotechnical search\n\nUse swarm optimization as a search layer around a traceable geotechnical model,\nnot as a substitute for the model, evidence, code checks, or engineering review.\nNo algorithm is universally best: suitability depends on the variables,\nconstraints, objective landscape, evaluation cost, and required confidence.\n\n## Problem fit\n\nPSO is a practical candidate for continuous or mixed continuous-discrete,\nnonlinear, multimodal, constrained searches, including:\n\n- locating a critical slip surface by minimizing factor of safety;\n- optimizing shallow or deep foundations, combined footings, piles, retaining\n  walls, sheet piles, anchors, and deep excavations;\n- back-analysing soil or rock parameters from observations;\n- optimizing ground improvement or tunnel support; and\n- reliability-based or multi-objective searches involving safety, deformation,\n  cost, carbon, or constructability.\n\nThese are candidate applications, not evidence that PSO will outperform every\nalternative on each problem. Connect the search to the relevant calculation and\nreview workflows, such as [[run-a-probabilistic-slope-stability-analysis-in-slide2|probabilistic slope stability]],\n[[back-analyse-material-strength-from-a-known-slope-failure-in-slide2|parameter back-analysis]],\n[[size-a-shallow-foundation-in-soil-for-bearing-capacity-and-settlement|shallow-foundation sizing]],\nand [[design-pile-foundations-in-soil-capacity-installation-effects-groups-a|pile-foundation design]].\n\n## Literature-backed statements\n\n- Cheng et al. (2007) demonstrate PSO applied to locating a critical\n  non-circular failure surface in two-dimensional slope-stability analysis.\n- Kahatadeniya et al. (2009) demonstrate ant colony optimization (ACO) applied\n  to determining a critical failure surface for slope-stability analysis.\n- The 2020 *Structures* paper demonstrates swarm-intelligence optimization of a\n  pile-wall retaining system for deep excavation.\n- Clerc and Kennedy (2002) analyse particle-swarm stability and convergence in a\n  multidimensional search space and provide the theoretical basis commonly\n  associated with constriction-factor PSO.\n\nThese papers establish relevant methods and applications. They do **not** prove\nuniversal superiority, guarantee convergence to the global optimum, or validate\nan implementation for a new site or design case.\n\n## Provisional selection guide\n\nTreat the following as working recommendations to benchmark, not published\nrules:\n\n- Start with adaptive-inertia or constriction-factor PSO for a predominantly\n  continuous geotechnical search. Retain basic PSO as a transparent baseline.\n- Consider ACO when the decision is naturally a path, sequence, graph, or\n  discretized non-circular surface search.\n- Include Artificial Bee Colony (ABC) as an alternative continuous optimizer,\n  particularly when comparing retaining-system or excavation designs.\n- Use Grey Wolf Optimizer (GWO) or Whale Optimization Algorithm (WOA) mainly as\n  comparators or for machine-learning hyperparameter studies until\n  problem-specific evidence justifies a stronger preference.\n- Consider multi-swarm, hybrid global-plus-local search, surrogate-assisted\n  search, or multi-objective PSO when a single swarm stalls, model evaluations\n  are expensive, or competing objectives must remain visible.\n\n## Safe workflow\n\n1. Define variables, units, bounds, discrete choices, objectives, constraints,\n   load cases, and acceptance criteria before running the optimizer.\n2. Preserve mandatory constraints explicitly where possible. Otherwise use\n   documented penalties, feasibility ranking, repair operators, or constrained\n   dominance; test that infeasible low-cost designs cannot be reported as valid.\n3. Fix and record random seeds, swarm size, iteration limit, stopping rule,\n   coefficients, initialization method, software version, model hash, and\n   hardware. Store every evaluated candidate or an auditable equivalent.\n4. Run multiple independent seeds and compare convergence, feasibility,\n   objective spread, sensitivity, and repeatability against at least one simple\n   baseline or alternative optimizer.\n5. Recalculate shortlisted solutions independently, perform sensitivity and\n   reasonableness checks, and verify governing code, constructability, and\n   serviceability requirements. Follow [[graph-engineering|Graph engineering]]\n   and [[second-brain-supercortex-swarm|Second Brain supercortex swarm]] when\n   parallel agents or models are used.\n6. Require a competent geotechnical engineer to approve parameters, model\n   assumptions, constraints, failure mechanisms, design conclusions, and issued\n   outputs. Optimization results are candidates, not proof of safety.\n\nUse the [interactive PSO view](/brain/pso/) to explain particle movement,\npersonal-best and global-best updates, convergence, and constraint handling.\nLabel simulated runs as simulations unless every displayed value is linked to a\nreproducible model execution.\n\n## Primary evidence\n\n- Cheng et al. (2007), “Particle swarm optimization\n  algorithm for the location of the critical non-circular failure surface in\n  two-dimensional slope stability analysis,” *Computers and Geotechnics*,\n  34(2). [DOI 10.1016/j.compgeo.2006.10.012](https://doi.org/10.1016/j.compgeo.2006.10.012)\n  ([publisher page](https://www.sciencedirect.com/science/article/pii/S0266352X06001091)).\n- Kahatadeniya et al. (2009),\n  “Determination of the critical failure surface for slope stability analysis\n  using ant colony optimization,” *Engineering Geology*, 108.\n  [DOI 10.1016/j.enggeo.2009.06.010](https://doi.org/10.1016/j.enggeo.2009.06.010)\n  ([publisher page](https://www.sciencedirect.com/science/article/abs/pii/S0013795209001604)).\n- “Optimal design of pile wall retaining system during deep excavation using\n  swarm intelligence technique” (2020), *Structures*, 28.\n  [DOI 10.1016/j.istruc.2020.10.044](https://doi.org/10.1016/j.istruc.2020.10.044)\n  ([publisher page](https://www.sciencedirect.com/science/article/pii/S235201242030597X)).\n- Clerc, M., and Kennedy, J. (2002), “The particle swarm—explosion, stability,\n  and convergence in a multidimensional complex space,” *IEEE Transactions on\n  Evolutionary Computation*. [IEEE record](https://ieeexplore.ieee.org/document/985692/).\n\n## Evidence to add\n\n- Primary comparative studies for PSO versus ABC, GWO, WOA, and deterministic\n  baselines on foundation, parameter-identification, ground-improvement,\n  tunnelling, and reliability problems.\n- Primary studies reporting reproducible constraint handling, repeated-seed\n  statistics, computational cost, and independent validation on real projects.\n",
+   "text": "Particle swarm optimization for geotechnical search Use swarm optimization as a search layer around a traceable geotechnical model, not as a substitute for the model, evidence, code checks, or engineering review. No algorithm is universally best: suitability depends on the variables, constraints, objective landscape, evaluation cost, and required confidence. Problem fit PSO is a practical candidate for continuous or mixed continuous discrete, nonlinear, multimodal, constrained searches, including: locating a critical slip surface by minimizing factor of safety; optimizing shallow or deep foundations, combined footings, piles, retaining walls, sheet piles, anchors, and deep excavations; back analysing soil or rock parameters from observations; optimizing ground improvement or tunnel support; and reliability based or multi objective searches involving safety, deformation, cost, carbon, or constructability. These are candidate applications, not evidence that PSO will outperform every alternative on each problem. Connect the search to the relevant calculation and review workflows, such as probabilistic slope stability, parameter back analysis, shallow foundation sizing, and pile foundation design. Literature backed statements Cheng et al. (2007) demonstrate PSO applied to locating a critical non circular failure surface in two dimensional slope stability analysis. Kahatadeniya et al. (2009) demonstrate ant colony optimization (ACO) applied to determining a critical failure surface for slope stability analysis. The 2020 Structures paper demonstrates swarm intelligence optimization of a pile wall retaining system for deep excavation. Clerc and Kennedy (2002) analyse particle swarm stability and convergence in a multidimensional search space and provide the theoretical basis commonly associated with constriction factor PSO. These papers establish relevant methods and applications. They do not prove universal superiority, guarantee convergence to the global optimum, or validate an implementation for a new site or design case. Provisional selection guide Treat the following as working recommendations to benchmark, not published rules: Start with adaptive inertia or constriction factor PSO for a predominantly continuous geotechnical search. Retain basic PSO as a transparent baseline. Consider ACO when the decision is naturally a path, sequence, graph, or discretized non circular surface search. Include Artificial Bee Colony (ABC) as an alternative continuous optimizer, particularly when comparing retaining system or excavation designs. Use Grey Wolf Optimizer (GWO) or Whale Optimization Algorithm (WOA) mainly as comparators or for machine learning hyperparameter studies until problem specific evidence justifies a stronger preference. Consider multi swarm, hybrid global plus local search, surrogate assisted search, or multi objective PSO when a single swarm stalls, model evaluations are expensive, or competing objectives must remain visible. Safe workflow 1. Define variables, units, bounds, discrete choices, objectives, constraints, load cases, and acceptance criteria before running the optimizer. 2. Preserve mandatory constraints explicitly where possible. Otherwise use documented penalties, feasibility ranking, repair operators, or constrained dominance; test that infeasible low cost designs cannot be reported as valid. 3. Fix and record random seeds, swarm size, iteration limit, stopping rule, coefficients, initialization method, software version, model hash, and hardware. Store every evaluated candidate or an auditable equivalent. 4. Run multiple independent seeds and compare convergence, feasibility, objective spread, sensitivity, and repeatability against at least one simple baseline or alternative optimizer. 5. Recalculate shortlisted solutions independently, perform sensitivity and reasonableness checks, and verify governing code, constructability, and serviceability requirements. Follow Graph engineering and Second Brain supercortex swarm when parallel agents or models are used. 6. Require a competent geotechnical engineer to approve parameters, model assumptions, constraints, failure mechanisms, design conclusions, and issued outputs. Optimization results are candidates, not proof of safety. Use the interactive PSO view to explain particle movement, personal best and global best updates, convergence, and constraint handling. Label simulated runs as simulations unless every displayed value is linked to a reproducible model execution. Primary evidence Cheng et al. (2007), “Particle swarm optimization algorithm for the location of the critical non circular failure surface in two dimensional slope stability analysis,” Computers and Geotechnics , 34(2). DOI 10.1016/j.compgeo.2006.10.012 (publisher page). Kahatadeniya et al. (2009), “Determination of the critical failure surface for slope stability analysis using ant colony optimization,” Engineering Geology , 108. DOI 10.1016/j.enggeo.2009.06.010 (publisher page). “Optimal design of pile wall retaining system during deep excavation using swarm intelligence technique” (2020), Structures , 28. DOI 10.1016/j.istruc.2020.10.044 (publisher page). Clerc, M., and Kennedy, J. (2002), “The particle swarm—explosion, stability, and convergence in a multidimensional complex space,” IEEE Transactions on Evolutionary Computation . IEEE record. Evidence to add Primary comparative studies for PSO versus ABC, GWO, WOA, and deterministic baselines on foundation, parameter identification, ground improvement, tunnelling, and reliability problems. Primary studies reporting reproducible constraint handling, repeated seed statistics, computational cost, and independent validation on real projects.",
+   "resolved": [
+    {
+     "slug": "skills/run-a-probabilistic-slope-stability-analysis-in-slide2",
+     "label": "probabilistic slope stability"
+    },
+    {
+     "slug": "skills/back-analyse-material-strength-from-a-known-slope-failure-in-slide2",
+     "label": "parameter back-analysis"
+    },
+    {
+     "slug": "skills/size-a-shallow-foundation-in-soil-for-bearing-capacity-and-settlement",
+     "label": "shallow-foundation sizing"
+    },
+    {
+     "slug": "skills/design-pile-foundations-in-soil-capacity-installation-effects-groups-a",
+     "label": "pile-foundation design"
+    },
+    {
+     "slug": "methods/graph-engineering",
+     "label": "Graph engineering"
+    },
+    {
+     "slug": "methods/second-brain-supercortex-swarm",
+     "label": "Second Brain supercortex swarm"
+    }
+   ],
+   "backlinks": [
+    "00-index"
+   ]
+  },
+  {
    "slug": "methods/reduced-levels-and-datums",
    "path": "methods/reduced-levels-and-datums.md",
    "title": "Reduced levels and datums",
@@ -4701,7 +4770,8 @@
    ],
    "backlinks": [
     "00-index",
-    "methods/graph-engineering"
+    "methods/graph-engineering",
+    "methods/second-brain-supercortex-swarm"
    ]
   },
   {
@@ -4762,6 +4832,66 @@
     "skills/specify-construction-and-supervision-requirements-for-socketed-bored-p",
     "standards/AS-2159-piling"
    ]
+  },
+  {
+   "slug": "methods/second-brain-supercortex-swarm",
+   "path": "methods/second-brain-supercortex-swarm.md",
+   "title": "Second Brain supercortex swarm",
+   "type": "method",
+   "tags": [
+    "ai",
+    "workflow",
+    "orchestration",
+    "evidence",
+    "observability"
+   ],
+   "aliases": [
+    "Second Brain swarm",
+    "supercortex swarm",
+    "multi-agent supercortex"
+   ],
+   "status": "seed",
+   "updated": "2026-08-31",
+   "body": "\n\n# Second Brain supercortex swarm\n\nA safe architecture for a Second Brain that coordinates parallel agents without\ntreating speed, scale, or a polished dashboard as proof of correctness.\n\n## Architecture\n\n```text\nrequest + limits\n       |\n       v\nreverse prompt -> dependency graph -> bounded task queue\n                                      |   |   |\n                                      v   v   v\n                                   worker agents\n                                      |   |   |\n                                      v   v   v\n                                  checker nodes\n                                       \\ | /\n                                        v\n                                reviewed integration\n                                        |\n                   +--------------------+--------------------+\n                   v                    v                    v\n             knowledge graph       evidence graph       decision graph\n                   \\                    |                    /\n                    +----------- pattern registry ----------+\n                                        |\n                               telemetry and audit log\n```\n\nThe coordinator begins with [[reverse-prompting|Reverse prompting]] to identify\nmissing inputs, permissions, acceptance criteria, and stop conditions. It then\nuses [[graph-engineering|Graph engineering]] to split the request into nodes with\nreal data dependencies. Independent nodes may run in parallel; nodes that write\nthe same artifact remain serial or receive disjoint write sets.\n\n## Three graphs, three responsibilities\n\n- **Knowledge graph:** concepts and relationships that help agents find relevant\n  context. A connection is a navigation aid, not evidence that a claim is true.\n- **Evidence graph:** source pointers, extracts, timestamps, provenance,\n  confidentiality, and confidence. Derived values retain their lineage, following\n  [[why-pile-data-carries-provenance|Why pile data carries provenance]].\n- **Decision graph:** rules, options, assumptions, approvals, and outcomes. A\n  decision node names the evidence it consumed and records who or what approved\n  it. Engineering-critical decisions require competent human review.\n\n## Parallel execution and checker nodes\n\n1. Give every task one owner, explicit inputs, a bounded output, a write set,\n   acceptance checks, and a time or cost budget.\n2. Start only tasks whose dependencies are satisfied. Cap concurrency according\n   to available compute, rate limits, and review capacity.\n3. Route each output through an independent checker node. Checkers test scope,\n   evidence traceability, links, security, calculations, and task-specific tests.\n4. Reject, retry, or escalate failed outputs. Only passing outputs enter the\n   reviewed integration node; conflicts return to the coordinator.\n5. Require a human gate for design parameters, compliance conclusions, issued\n   wording, destructive actions, credentials, and confidential information.\n\n## Safe pattern sharing\n\nWorkers do not copy one another's unreviewed conclusions. A checker may promote a\nreusable pattern packet containing the problem signature, validated approach,\ntests, limits, source links, version, and expiry or review date. The coordinator\npublishes that packet to a shared registry, and later agents retrieve it by task\nsignature. Failed and superseded patterns remain visible in the audit history so\nthe swarm does not silently repeat them.\n\n## Observability\n\nThe event stream records run, agent, task, parent, and dependency identifiers;\nqueued, running, blocked, checked, failed, and completed timestamps; model and\ntool versions; input and output artifact hashes; checker outcomes; retries;\nerrors; token, cost, and duration totals; and human approvals. Dashboards are\nviews over this append-only telemetry. Counts should reconcile with source logs,\nand sampled artifacts should reproduce from the recorded inputs.\n\nUse [the swarm view](/brain/swarm/) to inspect the visual model. A display of 400\nagents, active code, colourful charts, or flowing particles is **simulated** when\nits events are generated for demonstration. It is **verified telemetry** only\nwhen each displayed state maps to a timestamped run event, task identity,\nartifact, and checker result from the execution system. Label the mode visibly;\nanimation, activity counters, and green status lights are not evidence of work.\n\n## Limits and stop conditions\n\n- Least-privilege tools, sandboxed execution, explicit write sets, secret\n  isolation, and no autonomous publishing or destructive action.\n- Concurrency, time, token, cost, retry, and recursion ceilings enforced by the\n  coordinator rather than left to worker discretion.\n- Stop on missing evidence, conflicting outputs, checker failure, budget breach,\n  excessive error rate, telemetry loss, or a required human decision.\n- More agents can increase duplicated work, coordination overhead, correlated\n  mistakes, review load, and cost. Agent count is not a quality metric.\n\n## Proposed scenario targets requiring logs\n\nThe following are demonstration or performance targets, not facts: launching\n400 agents; sorting gigabytes of legacy files in minutes; completing the project\nin four minutes; flawless architecture; full test coverage; and zero errors.\nEach claim requires retained run logs, dataset size and composition, hardware and\nmodel versions, task and agent counts, wall-clock boundaries, test reports,\ncoverage configuration, error definitions, checker outcomes, and independently\nreproducible artifacts. Until then, describe the scenario as simulated or\nproposed.\n\n## Acceptance checks\n\n- Every task and artifact has traceable ownership, dependencies, and provenance.\n- Every integrated output has an independent checker result.\n- Dashboard counts reconcile with immutable run events and declare simulated or\n  verified mode.\n- Budgets, permissions, human gates, and stop conditions are enforced and tested.\n- Performance and quality claims link to the logs and definitions that support\n  them.\n\n## Related reading\n\n- [Building a Second Brain](https://deepread.com/building-a-second-brain/)\n",
+   "text": "Second Brain supercortex swarm A safe architecture for a Second Brain that coordinates parallel agents without treating speed, scale, or a polished dashboard as proof of correctness. Architecture The coordinator begins with Reverse prompting to identify missing inputs, permissions, acceptance criteria, and stop conditions. It then uses Graph engineering to split the request into nodes with real data dependencies. Independent nodes may run in parallel; nodes that write the same artifact remain serial or receive disjoint write sets. Three graphs, three responsibilities Knowledge graph: concepts and relationships that help agents find relevant context. A connection is a navigation aid, not evidence that a claim is true. Evidence graph: source pointers, extracts, timestamps, provenance, confidentiality, and confidence. Derived values retain their lineage, following Why pile data carries provenance. Decision graph: rules, options, assumptions, approvals, and outcomes. A decision node names the evidence it consumed and records who or what approved it. Engineering critical decisions require competent human review. Parallel execution and checker nodes 1. Give every task one owner, explicit inputs, a bounded output, a write set, acceptance checks, and a time or cost budget. 2. Start only tasks whose dependencies are satisfied. Cap concurrency according to available compute, rate limits, and review capacity. 3. Route each output through an independent checker node. Checkers test scope, evidence traceability, links, security, calculations, and task specific tests. 4. Reject, retry, or escalate failed outputs. Only passing outputs enter the reviewed integration node; conflicts return to the coordinator. 5. Require a human gate for design parameters, compliance conclusions, issued wording, destructive actions, credentials, and confidential information. Safe pattern sharing Workers do not copy one another's unreviewed conclusions. A checker may promote a reusable pattern packet containing the problem signature, validated approach, tests, limits, source links, version, and expiry or review date. The coordinator publishes that packet to a shared registry, and later agents retrieve it by task signature. Failed and superseded patterns remain visible in the audit history so the swarm does not silently repeat them. Observability The event stream records run, agent, task, parent, and dependency identifiers; queued, running, blocked, checked, failed, and completed timestamps; model and tool versions; input and output artifact hashes; checker outcomes; retries; errors; token, cost, and duration totals; and human approvals. Dashboards are views over this append only telemetry. Counts should reconcile with source logs, and sampled artifacts should reproduce from the recorded inputs. Use the swarm view to inspect the visual model. A display of 400 agents, active code, colourful charts, or flowing particles is simulated when its events are generated for demonstration. It is verified telemetry only when each displayed state maps to a timestamped run event, task identity, artifact, and checker result from the execution system. Label the mode visibly; animation, activity counters, and green status lights are not evidence of work. Limits and stop conditions Least privilege tools, sandboxed execution, explicit write sets, secret isolation, and no autonomous publishing or destructive action. Concurrency, time, token, cost, retry, and recursion ceilings enforced by the coordinator rather than left to worker discretion. Stop on missing evidence, conflicting outputs, checker failure, budget breach, excessive error rate, telemetry loss, or a required human decision. More agents can increase duplicated work, coordination overhead, correlated mistakes, review load, and cost. Agent count is not a quality metric. Proposed scenario targets requiring logs The following are demonstration or performance targets, not facts: launching 400 agents; sorting gigabytes of legacy files in minutes; completing the project in four minutes; flawless architecture; full test coverage; and zero errors. Each claim requires retained run logs, dataset size and composition, hardware and model versions, task and agent counts, wall clock boundaries, test reports, coverage configuration, error definitions, checker outcomes, and independently reproducible artifacts. Until then, describe the scenario as simulated or proposed. Acceptance checks Every task and artifact has traceable ownership, dependencies, and provenance. Every integrated output has an independent checker result. Dashboard counts reconcile with immutable run events and declare simulated or verified mode. Budgets, permissions, human gates, and stop conditions are enforced and tested. Performance and quality claims link to the logs and definitions that support them. Related reading Building a Second Brain",
+   "resolved": [
+    {
+     "slug": "methods/reverse-prompting",
+     "label": "Reverse prompting"
+    },
+    {
+     "slug": "methods/graph-engineering",
+     "label": "Graph engineering"
+    },
+    {
+     "slug": "decisions/why-pile-data-carries-provenance",
+     "label": "Why pile data carries provenance"
+    }
+   ],
+   "backlinks": [
+    "00-index",
+    "methods/particle-swarm-optimization-for-geotechnical-search"
+   ]
+  },
+  {
+   "slug": "OPEN-IN-OBSIDIAN",
+   "path": "OPEN-IN-OBSIDIAN.md",
+   "title": "Open in Obsidian",
+   "type": "note",
+   "tags": [
+    "howto"
+   ],
+   "aliases": [],
+   "updated": "2026-07-29",
+   "body": "\n# Open in Obsidian\n\n1. Open Obsidian → **Open folder as vault**\n2. Choose the folder this file is in (`STS-Second-Brain`)\n3. Trust the vault when prompted — the only thing in `.obsidian/` is graph and\n   appearance settings, no plugins or scripts\n\nGraph view is on the left ribbon, or `Ctrl+G`. It comes pre-coloured by folder:\n\n| Colour | Folder |\n|---|---|\n| Violet | the index |\n| Blue | standards |\n| Green | materials |\n| Orange | methods |\n| Red | decisions |\n| Amber | reference library |\n| Grey | templates |\n\nLocal graph (`Ctrl+Shift+G` or the note's ⋮ menu) shows what one note connects\nto, which is usually more useful than the whole graph once the vault grows.\n\n## Keeping it in step with the web viewer\n\nThe Markdown here is the source of truth. After editing, regenerate the web\nviewer's index from the repo:\n\n```bash\nnode scripts/build-vault-index.mjs\n```\n\nThe repo copy lives at `sts-playground/second-brain/`. If you edit here and\nthere, they will drift — pick one as the working copy.\n\n## Related\n\n- [[Index]]\n",
+   "text": "Open in Obsidian 1. Open Obsidian → Open folder as vault 2. Choose the folder this file is in ( STS Second Brain ) 3. Trust the vault when prompted — the only thing in .obsidian/ is graph and appearance settings, no plugins or scripts Graph view is on the left ribbon, or Ctrl+G . It comes pre coloured by folder: Colour Folder Violet the index Blue standards Green materials Orange methods Red decisions Amber reference library Grey templates Local graph ( Ctrl+Shift+G or the note's ⋮ menu) shows what one note connects to, which is usually more useful than the whole graph once the vault grows. Keeping it in step with the web viewer The Markdown here is the source of truth. After editing, regenerate the web viewer's index from the repo: The repo copy lives at sts playground/second brain/ . If you edit here and there, they will drift — pick one as the working copy. Related Index",
+   "resolved": [
+    {
+     "slug": "00-index",
+     "label": "Index"
+    }
+   ],
+   "backlinks": []
   },
   {
    "slug": "skills/00-skills",
@@ -7644,6 +7774,7 @@
    ],
    "backlinks": [
     "learning/path-slope-stability",
+    "methods/particle-swarm-optimization-for-geotechnical-search",
     "skills/00-skills"
    ]
   },
@@ -10730,6 +10861,7 @@
    ],
    "backlinks": [
     "learning/path-piling-rock",
+    "methods/particle-swarm-optimization-for-geotechnical-search",
     "skills/00-skills"
    ]
   },
@@ -14640,6 +14772,7 @@
    ],
    "backlinks": [
     "learning/path-slope-stability",
+    "methods/particle-swarm-optimization-for-geotechnical-search",
     "skills/00-skills"
    ]
   },
@@ -16773,6 +16906,7 @@
    ],
    "backlinks": [
     "learning/path-general",
+    "methods/particle-swarm-optimization-for-geotechnical-search",
     "skills/00-skills"
    ]
   },

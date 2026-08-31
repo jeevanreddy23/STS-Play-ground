@@ -57,6 +57,7 @@
   .iconbtn {
     border: 1px solid var(--line); background: var(--surface); color: var(--ink);
     border-radius: 7px; padding: 3px 9px; font: inherit; font-size: 13px; cursor: pointer;
+    text-decoration: none; display: inline-flex; align-items: center;
   }
   #search {
     flex: 1; min-width: 180px; max-width: 420px; padding: 5px 10px; font: inherit; font-size: 13px;
@@ -223,6 +224,8 @@
     <button data-v="graph">Graph</button>
     <button data-v="capture">Capture</button>
   </div>
+  <a class="iconbtn" href="/brain/swarm/" aria-label="Open the 400-agent swarm simulation">Swarm demo</a>
+  <a class="iconbtn" href="/brain/pso/" aria-label="Open the geotechnical particle swarm optimization lab">PSO lab</a>
   <button class="iconbtn" id="theme" title="Toggle theme">◐</button>
 </header>
 

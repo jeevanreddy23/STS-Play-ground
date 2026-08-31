@@ -63,6 +63,8 @@ document.
 
 - [[Reverse prompting]] — hand over context, let the agent ask what it is missing
 - [[Graph engineering]] — dependency maps, the fake-edge test, diamonds and checkers
+- [[second-brain-supercortex-swarm|Second Brain supercortex swarm]] — safe parallel-agent architecture, evidence, checkers and verified telemetry
+- [[particle-swarm-optimization-for-geotechnical-search|Particle swarm optimization for geotechnical search]] — evidence-safe optimizer selection, constraints, reproducibility and independent validation
 
 ## Decisions
 
