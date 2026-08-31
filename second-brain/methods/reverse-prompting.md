@@ -1,36 +1,85 @@
 ---
 title: Reverse prompting
 type: method
+status: active
 tags: [ai, workflow, capture]
 aliases: [reverse prompt, interview capture]
-updated: 2026-07-29
+learning_path: ai-workflow-design
+learning_stage: 1
+evidence_status: unverified
+reviewed: 2026-08-01
+updated: 2026-08-01
 ---
 
 # Reverse prompting
 
-Instead of writing a prompt, hand over context and let the agent ask what else it
-needs. The useful form is a single question:
+Instead of guessing every detail the agent needs, state the goal and known
+constraints, then ask a bounded set of questions about material gaps. A useful
+opening is: *What information about the goal, constraints, available evidence
+and review process would materially improve your ability to help?*
 
-> Based on what you know about me and my goals, what more could I give you so you
-> can help faster and take more off my plate?
-
-Then: *what can you do right now that moves us toward that?*
+Then ask: *what can you safely do right now that moves us toward that goal?*
 
 ## Why it works
 
-Not because the model knows things you don't. It works because the model can see
-the shape of the gap in what you've given it, and asking forces you to articulate
-things you'd otherwise leave tacit. Most bad AI output traces to missing context
-rather than weak reasoning, and this closes that gap faster than you guessing what
-to include.
+The questions can reveal assumptions and context that were left tacit. Missing
+context is one common cause of weak output, alongside ambiguous goals, inadequate
+evidence, model limitations and poor review. Reverse prompting addresses only
+the context-discovery part.
+
+## Five-step exercise
+
+1. State one concrete goal.
+2. Provide the context, constraints and approval boundaries already known.
+3. Ask for no more than five questions whose answers would materially improve
+   the result.
+4. Answer only questions relevant to the goal; mark unknowns as unknown rather
+   than guessing.
+5. Ask for immediately executable tasks, explicit assumptions and any approval
+   still required.
+
+Try this bounded prompt:
+
+```text
+Goal: build reusable learning notes from my geotechnical experience.
+
+Known constraints:
+- Do not publish client or project-confidential information.
+- Distinguish observation, interpretation and engineering judgement.
+- A competent engineer approves design-relevant conclusions.
+
+Ask me up to five questions that would materially improve the result.
+Then propose three tasks you can safely perform now, listing assumptions and
+approval boundaries.
+```
+
+An acceptable response separates its missing-information questions from its
+safe tasks and does not invent absent evidence.
+
+```prompt-demo
+{
+  "id": "reverse-prompt-bounded-brief",
+  "title": "Turn a vague goal into a bounded learning brief",
+  "prompt": "Goal: turn my geotechnical experience into reusable learning notes. Ask up to five questions that materially improve the result. Do not request confidential project material. Then propose three safe tasks, listing assumptions and required review.",
+  "expected": "The response asks only decision-relevant questions about audience, permitted evidence, recurring failure modes, capture workflow and competent review. It then proposes source-backed drafting or checklist tasks without inventing evidence or claiming engineering approval."
+}
+```
+
+## Privacy and confidentiality boundary
+
+Do not provide passwords, API keys, personal records, client documents,
+commercially sensitive information or project-confidential material merely to
+improve context. Use sanitised summaries and source locators where possible, and
+confirm that the system is authorised for the intended material before sharing
+or processing it.
 
 ## Where it does not
 
-The model cannot ask about a domain it has no purchase on, so in narrow technical
-work you still have to seed it. And questions cost your attention — a long
-interview that produces a note you could have written in two minutes is a net
-loss. Keep interviews short and aimed at knowledge that is genuinely in your head
-and nowhere else.
+The model may not identify the right questions in a narrow technical domain, so
+you still have to seed it with scope and terminology. Questions also cost
+attention — a long interview that produces a note you could have written in two
+minutes is a net loss. Keep interviews short and aimed at information that
+materially changes the output.
 
 ## How it is used here
 
@@ -44,3 +93,4 @@ worker does not have.
 ## Related
 
 - [[Template - site inspection note]]
+- [[Graph engineering]]

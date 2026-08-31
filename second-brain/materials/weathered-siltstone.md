@@ -2,31 +2,38 @@
 title: Weathered siltstone
 type: material
 tags: [rock, sydney-basin, founding]
-updated: 2026-07-29
+graph_layer: knowledge
+node_kind: material
+status: draft
+provenance_status: unverified
+reviewed: 2026-08-01
+updated: 2026-08-01
 ---
 
 # Weathered siltstone
 
-The material most of our western Sydney bored piers found on. Ashfield Shale and
-related Wianamatta Group siltstones, weathered from the surface down.
+Weathered siltstone is a recurring descriptive category in Sydney Basin work.
+This public note contains no project record or design parameter.
 
-## Typical profile
+## Evidence state
 
-Residual high-plasticity silty clay, pale grey mottled red-orange, roughly
-0.0–1.2 m thick, over extremely to moderately weathered siltstone. Rockhead is
-often gradational rather than a clean surface, which is why proving it needs the
-pier base inspected rather than a depth called from a nearby borehole.
+The earlier project-specific example was removed because it exposed an address,
+report identifier and measurements without an authorised internal evidence
+pointer. Add a reviewed [[Template - evidence record]] before promoting any
+typical profile, depth range or behaviour claim.
 
-*Source: STS report 26/0988, 24-26 Carter Street Lidcombe, 18 piers inspected
-27 Jul 2026 — piers founded 1.8–3.3 m below platform with sockets 0.6–2.0 m.*
+## Observation prompts
 
-## What to watch
-
-- Slaking. Exposed siltstone softens quickly once wet, which is the reason
-  [[AS 2159 piling]] wants concrete placed promptly.
-- The XW/HW boundary is where most disagreements happen. See
-  [[Rock weathering classes]].
+- Record material description, weathering, strength, moisture condition and the
+  observation location using [[AS 1726 soil and rock description]] only after
+  checking the controlled standard.
+- Keep observed conditions separate from an inferred rockhead surface. See
+  [[Rock weathering classes]] and [[Why pile data carries provenance]].
+- Route design or acceptance use through
+  [[Unsupported engineering output stays draft]].
 
 ## Related
 
 - [[Bored pier inspection]]
+- [[Rock strength classes]]
+- [[Evidence-to-decision workflow]]

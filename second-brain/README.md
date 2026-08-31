@@ -1,39 +1,43 @@
 # STS Second Brain
 
-An Obsidian vault. Open this folder directly in Obsidian (Open folder as vault)
-— notes use standard `[[wikilinks]]`, YAML frontmatter and `#tags`, so nothing
-here depends on the web viewer.
+This Obsidian vault is the Markdown source for the read-only `/brain/` viewer.
+Run `node scripts/build-vault-index.mjs` after editing; Markdown remains the
+source of truth.
 
-The same vault is published read-only at `/brain/` on the playground worker.
-That viewer reads `cloudflare_site/brain/vault.json`, which is generated from
-these files:
+## Engineering graph contract
 
-```bash
-node scripts/build-vault-index.mjs
-```
+- `graph_layer`: `knowledge`, `evidence`, `decision`, `workflow`, `navigation`.
+- `node_kind`: `concept`, `observation`, `standard`, `source`, `material`,
+  `method`, `field-test`, `equipment`, `project`, `decision-rule`, `workflow`,
+  `index`, or `template`.
+- `status`: `draft`, `active`, or `retired`; active does not mean approved.
+- `evidence_type`: `standard`, `report`, `drawing`, `ags`, `field-record`,
+  `photo`, `video`, `paper`, `book`, `spreadsheet`, `email`, `web`, `repository`.
+- `source_locator`: revision plus clause, page, table, figure, sheet, cell range,
+  record, or repository location. A catalogue entry is not evidence.
+- `provenance_status`: `unclassified`, `unverified`, `source-located`,
+  `source-derived`, `source-checked`, `corroborated`, `conflicting`,
+  `repository-demonstrated`, or `vendor-verified`.
 
-Run it after editing notes, then redeploy. The Markdown is the single source of
-truth; the JSON is a build artifact.
+Decision rules use `decision_rule_id`, `decision_condition`, `decision_outcome`,
+`decision_fallback`, `decision_basis`, `decision_status`, `decision_impact`, and
+`decision_review`. Design-, compliance-, and issued-report decisions require a
+competent engineer. Graph position, AI output, or a checker is not authority.
 
-## Conventions
+## Source safety
 
-- One idea per note. If a note needs two headings that could each stand alone,
-  split it.
-- Link generously. A note nobody links to is a note nobody will find again.
-- `type:` in frontmatter is one of `moc`, `standard`, `material`, `method`,
-  `decision`, `template`.
-- **Standards are summarised, never reproduced.** Clause numbers are recorded so
-  you can find the passage; the wording stays in the standard. Anything on site
-  gets checked against the actual document.
-- Numbers that came from a project carry the project and report number inline,
-  so a figure can always be traced back.
+Raw licensed standards, books and papers and all confidential reports, drawings,
+AGS files, photos and emails remain outside git. Use original summaries and
+precise, non-personal locators. Do not copy licensed text, client details,
+addresses, credentials or project identifiers. Separate observations, published
+guidance, assumptions, calculations, interpretations and engineering judgement.
+
+See [[Engineering graph]], [[Reference library]], and
+[[Why pile data carries provenance]]. Learning examples are inert JSON only and
+must contain no executable code, private data, licensed wording or network calls.
 
 ## Structure
 
-```
-standards/   what a standard requires, in our words, with clause pointers
-materials/   soil and rock descriptions as we log them
-methods/     field and office procedures
-decisions/   why the tooling works the way it does
-templates/   note skeletons
-```
+`standards/`, `materials/`, `concepts/`, `methods/`, `decisions/`, `templates/`,
+`010_CHECKLISTS/`, `012_AI_SKILLS/`, `013_STS_GEOFLOW/`, `018_WORKFLOWS/`, and
+`020_LEARNINGS/` separate content from operating controls.

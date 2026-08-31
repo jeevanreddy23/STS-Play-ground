@@ -1,6 +1,7 @@
 ---
 title: Library - Australian Standards
 type: reference
+status: draft
 tags: [library, standard]
 updated: 2026-07-29
 ---
@@ -21,9 +22,9 @@ Held under `G materials/Australian/` (and duplicated in
 | AS 1170.2:2011 | Wind actions | — |
 | AS 1170.4:2007 | Earthquake actions in Australia | — |
 | AS 1289.6.3.2:1997 | Dynamic cone penetrometer method | [[DCP testing]] |
-| AS 1289.6.3.3:1997 | Perth sand penetrometer method | [[DCP testing]] |
+| AS 1289.6.3.3:1997 | Perth sand penetrometer method | not yet distilled |
 | AS 4055:2012 | Wind loads for housing | — |
-| HB 160:2006 | Site classification handbook | [[AS 2870 residential site classification]] |
+| HB 160:2006 | Site classification handbook | not yet distilled |
 | BS 5930 | Site investigations (British, for comparison) | — |
 
 Also present: `nr44 Earthworks Specification.pdf`,

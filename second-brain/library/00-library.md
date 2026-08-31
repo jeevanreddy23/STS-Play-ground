@@ -1,6 +1,7 @@
 ---
 title: Reference library
 type: moc
+status: active
 tags: [moc, library, reference]
 updated: 2026-07-29
 ---
@@ -15,7 +16,8 @@ licensed or copyright material and are not reproduced in this vault — the note
 record what a document covers and where it sits, and the document itself stays
 where it is. Anything relied on for a job is read from the source.
 
-Local root: `C:\Users\pored\Downloads\G materials`
+Local root: configured per workstation and kept outside git. Evidence notes use
+source locators that do not expose a personal absolute path.
 
 ## By topic
 
@@ -30,6 +32,7 @@ Local root: `C:\Users\pored\Downloads\G materials`
 
 The root folder holds several duplicates — `AS 1726 2017` and `AS1726-2017`
 are both present, `AS3798` appears twice, and `Australian and RMS Standards/`
-contains a second copy of the whole `Australian/` and `RMS/` trees. Two files
-are zero bytes (`CG24-0518-A Rev 1.pdf`, `CG25-0768-1, Site plan_BB.pdf`) and
-will not open. Worth a tidy before this becomes the reference of record.
+contains a second copy of the whole `Australian/` and `RMS/` trees. Two
+project-specific PDFs are zero bytes and will not open; their identifiers stay
+in the private source register rather than this shared vault. Tidy the private
+library before it becomes the reference of record.

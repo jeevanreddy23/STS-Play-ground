@@ -2,51 +2,55 @@
 title: Index
 type: moc
 tags: [moc]
-updated: 2026-07-29
+graph_layer: navigation
+node_kind: index
+status: active
+provenance_status: repository-demonstrated
+reviewed: 2026-08-01
+updated: 2026-08-01
 ---
 
 # STS Second Brain
 
-Start here. This is a map of content, not a container — every note below lives
-in its own file and links onward.
+## Engineering graph
 
-## Reference library
+- [[Engineering graph]] — implemented Knowledge, Evidence and Decision slice
+- [[GeoBrain improvement backlog]] — queued work, not current coverage
 
-- [[Reference library]] — catalogue of the standards, papers and texts held locally
+## Learn AI workflow design
 
-## Standards
+1. [[Reverse prompting]]
+2. [[Graph engineering]]
+3. [[Fake-edge test]]
+4. [[Diamond with checker]]
+5. [[Why pile data carries provenance]]
 
-- [[AS 1726 soil and rock description]] — how we describe what comes out of the ground
-- [[AS 2159 piling]] — what governs bored pier construction and acceptance
-- [[AS 2870 residential site classification]] — reactive site classes
+## Reference library and standards
 
-## Materials
+- [[Reference library]]
+- [[AS 1726 soil and rock description]]
+- [[AS 2159 piling]]
+- [[AS 2870 residential site classification]]
 
-- [[Soil description order]] — the sequence we write descriptions in
-- [[Rock weathering classes]] — XW through FR, and what each means for founding
-- [[Rock strength classes]] — EL through EH and the field tests behind them
-- [[Weathered siltstone]] — the founding material on most Sydney basin jobs
+## Materials and methods
 
-## Methods
+- [[Soil description order]]
+- [[Rock weathering classes]]
+- [[Rock strength classes]]
+- [[Weathered siltstone]]
+- [[Bored pier inspection]]
+- [[Rock socket length]]
+- [[DCP testing]]
+- [[Reduced levels and datums]]
+- [[Groundwater observations]]
+- [[Borehole log conventions]]
 
-- [[Bored pier inspection]] — what to check and record at the base of a pier
-- [[Rock socket length]] — how socket length is specified, measured and reported
-- [[DCP testing]] — blow counts to allowable bearing pressure
-- [[Reduced levels and datums]] — RL conventions and the mistakes that follow from getting them wrong
-- [[Groundwater observations]] — what a water level in a hole does and does not tell you
-- [[Borehole log conventions]] — how our logs are laid out and why
+## Decisions and templates
 
-## Working with AI
-
-- [[Reverse prompting]] — hand over context, let the agent ask what it is missing
-- [[Graph engineering]] — dependency maps, the fake-edge test, diamonds and checkers
-
-## Decisions
-
-- [[Why pile data carries provenance]] — the Field state model in the pile viewer
-- [[Socket compliance is indeterminate by default]] — why unknown never reads as pass
-
-## Templates
-
+- [[Socket compliance is indeterminate by default]]
+- [[Unsupported engineering output stays draft]]
+- [[Importance is not link degree]]
 - [[Template - site inspection note]]
 - [[Template - decision]]
+- [[Template - evidence record]]
+- [[Template - decision rule]]

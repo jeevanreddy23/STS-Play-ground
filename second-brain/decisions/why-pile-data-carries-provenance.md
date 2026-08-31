@@ -1,40 +1,64 @@
 ---
 title: Why pile data carries provenance
 type: decision
-tags: [decision, tooling, pile-viewer]
-updated: 2026-07-29
+tags: [decision, tooling, pile-viewer, data-integrity]
+graph_layer: decision
+node_kind: decision-rule
+status: active
+learning_path: ai-workflow-design
+learning_stage: 5
+provenance_status: repository-demonstrated
+evidence_type: repository
+source_locator:
+  - pile-viewer/src/core/schema.ts:12-61 and 167-187
+  - pile-viewer/src/core/validate.ts:72-110
+reviewed: 2026-08-01
+updated: 2026-08-01
+decision_rule_id: pile-field-provenance
+decision_condition: An engineering value is extracted, calculated, entered manually or inferred
+decision_outcome: Preserve value, state, source locator, confidence and conflicts
+decision_fallback: Keep the field missing or conflicting and route it for review
+decision_basis: repository-behaviour
+decision_status: reviewed
+decision_impact: advisory
+decision_review: required
 ---
 
 # Why pile data carries provenance
 
-**Decision.** Every engineering value in the pile viewer is a `Field<T>` carrying
-value, state, source and confidence, rather than a bare number.
+This is a software/data-integrity decision, not a geotechnical design rule.
 
-States: `extracted`, `calculated`, `manual`, `inferred`, `verified`,
-`conflicting`, `missing`.
+## Condition
 
-## The problem it solves
+An engineering value is extracted, calculated, entered manually or inferred.
+A bare number would hide how it entered the system and whether sources conflict.
 
-Once a number is in a spreadsheet it looks like every other number. A toe level
-read off a signed report and a toe level someone estimated from a drawing render
-identically, and by the time it matters nobody can tell which is which.
+## Action
 
-## Consequences
+Carry value, state, source locator, confidence and conflicts. Missing stays
+missing; conflicting values remain visible. See [[Reduced levels and datums]].
 
-- A missing value stays missing all the way to the screen. A pile with no toe
-  level has no length — it does not have a length of zero.
-- When two sources disagree the field is `conflicting`, both values are kept, and
-  the engineer resolves it. Source priority orders them for review; it does not
-  pick a winner, because a higher-priority document is only better if it is also
-  the current revision, which the tool cannot confirm.
-- Piles missing position, levels or diameter are listed as undrawable with the
-  blocker named, rather than placed at the origin with a guessed size.
+## Do not infer
 
-## Cost
+Do not automatically choose treatment, resolve documents, approve compliance,
+assign capacity or issue report wording. Source priority orders review only.
 
-More verbose than plain numbers, and every UI component has to render a state.
-Accepted — see [[Reduced levels and datums]] for the failure mode this prevents.
+## Evidence
 
-## Related
+This behaviour is demonstrated by the repository data model and conflict
+handling at the source locators in frontmatter. Those locators establish
+software behaviour only. [[AS 2159 piling]] is a separate unverified pointer,
+not authority for the safeguard.
+
+## Applies to
+
+- [[Groundwater at pile base]]
+- [[Groundwater observations]]
+- [[Rock socket length]]
+
+## Related decisions
 
 - [[Socket compliance is indeterminate by default]]
+- [[Unsupported engineering output stays draft]]
+- [[Importance is not link degree]]
+- [[Diamond with checker]]

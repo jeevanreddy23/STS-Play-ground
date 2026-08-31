@@ -1,39 +1,47 @@
 ---
 title: AS 2159 piling
 type: standard
-tags: [standard, piling, foundations]
+tags: [standard, piling, foundations, evidence]
 aliases: [AS 2159, AS2159, piling standard]
-updated: 2026-07-29
+graph_layer: evidence
+node_kind: standard
+status: draft
+evidence_type: standard
+source_locator: "AS 2159:2009, Clause 7.6.5(c); verify against controlled copy"
+provenance_status: unverified
+reviewed: 2026-08-01
+updated: 2026-08-01
 ---
 
 # AS 2159 piling
 
-AS 2159:2009 *Piling — Design and installation* governs pile design and
-construction, including bored piers.
+Navigation pointer to *AS 2159:2009 Piling — Design and installation*. The
+licensed standard remains outside git; no wording is reproduced here. The
+locator above came from existing practice and is unverified. Check the current
+controlled edition, amendments, scope and exact wording before use.
 
-> Summarised, not reproduced. Clause references are pointers, not quotations.
+## Supports
 
-## What we lean on it for
+- [[Bored pier inspection]]
+- [[Groundwater at pile base]]
 
-- **Base cleanliness and concrete placement.** Clause 7.6.5(c) is the one cited
-  in most of our inspection reports: loose or softened material at the base is
-  removed before concrete, and concrete follows promptly after drilling,
-  cleaning and geotechnical approval. See [[Bored pier inspection]].
-- **Founding verification.** The pier is proved into the material the design
-  assumed, not merely to a nominated depth.
-- **Risk rating and the geotechnical strength reduction factor.** The standard
-  ties the factor to how much site investigation and construction control there
-  actually is — better investigation earns a higher factor.
-
-## The practical consequence for inspections
-
-Our sign-off is that the exposed founding material was competent and consistent
-with the design assumption at the time of inspection. That is a narrower claim
-than "the pile is adequate", and the report wording keeps it narrow. Acceptance
-of the pile as a structural element remains with the design engineer — see
-[[Socket compliance is indeterminate by default]].
-
-## Related
+## Related concepts
 
 - [[Rock socket length]]
-- [[AS 1726 soil and rock description]]
+- [[Groundwater observations]]
+- [[Reduced levels and datums]]
+
+## Decisions
+
+- [[Socket compliance is indeterminate by default]]
+- [[Why pile data carries provenance]]
+- [[Unsupported engineering output stays draft]]
+
+## Catalogue
+
+- [[Library - Australian Standards]]
+- [[Reference library]]
+- [[Template - evidence record]]
+
+This note is not the standard, a compliance opinion, or proof that the clause
+applies to a project. Design and acceptance require competent review.

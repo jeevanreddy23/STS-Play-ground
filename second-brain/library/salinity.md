@@ -3,6 +3,7 @@ title: Library - salinity and sodic soils
 type: reference
 tags: [library, salinity, western-sydney]
 updated: 2026-07-29
+status: draft
 ---
 
 # Library - salinity and sodic soils
@@ -22,8 +23,8 @@ classification and concrete durability recommendations.
 | `Sodic-soil-management.pdf` | Sodic soil management |
 | `roads-and-salinity.pdf`, `Techniques-to-use-on-roads-affected-by-salinity.pdf` | Salinity effects on pavements |
 
-Report templates using this material sit at
-`G materials/CG25-0XX-A Rev 0 SITE CLASS AND SALINITY REPORT.doc`.
+An internal site-class and salinity report template is tracked in the private
+source register; project identifiers and client material are not published here.
 
 ## Related
 

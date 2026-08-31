@@ -1,31 +1,43 @@
 ---
 title: Groundwater observations
 type: method
-tags: [field, groundwater]
-updated: 2026-07-29
+tags: [field, groundwater, observation]
+graph_layer: knowledge
+node_kind: observation
+status: draft
+provenance_status: unverified
+reviewed: 2026-08-01
+updated: 2026-08-01
 ---
 
 # Groundwater observations
 
-A water level in an open hole is an observation at a moment, not a water table.
+An open-hole water level is an observation at a recorded time and under recorded
+drilling conditions, not automatically a water table or design level.
+
+## Evidence state
+
+This draft captures a field-recording pattern but does not yet carry a checked
+technical source locator. Treat the behaviour statements below as prompts for
+competent review, not issued guidance. See [[Template - evidence record]] and
+[[Unsupported engineering output stays draft]].
 
 ## What to record
 
-- Depth to water, and the time since the hole was advanced to that depth.
-- Whether water was added during drilling.
-- Whether the level was still rising when observed.
-- Seepage: at what depth, and whether it was a defined horizon.
-- "Not encountered" as an explicit statement, because absence of a note is not
-  the same as absence of water.
+- Depth or level, datum, time and elapsed time since drilling.
+- Added water or drilling fluid and whether the level was changing.
+- Seepage depth and associated layer or rock defect.
+- “Not encountered” explicitly rather than as an empty field.
 
-## Why the caveat matters
+## Limits
 
-In low-permeability clay a hole can take days to equilibrate, so a short-term
-reading understates the standing level. In fractured rock the reading may reflect
-one defect rather than a regional level. Neither is a design groundwater level
-without a standpipe and repeat readings.
+Low-permeability soils may equilibrate slowly; fractured rock may reflect one
+defect. Design interpretation may require monitoring and repeat readings.
 
 ## Related
 
+- [[Groundwater at pile base]]
 - [[Bored pier inspection]]
+- [[Reduced levels and datums]]
 - [[DCP testing]]
+- [[Evidence-to-decision workflow]]
