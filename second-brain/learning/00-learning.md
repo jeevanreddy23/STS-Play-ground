@@ -2,7 +2,7 @@
 title: Learning loop
 type: moc
 tags: [moc, learning]
-updated: 2026-08-02
+updated: 2026-09-05
 ---
 
 # Learning loop
@@ -26,6 +26,15 @@ The vault as a *recursive* learning system, not a filing cabinet. One cycle:
    the decks and paths are built *from* the skill notes
    (`gen-learning.py`), so a refined note automatically becomes refined cards.
    The next Drill runs on the improved vault. That closure is the recursion.
+
+For a single study session,
+[[learning/study-a-skill-by-reading-applying-and-revisiting-it|read, apply and revisit one skill]]
+makes the loop actionable. The Learn dashboard opens the existing paths
+below, resumes the last note and keeps a persistent review queue. Personal
+**Studied** and **Revisit** marks are manual and stored only in the local browser;
+[[learning/reading-progress-records-study-activity-not-competence|reading progress records study activity, not competence]].
+The original cited source remains the evidence source; a mark is neither
+certification nor a substitute for application and review.
 
 When a capture becomes reusable knowledge,
 [[descriptive-titles-turn-links-into-readable-claims|a descriptive title makes

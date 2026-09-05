@@ -3,10 +3,12 @@
    offline (in a basement, on a site with no signal) the whole vault still
    opens from the last cached copy. Bump CACHE when the caching logic itself
    changes - content updates need no bump, they overwrite on each fetch. */
-const CACHE = 'geotech-obsidian-v4';
+const CACHE = 'geotech-obsidian-v5';
 const CORE = [
   './',
   './index.html',
+  './learn.css',
+  './learn.js',
   './vault.json',
   './swarm/',
   './swarm/index.html',

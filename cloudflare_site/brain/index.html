@@ -210,6 +210,7 @@
     article, .results, .capture { padding: 16px 16px 60px; }
   }
 </style>
+<link rel="stylesheet" href="learn.css">
 </head>
 <body>
 
@@ -220,7 +221,8 @@
   </div>
   <input id="search" type="search" placeholder="Search notes…  (/ to focus)" autocomplete="off">
   <div class="seg" id="viewseg">
-    <button data-v="note" class="on">Notes</button>
+    <button data-v="learn" class="on">Learn</button>
+    <button data-v="note">Notes</button>
     <button data-v="graph">Graph</button>
     <button data-v="capture">Capture</button>
   </div>
@@ -238,11 +240,12 @@
   Markdown vault under <code>second-brain/</code> — open it directly in Obsidian. This viewer is generated from it; the notes are the source of truth.
 </footer>
 
+<script src="learn.js"></script>
 <script>
 /* ------------------------------------------------------------------ state */
 let VAULT = null;
 let current = null;      // slug
-let view = 'note';       // note | graph | capture
+let view = 'learn';      // learn | note | graph | capture
 let activeTags = new Set();
 let query = '';
 
@@ -254,7 +257,7 @@ const bySlug = () => VAULT.index;
    of Markdown, and wikilinks need resolving against the index anyway, which a
    generic renderer would not do. */
 function esc(s) {
-  return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  return String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 }
 
 function inline(s) {
@@ -264,13 +267,14 @@ function inline(s) {
     const slug = VAULT.names[target.trim().toLowerCase()];
     const text = (label ?? target).trim();
     return slug
-      ? `<a class="wl" data-go="${slug}">${text}</a>`
+      ? `<a class="wl" href="#${encodeURIComponent(slug)}" data-go="${esc(slug)}">${text}</a>`
       : `<a class="wl broken" title="No note called &quot;${target}&quot;">${text}</a>`;
   });
   s = s.replace(/`([^`]+)`/g, '<code>$1</code>');
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<em>$2</em>');
   s = s.replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  s = s.replace(/\[([^\]]+)\]\((\/brain\/[^)]*)\)/g, '<a href="$2">$1</a>');
   return s;
 }
 
@@ -373,16 +377,16 @@ function renderNav() {
   const notes = visibleNotes();
   let html = '<div class="group">Tags</div><div class="tags">';
   for (const { tag, count } of VAULT.tags.slice(0, 22)) {
-    html += `<span class="tag ${activeTags.has(tag) ? 'on' : ''}" data-tag="${tag}">#${tag} <span class="n">${count}</span></span>`;
+    html += `<span class="tag ${activeTags.has(tag) ? 'on' : ''}" data-tag="${esc(tag)}">#${esc(tag)} <span class="n">${esc(count)}</span></span>`;
   }
   html += '</div>';
 
   for (const g of groupOrder(notes)) {
     const inGroup = notes.filter((n) => n.type === g);
     if (!inGroup.length) continue;
-    html += `<div class="group">${GROUP_LABEL[g] ?? g}</div>`;
+    html += `<div class="group">${esc(GROUP_LABEL[g] ?? g)}</div>`;
     for (const n of inGroup.sort((a, b) => a.title.localeCompare(b.title))) {
-      html += `<a class="note ${n.slug === current ? 'active' : ''}" data-go="${n.slug}">${esc(n.title)}
+      html += `<a class="note ${n.slug === current ? 'active' : ''}" href="#${encodeURIComponent(n.slug)}" data-go="${esc(n.slug)}">${esc(n.title)}
         <span class="snip">${n.backlinks.length} in · ${n.resolved.length} out</span></a>`;
     }
   }
@@ -390,32 +394,30 @@ function renderNav() {
 }
 
 /* ---------------------------------------------------------------- render */
-function renderNote(slug) {
+function renderNote(slug, navigate = true) {
   const n = bySlug()[slug];
   if (!n) return;
   current = slug;
   view = 'note';
   syncViewSeg();
+  saveStudy({ last: slug });
 
   const meta = [
-    `<span class="pill type">${n.type}</span>`,
-    ...n.tags.map((t) => `<span class="pill" data-tag="${t}" style="cursor:pointer">#${t}</span>`),
-    n.updated ? `<span class="pill">updated ${n.updated}</span>` : '',
-    `<span class="pill">${n.path}</span>`,
+    `<span class="pill type">${esc(n.type)}</span>`,
+    ...n.tags.map((t) => `<span class="pill" data-tag="${esc(t)}" style="cursor:pointer">#${esc(t)}</span>`),
+    n.updated ? `<span class="pill">updated ${esc(n.updated)}</span>` : '',
+    `<span class="pill">${esc(n.path)}</span>`,
   ].join('');
 
-  const backlinks = n.backlinks.length
-    ? `<div class="backlinks"><h3>Linked from (${n.backlinks.length})</h3>` +
-      n.backlinks.map((b) => `<a data-go="${b}">← ${esc(bySlug()[b].title)}</a>`).join('') + '</div>'
-    : `<div class="backlinks"><h3>Linked from</h3><p class="hint">Nothing links here yet. An orphan note is one you will not find again — link it from a map of content.</p></div>`;
-
-  $('main').innerHTML = `<article><div class="meta">${meta}</div>${renderMarkdown(n.body)}${backlinks}</article>`;
+  $('main').innerHTML = `<article><div class="meta">${meta}</div>${studyToolbar(n)}${renderMarkdown(n.body)}${renderConnections(n)}</article>`;
   $('main').scrollTop = 0;
   renderNav();
-  location.hash = slug;
+  if (navigate && hashSlug() !== slug) location.hash = slug;
+  focusHeading('h1');
 }
 
 function renderSearch() {
+  syncViewSeg();
   const q = query.toLowerCase().trim();
   const terms = q.split(/\s+/).filter(Boolean);
   const hits = visibleNotes()
@@ -932,7 +934,7 @@ function renderGraph() {
       tip.style.left = (e.clientX - r.left + 14) + 'px';
       tip.style.top = (e.clientY - r.top + 10) + 'px';
       tip.innerHTML = note
-        ? `<b>${esc(note.title)}</b><div class="t2">${note.type} · ${note.backlinks.length} in · ${note.resolved.length} out</div>`
+        ? `<b>${esc(note.title)}</b><div class="t2">${esc(note.type)} · ${note.backlinks.length} in · ${note.resolved.length} out</div>`
         : `<b>${esc(hover.label)}</b><div class="t2">tag · ${hover.deg} notes</div>`;
     } else {
       tip.style.display = 'none';
@@ -973,7 +975,7 @@ function renderGraph() {
     const types = [...new Set((graphState.nodes ?? []).filter((n) => n.kind === 'note').map((n) => n.type))];
     const tagCount = (graphState.nodes ?? []).filter((n) => n.kind === 'tag').length;
     $('glegend').innerHTML =
-      types.map((t) => `<div><span class="sw" style="background:${NODE_COLOUR[t] ?? '#898781'}"></span>${t}</div>`).join('') +
+      types.map((t) => `<div><span class="sw" style="background:${NODE_COLOUR[t] ?? '#898781'}"></span>${esc(t)}</div>`).join('') +
       (tagCount ? `<div><span class="sw hollow" style="border-color:${TAG_COLOUR}"></span>tag (${tagCount}) — click to filter</div>` : '') +
       `<div class="dim">${(graphState.nodes ?? []).length} nodes · ${(graphState.links ?? []).length} edges</div>`;
   }
@@ -1191,19 +1193,49 @@ function renderCaptureOutput() {
 
 /* ------------------------------------------------------------------ wire */
 function syncViewSeg() {
-  document.querySelectorAll('#viewseg button').forEach((b) => b.classList.toggle('on', b.dataset.v === view));
+  document.body.classList.toggle('learning-view', view === 'learn' && !query);
+  document.querySelectorAll('#viewseg button').forEach((b) => {
+    const active = b.dataset.v === view && !query;
+    b.classList.toggle('on', active);
+    b.setAttribute('aria-pressed', active);
+  });
 }
 
-function route() {
+function route(navigate = true) {
+  if (!VAULT) return;
   if (query) return renderSearch();
+  if (view === 'learn') return renderLearn(navigate);
   if (view === 'graph') return renderGraph();
   if (view === 'capture') return renderCapture();
-  renderNote(current ?? VAULT.notes[0].slug);
+  renderNote(current ?? VAULT.notes[0].slug, navigate);
 }
 
 document.addEventListener('click', (e) => {
+  if (!VAULT) return;
+  const study = e.target.closest('[data-study]');
+  if (study && current) {
+    markStudy(current, study.dataset.study);
+    const tools = document.querySelector('.study-tools');
+    if (tools) tools.outerHTML = studyToolbar(VAULT.index[current]);
+    document.querySelector('[data-study="' + study.dataset.study + '"]')?.focus();
+    return;
+  }
+  if (e.target.closest('[data-learn-home]')) {
+    query = ''; $('search').value = ''; renderLearn(); return;
+  }
+  if (e.target.closest('[data-local-graph]')) {
+    query = ''; $('search').value = ''; graphState.opts.depth = 1; graphState.built = null;
+    view = 'graph'; renderGraph(); return;
+  }
+  const path = e.target.closest('[data-path]');
+  if (path || e.target.closest('[data-all-paths]')) {
+    saveStudy({ path: path ? path.dataset.path : '' }); renderLearn(); return;
+  }
   const go = e.target.closest('[data-go]');
-  if (go) { e.preventDefault(); query = ''; $('search').value = ''; renderNote(go.dataset.go); return; }
+  if (go) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault(); query = ''; $('search').value = ''; renderNote(go.dataset.go); return;
+  }
   const tag = e.target.closest('[data-tag]');
   if (tag) {
     const t = tag.dataset.tag;
@@ -1217,6 +1249,7 @@ document.addEventListener('click', (e) => {
 });
 
 $('viewseg').addEventListener('click', (e) => {
+  if (!VAULT) return;
   const b = e.target.closest('button'); if (!b) return;
   view = b.dataset.v;
   query = ''; $('search').value = '';
@@ -1225,6 +1258,7 @@ $('viewseg').addEventListener('click', (e) => {
 
 $('search').addEventListener('input', (e) => {
   query = e.target.value;
+  if (!VAULT) return;
   if (query) renderSearch();
   else route();
 });
@@ -1244,9 +1278,18 @@ $('theme').addEventListener('click', () => {
   r.setAttribute('data-theme', dark ? 'light' : 'dark');
 });
 
+function hashSlug() {
+  try { return decodeURIComponent(location.hash.slice(1)); }
+  catch { return ''; }
+}
 addEventListener('hashchange', () => {
-  const s = location.hash.slice(1);
-  if (s && bySlug()[s] && s !== current) renderNote(s);
+  if (!VAULT) return;
+  const s = hashSlug();
+  if (!s || s === 'learn') {
+    if (view !== 'learn' || query) { query = ''; $('search').value = ''; renderLearn(false); }
+  } else if (bySlug()[s] && (s !== current || view !== 'note' || query)) {
+    query = ''; $('search').value = ''; renderNote(s, false);
+  }
 });
 
 /* ------------------------------------------------------------------ boot */
@@ -1266,16 +1309,17 @@ fetch('vault.json', { cache: 'no-cache' })
       for (const a of n.aliases) VAULT.names[String(a).toLowerCase()] = n.slug;
     }
     $('stats').textContent =
-      `${v.counts.notes} notes · ${v.counts.links} links · ${v.counts.tags} tags` +
+      `${v.counts.notes} notes · ${v.counts.links} connections · ${v.counts.tags} tags` +
       (v.counts.unresolved ? ` · ${v.counts.unresolved} broken` : '');
     renderNav();
-    const start = location.hash.slice(1);
+    const start = hashSlug();
     current = VAULT.index[start] ? start : (VAULT.index['00-index'] ? '00-index' : v.notes[0].slug);
-    route();
+    view = VAULT.index[start] ? 'note' : 'learn';
+    route(false);
   })
   .catch((err) => {
     $('main').innerHTML = `<div class="results"><h2>Vault not loaded</h2><p class="hint">${esc(String(err.message))}</p>
-      <p class="hint">Use the reviewed incremental vault-index workflow, then verify note, link, tag and unresolved counts before publishing.</p></div>`;
+      <p class="hint">Rebuild from the Markdown vault with scripts/build-vault-index.mjs and verify the index before publishing.</p></div>`;
   });
 </script>
 <script>

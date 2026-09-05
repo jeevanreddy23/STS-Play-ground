@@ -10,10 +10,37 @@ these files:
 
 ```bash
 node scripts/build-vault-index.mjs
+node scripts/build-vault-index.mjs --check
+node --test scripts/test-vault-index.mjs scripts/test-brain-learning.mjs
 ```
 
 Run it after editing notes, then redeploy. The Markdown is the single source of
 truth; the JSON is a build artifact.
+
+The compiler is deterministic and uses Node built-ins only. `--check` validates
+the Markdown and compares the artifact byte-for-byte without modifying files.
+Schema errors, unresolved links and ambiguous destinations block publication.
+`augment-vault-with-swarm.mjs` forwards to the same compiler for compatibility.
+README and OPEN-IN-OBSIDIAN files are local setup documents, not indexed notes.
+
+The viewer's connection count is unique directed note pairs, not repeated
+mentions. `counts.linkMentions` records those separately. There are no inferred
+or generated edges. Metadata and source-line pointers remain in the artifact.
+The supported YAML subset is documented at the top of the builder; quote titles
+containing `: ` and use arrays for tags/aliases. Unsupported YAML fails explicitly.
+
+## Learning workspace
+
+Open `/brain/#learn` for twelve existing topic paths with their authored reading
+order, a suggested next unmarked/revisit skill, manual study marks and a resume
+point. All personal progress is browser-local, not synced or a competence score.
+Clearing browser data clears saved progress. With unavailable/full storage,
+unsaved changes remain for the current session only. The app supports offline
+reading after its service worker has cached a successful online visit.
+
+Each note shows incoming and outgoing connections with actual surrounding source
+text. Bare references are labelled as lacking an explanation, never embellished
+with an inferred engineering relationship. Follow the original cited evidence.
 
 ## Conventions
 

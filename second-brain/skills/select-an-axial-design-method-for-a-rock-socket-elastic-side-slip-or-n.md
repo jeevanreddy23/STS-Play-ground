@@ -1,5 +1,5 @@
 ---
-title: Select an axial design method for a rock socket: elastic, side-slip, or non-linear
+title: "Select an axial design method for a rock socket: elastic, side-slip, or non-linear"
 type: skill
 tags: [skill, piling-rock]
 confidence: high
